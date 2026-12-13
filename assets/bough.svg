@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" fill="none" stroke="#ecd195" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="gold" x2=".2" y2="1">
+      <stop stop-color="#fff0bf"/><stop offset=".56" stop-color="#e3be75"/><stop offset="1" stop-color="#af8746"/>
+    </linearGradient>
+    <pattern id="cut" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <path d="M1 0V3" stroke-width="1.35"/>
+    </pattern>
+    <g id="leaf">
+      <path d="M0 0Q9 -10 34 -18C58 -25 78 -19 101 -28Q82 0 52 2Q25 4 0 0Z" fill="#ca9c4d" fill-opacity=".18" stroke-width="1.1"/>
+      <path d="M0 0Q9 -10 34 -18C58 -25 78 -19 101 -28C69 -11 31 -8 0 0" fill="url(#cut)" stroke="none"/>
+      <path d="M-9 3Q4 -2 47 -10T101 -28M18 -4L35 2M27 -6L47 2M38 -8L57 1M48 -10L65 -1M58 -12L73 -5M68 -15L80 -10M78 -18L86 -15" stroke-width=".85"/>
+    </g>
+    <g id="fruit">
+      <circle r="6.5" fill="url(#gold)" stroke-width=".8"/><path d="M-4 -2Q-3 -5 1 -5" stroke="#fff6d0" stroke-width="1.4"/>
+      <path d="M1 4L4 1M-1 4L4 -1" stroke="#846032" stroke-width=".85"/>
+    </g>
+    <g id="cluster">
+      <path d="M0 0Q14 -8 24 -27M13 -10L34 -12M18 -15L11 -29M22 -23L34 -33"/>
+      <use href="#fruit" x="25" y="-27"/><use href="#fruit" x="34" y="-12"/><use href="#fruit" x="11" y="-29"/><use href="#fruit" x="36" y="-36"/>
+    </g>
+    <path id="star" d="M0 -6Q0 0 5 0Q0 0 0 6Q0 0 -5 0Q0 0 0 -6Z" fill="#f9db95" stroke-width=".6"/>
+  </defs>
+  <g transform="translate(287 200)" stroke-width=".8">
+    <circle r="173" opacity=".45"/><circle r="161" stroke-dasharray="1 5" opacity=".65"/>
+    <path d="M-203 0H204M0 -193V193" opacity=".3" stroke-dasharray="1 4"/>
+    <path d="M-155 89A179 179 0 0 1 -16 -178M155 -89A179 179 0 0 1 16 178" opacity=".55"/>
+    <use href="#star" y="-173"/><use href="#star" y="173"/><use href="#star" x="-173"/><use href="#star" x="173"/>
+    <circle cx="121" cy="124" r="3"/><circle cx="-121" cy="-124" r="3"/>
+  </g>
+  <g fill="url(#gold)" stroke-width=".55">
+    <path d="M40 369C108 324 120 319 181 288Q246 257 277 211C314 154 349 148 393 120L453 73Q421 106 395 123C353 152 313 162 281 215Q245 269 185 294Q111 326 45 374Z"/>
+    <path d="M162 300Q202 270 211 218T183 103Q224 162 215 222Q210 267 178 295ZM253 244C293 217 352 235 408 211Q439 197 460 174Q436 205 410 214C349 239 300 219 250 251Z"/>
+    <path d="M311 173Q339 134 323 68Q343 130 317 170ZM365 140Q396 130 467 136Q409 126 371 135ZM352 225Q388 227 451 262Q401 228 369 224ZM189 291Q252 279 316 313Q254 274 197 286Z"/>
+  </g>
+  <g stroke-width="1.4">
+    <path d="M120 324Q160 287 147 230M213 204Q228 164 265 136M214 225Q242 213 263 183M278 291Q315 290 352 261M210 287Q237 300 248 326M324 124Q304 111 282 91M386 219Q392 192 427 165M311 228Q336 203 352 185"/>
+  </g>
+  <use href="#leaf" transform="translate(149 257) rotate(234) scale(.88 .95)"/>
+  <use href="#leaf" transform="translate(150 278) rotate(210) scale(.92 .8)"/>
+  <use href="#leaf" transform="translate(150 270) rotate(-54) scale(.69 .68)"/>
+  <use href="#leaf" transform="translate(204 153) rotate(-98) scale(1 1.15)"/>
+  <use href="#leaf" transform="translate(210 173) rotate(-126) scale(.94 .96)"/>
+  <use href="#leaf" transform="translate(213 186) rotate(-59) scale(1.14 1)"/>
+  <use href="#leaf" transform="translate(216 222) rotate(-14) scale(.64 .6)"/>
+  <use href="#cluster" transform="translate(212 223) rotate(-74) scale(.93)"/>
+  <use href="#cluster" transform="translate(238 162) scale(.86)"/>
+  <use href="#leaf" transform="translate(327 105) rotate(-80) scale(.77 .8)"/>
+  <use href="#leaf" transform="translate(327 125) rotate(-113) scale(.98 .9)"/>
+  <use href="#leaf" transform="translate(329 119) rotate(-32) scale(.78 .73)"/>
+  <use href="#cluster" transform="translate(327 140) rotate(-87) scale(.78)"/>
+  <use href="#leaf" transform="translate(428 97) rotate(-16) scale(1.02 1)"/>
+  <use href="#leaf" transform="translate(411 110) rotate(-46) scale(.79 .69)"/>
+  <use href="#leaf" transform="translate(436 133) rotate(-2) scale(.83 .73)"/>
+  <use href="#leaf" transform="translate(409 133) rotate(26) scale(1 .83)"/>
+  <use href="#cluster" transform="translate(401 132) rotate(17) scale(.83)"/>
+  <use href="#leaf" transform="translate(324 214) rotate(-16) scale(.73 .8)"/>
+  <use href="#leaf" transform="translate(398 192) rotate(-25) scale(.6 .56)"/>
+  <use href="#leaf" transform="translate(426 202) rotate(-7) scale(1.03 1.01)"/>
+  <use href="#leaf" transform="translate(406 215) rotate(19) scale(1.16 .95)"/>
+  <use href="#cluster" transform="translate(380 224) rotate(67) scale(.84)"/>
+  <use href="#leaf" transform="translate(419 246) rotate(37) scale(.88 .76)"/>
+  <use href="#leaf" transform="translate(398 238) rotate(65) scale(.78 .76)"/>
+  <use href="#leaf" transform="translate(311 284) rotate(-7) scale(.83 .7)"/>
+  <use href="#leaf" transform="translate(277 295) rotate(32) scale(1.14 1)"/>
+  <use href="#leaf" transform="translate(270 294) rotate(54) scale(.93 .89)"/>
+  <use href="#cluster" transform="translate(287 287) rotate(6) scale(.76)"/>
+  <use href="#leaf" transform="translate(223 297) rotate(83) scale(.73 .68)"/>
+  <use href="#leaf" transform="translate(208 287) rotate(134) scale(.84 .8)"/>
+  <use href="#cluster" transform="translate(164 302) rotate(116) scale(.78)"/>
+  <use href="#star" x="107" y="130"/><use href="#star" x="362" y="340"/><use href="#star" x="248" y="85"/>
+</svg>

@@ -1,0 +1,2958 @@
+<!doctype html>
+<html lang="ja" data-reading-style="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>小金枝篇――補稿：勇者の留数｜読解支援版</title>
+  <meta name="description" content="以前の説明のまま直せる差と、説明に使っていた枠組みから考え直す必要のある差を見分けます。「留数」という仮説が、どんな記録によって弱まるかにも注目してください。">
+  <link rel="icon" href="assets/bough.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/theme.css">
+  <link rel="stylesheet" href="assets/reading.css">
+  <link rel="stylesheet" href="assets/color-outline.css">
+  <link rel="stylesheet" href="assets/book.css">
+  <link rel="stylesheet" href="assets/volumes.css">
+  <script src="assets/notation.js" defer></script>
+  <script src="assets/theme-picker.js"></script>
+  <script src="assets/design-edition.js" defer></script>
+  <script src="assets/reading.js" defer></script>
+  <script src="assets/book.js" defer></script>
+  <noscript><style>.tex-help,.reader-settings{display:none!important}</style></noscript>
+</head>
+<body class="editorial-headings volume suite book-6">
+<a class="skip-link" href="#main">本文へ移動</a>
+<header class="app-header display-heading">
+  <a class="imprint display-heading-primary" href="index.html"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 28Q14 19 24 6M11 21Q8 19 9 9Q15 14 11 21ZM16 16Q22 18 28 12Q21 11 16 16ZM19 12Q21 4 29 2Q27 9 19 12Z"/><circle cx="15" cy="6" r="2" fill="currentColor" stroke="none"/></svg>小金枝篇<span>六篇の案内</span></a>
+  <div class="reader-bar">
+  <div class="reader-tools">
+    <div class="reader-location" hidden><span class="reader-chapter">補稿：勇者の留数</span><span class="reader-percent" aria-hidden="true">0%</span></div>
+    <aside class="reading-toc" aria-label="目次"><details>
+      <summary class="button-secondary">目次</summary>
+      <nav aria-label="章の目次"><ol><li><a href="#main">篇の冒頭へ</a></li>
+      <li class="division">第0部　再宣言</li>
+<li><a href="#chapter-0">第0章　位置づけの明確化</a></li>
+<li class="division">第I部　日常的不可逆性との分離</li>
+<li><a href="#chapter-1">第1章　日常の戻れなさ</a></li>
+<li><a href="#chapter-2">第2章　回収機構の構造</a></li>
+<li><a href="#chapter-3">第3章　閾値の性質</a></li>
+<li class="division">第II部　数理との接続と断絶</li>
+<li><a href="#chapter-4">第4章　状態空間モデルの限界</a></li>
+<li><a href="#chapter-5">第5章　確率過程の限界</a></li>
+<li><a href="#chapter-6">第6章　位相的誘惑と拒否</a></li>
+<li class="division">第III部　留数の構造的再定義</li>
+<li><a href="#chapter-7">第7章　新定義</a></li>
+<li><a href="#chapter-8">第8章　量ではなく状態</a></li>
+<li><a href="#chapter-9">第9章　層間位相ズレ</a></li>
+<li class="division">第IV部　非再現性の三重構造</li>
+<li><a href="#chapter-10">第10章　三重の非再現性</a></li>
+<li><a href="#chapter-11">第11章　再演不能性</a></li>
+<li class="division">第V部　仏教語との再接続</li>
+<li><a href="#chapter-12">第12章　悟りとの非同型</a></li>
+<li><a href="#chapter-13">第13章　業・縁起との非対応</a></li>
+<li><a href="#chapter-14">第14章　無住処涅槃との差異</a></li>
+<li class="division">第VI部　制度と抹殺</li>
+<li><a href="#chapter-15">第15章　再現性要求の構造</a></li>
+<li><a href="#chapter-16">第16章　英雄化という回収</a></li>
+<li><a href="#chapter-17">第17章　AI統治との衝突</a></li>
+<li class="division">第VII部　語り続ける理由</li>
+<li><a href="#chapter-18">第18章　保存としての語り</a></li>
+<li><a href="#chapter-19">第19章　境界標識としての補稿</a></li>
+<li><a href="#next">六篇の案内へ</a></li></ol></nav></details></aside>
+    <details class="terms"><summary class="button-secondary">用語</summary><div class="terms-list">
+      <b>用語解説と出典</b>
+      <dl><dt>層内再整合 <a href="#s2-4">2.4節へ</a></dt><dd>今までの考え方を保ったまま、規則を足したり語り方を変えたりして出来事を収めること。</dd>
+<dt>層再配置 <a href="#s3-2">3.2節へ</a></dt><dd>世界を記述してきた層そのものや、その関係の定め方を見直すこと。</dd>
+<dt>通常残差 ε <a href="#s3-4">3.4節へ</a></dt><dd>同じものを同じ数え方で比べたときの、観測値と予測値の差。</dd>
+<dt>位相変化仮説 R<sub>φ</sub> <a href="#s3-4">3.4節へ</a></dt><dd>以前と今で、何がつながり、何に到達できるかが変わったという、検証の対象になる見立て。</dd>
+<dt>情報アンカー R<sub>I</sub> <a href="#s3-4">3.4節へ</a></dt><dd>その見立てを支えたり覆したりできる記録や痕跡。例として、改訂前後の規約や操作の履歴がある。</dd>
+<dt>勇者の留数 <a href="#s7-1">7.1節へ</a></dt><dd>世界はその後も続いているのに、以前の説明体系へつなぎ戻せないまま残る構造上の状態。</dd>
+<dt>三重の非再現性 <a href="#chapter-10">第10章へ</a></dt><dd>当人を呼び戻す、状態を似せる、当時の条件をそろえる。どれでも当時の関係全体を再現しきれないという見方。</dd>
+<dt>誤回収 <a href="#s18-2">18.2節へ</a></dt><dd>一つの美談や教訓、数値にまとめたために、その説明に収まらない違いまで消してしまうこと。</dd></dl></div>
+    </details>
+    <details class="reader-settings display-settings" hidden>
+  <summary class="button-secondary"><svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 6H5M9 6H19M1 14H11M15 14H19"/><circle cx="7" cy="6" r="2"/><circle cx="13" cy="14" r="2"/></svg>表示設定</summary>
+  <div class="display-settings display-settings-options reader-settings-panel" role="group" aria-label="表示設定">
+        <label class="theme-picker">基調色<select aria-label="基調色" disabled><option>グラファイト</option></select></label>
+        <div class="display-settings-field"><label for="reading-style">演出</label><select id="reading-style" data-reading-style-choice><option value="">作者指定</option><option value="paper">抑制</option><option value="cyber">サイバー</option></select></div>
+        <div class="display-settings-field"><span id="ui-display-edition-label">表示版</span><div class="design-edition" role="group" aria-labelledby="ui-display-edition-label"><button type="button" disabled>通常版</button><button type="button" disabled>色の細枠版</button></div></div>
+
+            <label>本文の文字サイズ
+              <select data-reading-size="body"><option value="1">標準</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select>
+            </label>
+            <label>図と説明の文字サイズ
+              <select data-reading-size="figure"><option value="1">標準</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select>
+            </label>
+          <label class="check"><input type="checkbox" id="show-notes" checked>図解・仮想例などの補足を表示</label>
+  </div>
+</details>
+  </div>
+  <progress class="reader-progress" hidden value="0" max="100" aria-label="文書全体の読書位置"></progress>
+</div>
+</header>
+<main id="main" class="page-shell reading-shell" tabindex="-1">
+<header class="cover page-heading">
+  <div>
+    <p class="overline">小金枝篇　補稿　／　読解支援版</p>
+    <h1 aria-label="小金枝篇――補稿：勇者の留数">勇者の留数</h1>
+    <p class="question">一周して同じ場所に戻ったのに、<wbr>前と同じ説明が通らないのはなぜか。</p>
+    <div class="actions"><a class="start" href="#opening">本文を読む <span aria-hidden="true" class="arr">→</span></a><a href="https://github.com/zeta-ceti/golden-bough-of-intent/blob/main/%E5%B0%8F%E9%87%91%E6%9E%9D%E7%AF%87%E2%80%95%E2%80%95%E8%A3%9C%E7%A8%BF%EF%BC%9A%E5%8B%87%E8%80%85%E3%81%AE%E7%95%99%E6%95%B0.md">最新の原文（GitHub）<span aria-hidden="true" class="arr">↗</span></a></div>
+  </div><img class="bough" src="assets/bough.svg" width="560" height="400" alt="">
+</header>
+<div class="entry">
+  <aside class="reading-summary">
+    <h2>この篇の読み方</h2>
+    <p class="support">図書館に「今日は家から朗読会に参加しました」という手紙が届きます。受付簿にあるのは来館した人の名前だけです。書き忘れたのか、それとも「参加する」という言葉の意味が変わったのか。</p>
+    <p>以前の説明のまま直せる差と、説明に使っていた枠組みから考え直す必要のある差を見分けます。「留数」という仮説が、どんな記録によって弱まるかにも注目してください。</p>
+    <p class="small">第0部から第VII部まで、全20章を収録しました。図書館の話は仮説を吟味する練習例で、留数が実際に生じたことを示す事例ではありません。　問い、用語解説、読解図、図書館の仮想例、読後の問いはHTML版の補足です。</p>
+    <p class="small"><span class="tex-help">数式を選ぶと元のLaTeXをコピーできます。</span>式の読み方と例の数値は理解のための補足です。</p>
+  </aside>
+  <nav class="overview" aria-label="問いから章を選ぶ">
+    <h2>問いから読む</h2>
+    <a href="#s1-1"><span>第1章</span>やり直せない出来事はすべて留数か<span aria-hidden="true">↓</span></a>
+<a href="#s3-4"><span>第3章</span>人数のずれと、数え方の変化をどう分けるか<span aria-hidden="true">↓</span></a>
+<a href="#s6-1"><span>第6章</span>数学の留数とどこで道が分かれるか<span aria-hidden="true">↓</span></a>
+<a href="#s8-1"><span>第8章</span>記録が増えると解釈は一つに決まるか<span aria-hidden="true">↓</span></a>
+<a href="#s10-1"><span>第10章</span>同じ人を呼び戻しても再演できないのはなぜか<span aria-hidden="true">↓</span></a>
+<a href="#s14-2"><span>第14章</span>変わったのは人か、世界を説明する方法か<span aria-hidden="true">↓</span></a>
+<a href="#s17-3"><span>第17章</span>AIによる予測と検証にはどんな限界があるか<span aria-hidden="true">↓</span></a>
+<a href="#s19-3"><span>第19章</span>最後にもう一度、冒頭へ戻るのはなぜか<span aria-hidden="true">↓</span></a>
+  </nav>
+</div>
+<article aria-label="小金枝篇――補稿：勇者の留数" class="reading-content prose">
+<div id="opening" tabindex="-1"><p><strong>冒頭注記</strong></p>
+<blockquote>
+<p>※本稿は、「更新独占構造論」および「多層勇者・魔王位相論」の補稿です。
+両論のモデルによって説明されるものではなく、
+その説明を経たあとにもなお残る「勇者」を扱います。</p>
+<p>ここでいう「留数」は数学的定義そのものではなく、
+構造による変換や回収を免れ、なお残存するものを指す比喩的な概念です。
+前二稿を読んだ後に読むことを推奨します。</p>
+<p>本文の生成・整理には生成AIが用いられていますが、
+問いの設定、概念の構成および最終的な表現上の判断は筆者によるものです。</p>
+</blockquote>
+<p><strong>特徴</strong></p>
+<ul>
+<li>前二稿を受けた補稿であることを明示</li>
+<li>理論による説明や回収のあとにも残るものを扱う</li>
+<li>「留数」という語の比喩的な用法を示す</li>
+</ul>
+</div>
+<section id="chapter-0" data-reading-chapter data-short="第0章　位置づけの明確化" tabindex="-1">
+<p class="division">第0部　再宣言</p>
+<h2><span>第0章</span>位置づけの明確化</h2>
+<details class="chapter-nav"><summary>第0章の節を選ぶ</summary><nav aria-label="第0章の節"><a href="#s0-1">0.1 宣言</a>
+<a href="#s0-2">0.2 位相論との関係（射程の分離）</a>
+<a href="#s0-3">0.3 本補稿の機能（境界標識／誤回収防止）</a></nav></details>
+<h3 id="s0-1" tabindex="-1">0.1 宣言</h3>
+<p>勇者とは、
+世界が自己完結的な理論として
+解析接続できなくなった特異点である。</p>
+<p>そして、
+留数とは、
+それでも世界が一周してしまったという
+事後的事実である。</p>
+<p>この文は、本補稿の詩的な境界標識として保持される。
+ただし、経験的・数理的命題として
+修正不能を宣言するものではない。
+この宣言を、外部批判や反例から
+本文を免除するために用いてはならない。</p>
+<p>ここに理論の起点はない。
+ここに理論の限界がある。</p>
+<p>この宣言は、
+説明のために置かれているのではない。</p>
+<p>むしろ、
+説明が到達できない地点を固定するために置かれている。</p>
+<h3 id="s0-2" tabindex="-1">0.2 位相論との関係（射程の分離）</h3>
+<p>本補稿は、
+多層勇者・魔王位相論を否定しない。</p>
+<p>位相論は、</p>
+<ul>
+<li>意図密度 <span class="notation" title="$\rho(x,t)$" data-tex><span class="expression"><math><mrow><mi>ρ</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></li>
+<li>意味勾配 <span class="notation" title="$\nabla Meaning$" data-tex><span class="expression"><math><mrow><mo form="prefix" stretchy="false">∇</mo><mi>M</mi><mi>e</mi><mi>a</mi><mi>n</mi><mi>i</mi><mi>n</mi><mi>g</mi></mrow></math></span></span></li>
+<li>臨界条件 <span class="notation extended" title="$\rho \cdot \nabla Meaning \ge \rho_c$" data-tex><span class="expression"><span class="math-parts"><math><mrow><mi>ρ</mi><mo>⋅</mo><mo form="prefix" stretchy="false">∇</mo><mi>M</mi><mi>e</mi><mi>a</mi><mi>n</mi><mi>i</mi><mi>n</mi><mi>g</mi></mrow></math><math><mrow><mo>≥</mo><msub><mi>ρ</mi><mi>c</mi></msub></mrow></math></span></span></span></li>
+<li>層再配置</li>
+<li>相転移</li>
+<li><span class="notation" title="$\Delta \Phi \neq 0$" data-tex><span class="expression"><math><mrow><mrow><mi mathvariant="normal">Δ</mi><mspace></mspace></mrow><mrow><mi mathvariant="normal">Φ</mi><mspace></mspace></mrow><mo>≠</mo><mn>0</mn></mrow></math></span></span></li>
+</ul>
+<p>までを扱う。</p>
+<p>そこまでは理論が届く。</p>
+<p>勇者は、未熟意図の臨界凝縮点として定義される。
+魔王は、完成意図の凝縮点として定義される。</p>
+<p>相転移は、構造変化として記述される。</p>
+<p>だが、</p>
+<blockquote>
+<p><span class="notation" title="$\Delta \Phi$" data-tex><span class="expression"><math><mrow><mrow><mi mathvariant="normal">Δ</mi><mspace></mspace></mrow><mrow><mi mathvariant="normal">Φ</mi><mspace></mspace></mrow></mrow></math></span></span> の「値」だけでは、
+転移後の未整合を消尽的に記述できない。</p>
+</blockquote>
+<p>ここに射程の境界がある。</p>
+<p>位相論は、
+転移が起きたことを示せる。</p>
+<p>本補稿は、
+転移後の世界がなぜ元の説明へ戻れないのかを扱う。</p>
+<p>両者は矛盾しない。</p>
+<p>位相論は<strong>転移まで</strong>を記述する。
+補稿は<strong>転移後の不可逆確定</strong>を扱う。</p>
+<p>位相論が地図であるなら、
+補稿は地図の縁である。</p>
+<p>縁は否定ではない。
+縁は終端を示す。</p>
+<figure class="reading-flow-figure diagram support" id="guide-1" tabindex="-1">
+<figcaption><span>読解図　／　0.2節</span><b>前篇の問いを、変化のあとから引き継ぐ</b></figcaption>
+<div class="chain"><div class="station" data-reading-role="key"><b>多層勇者・魔王位相論</b><span>どんな関係が変わったか</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="column"><b>この補稿</b><span>以前の説明へ戻せないのはなぜか</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="example"><b>検証の問い</b><span>どの記録がその見立てを覆すか</span></div></div>
+<p class="guide"><b>読み方</b>　前篇で使った ΔΦ は変化を指し示します。変化したと書くだけでは、古い説明で何を言えなくなったかまではわかりません。<a href="part-5.html#s15-4">前篇の15.4節へ</a>。</p>
+</figure>
+<h3 id="s0-3" tabindex="-1">0.3 本補稿の機能（境界標識／誤回収防止）</h3>
+<p>勇者の留数は、
+理論による表現と現象そのものを同一視され、
+別の再記述可能性を閉じられた瞬間に消える。</p>
+<p>理論へ接続し、観測し、仮説化すること自体は、
+留数を消さない。</p>
+<p>制度による最終解釈へ回収され、
+英雄に人格化され、
+教訓に圧縮され、
+最適化の指標に変換されたとき、</p>
+<p>それはもはや留数ではない。</p>
+<p>本補稿の役割は、
+それを防ぐことである。</p>
+<p>この文書は、</p>
+<ul>
+<li>理論書ではない</li>
+<li>実践書ではない</li>
+<li>政策文書ではない</li>
+<li>宗教文書ではない</li>
+</ul>
+<p>それは、</p>
+<blockquote>
+<p>理論が自己完結へ向かうことを阻止するための
+境界標識である。</p>
+</blockquote>
+<p>境界標識は、
+探究を止めるために立てられるのではない。</p>
+<p>現在の地図を世界そのものと同一視しないために立てられる。</p>
+<p>勇者の留数は、
+世界が進んでしまったという事実だけを残す。</p>
+<p>説明は追いつかない。
+制度は処理できない。
+救済は包摂できない。</p>
+<p>それでも、
+世界は一周してしまった。</p>
+<p>本補稿は、
+その事実を<strong>消さないための構造</strong>である。</p>
+<p>ここから本論に入る。</p>
+</section>
+<section id="chapter-1" data-reading-chapter data-short="第1章　日常の戻れなさ" tabindex="-1">
+<p class="division">第I部　日常的不可逆性との分離</p>
+<h2><span>第1章</span>日常の戻れなさ</h2>
+<details class="chapter-nav"><summary>第1章の節を選ぶ</summary><nav aria-label="第1章の節"><a href="#s1-1">1.1 小さな不可逆性</a>
+<a href="#s1-2">1.2 語りによる回収</a>
+<a href="#s1-3">1.3 説明可能性の柔軟性</a></nav></details>
+<p>勇者の留数を論じる前に、
+まず切り分けなければならないものがある。</p>
+<p>それは、
+<strong>日常に遍在する不可逆性</strong>である。</p>
+<p>世界は常に戻れない。
+だが、そのすべてが留数ではない。</p>
+<p>ここで分離を行う。</p>
+<h3 id="s1-1" tabindex="-1">1.1 小さな不可逆性</h3>
+<p>日常には、無数の「戻れなさ」がある。</p>
+<ul>
+<li>言ってしまった一言</li>
+<li>選んでしまった進路</li>
+<li>引き返さなかった判断</li>
+<li>修正しなかった設計</li>
+<li>その場で飲み込んだ沈黙</li>
+</ul>
+<p>これらはどれも、
+<strong>別の未来があった可能性</strong>を持っている。</p>
+<p>だが、それは劇的ではない。
+世界は崩れない。
+制度は続く。
+人も死なない。</p>
+<p>それでも、
+わずかなズレが生じる。</p>
+<p>このズレは、
+構造を破壊しない。</p>
+<p>それは局所的であり、
+層内で完結する。</p>
+<p>位相論的に言えば、</p>
+<blockquote>
+<p>これは層内変形である。</p>
+</blockquote>
+<p>安定点は揺れるが、
+消えない。</p>
+<p>この種の不可逆性は、
+日常の中で常態化している。</p>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　1.1節</strong><b>昨日の会にはもう出られない</b><p>読み聞かせの会に遅れた子が、最後の一ページだけ聞きました。昨日に戻ることはできません。それでも「途中参加」と記せば、従来の受付簿の読み方で説明できます。取り返しがつくかと、以前の説明が通用するかを分けてみます。</p>
+</aside>
+<h3 id="s1-2" tabindex="-1">1.2 語りによる回収</h3>
+<p>なぜ日常の不可逆性は問題にならないのか。</p>
+<p>それは、<strong>回収されるからである。</strong></p>
+<p>回収とは何か。</p>
+<blockquote>
+<p>出来事を既存の説明体系の中に再配置する操作</p>
+</blockquote>
+<p>である。</p>
+<p>人は言う。</p>
+<ul>
+<li>あれは仕方なかった</li>
+<li>あの時点では最善だった</li>
+<li>失敗は学びだった</li>
+<li>次に活かせばよい</li>
+</ul>
+<p>語りは、
+出来事を時間軸に編み直す。</p>
+<p>編み直された瞬間、
+出来事は「説明可能なもの」になる。</p>
+<p>位相論的に言えば、</p>
+<blockquote>
+<p>これは層内再整合である。</p>
+</blockquote>
+<p>構造は保たれ、
+安定点は維持される。</p>
+<p>不可逆性は、
+秩序の中に吸収される。</p>
+<h3 id="s1-3" tabindex="-1">1.3 説明可能性の柔軟性</h3>
+<p>日常的更新が留数にならない理由は、
+量の問題ではない。</p>
+<p>違いは、</p>
+<blockquote>
+<p>説明可能性がまだ柔軟であるかどうか</p>
+</blockquote>
+<p>にある。</p>
+<p>説明体系は、
+思っているよりも柔らかい。</p>
+<ul>
+<li>言葉を足せる</li>
+<li>意味を拡張できる</li>
+<li>文脈を組み替えられる</li>
+</ul>
+<p>柔軟性がある限り、
+出来事は内部処理される。</p>
+<p>ここに重要な点がある。</p>
+<p>日常的不可逆性は、</p>
+<blockquote>
+<p>「説明できるから回収される」のではない。</p>
+</blockquote>
+<p>回収されるように、
+<strong>説明が作られる。</strong></p>
+<p>説明は事後的であり、
+整合性は後付けである。</p>
+<p>だがそれでも、
+体系は保たれる。</p>
+<p>留数が生じるのは、</p>
+<blockquote>
+<p>この柔軟性そのものが破綻したとき</p>
+</blockquote>
+<p>である。</p>
+<p>つまり、</p>
+<ul>
+<li>言葉を足しても合わない</li>
+<li>意味を拡張しても埋まらない</li>
+<li>文脈を組み替えても収まらない</li>
+</ul>
+<p>という地点に達したとき、</p>
+<p>初めて日常的不可逆性は
+留数と区別される。</p>
+<p>この章の目的は、
+両者を混同しないための分離である。</p>
+<p>戻れなさは普遍である。
+だが、すべてが勇者の留数ではない。</p>
+<p>ここで境界線を引く。</p>
+<p>次章では、
+回収機構そのものの構造をより精密に扱う。</p>
+</section>
+<section id="chapter-2" data-reading-chapter data-short="第2章　回収機構の構造" tabindex="-1">
+<h2><span>第2章</span>回収機構の構造</h2>
+<details class="chapter-nav"><summary>第2章の節を選ぶ</summary><nav aria-label="第2章の節"><a href="#s2-1">2.1 個人語り</a>
+<a href="#s2-2">2.2 制度回収</a>
+<a href="#s2-3">2.3 歴史的物語化</a>
+<a href="#s2-4">2.4 層内再整合という概念</a></nav></details>
+<p>日常的不可逆性が留数へ至らない理由は、
+単に出来事が小さいからではない。</p>
+<p>出来事を<strong>吸収する機構</strong>が存在するからである。</p>
+<p>本章では、その回収機構を三層に分けて記述する。</p>
+<h3 id="s2-1" tabindex="-1">2.1 個人語り</h3>
+<p>最も原初的な回収は、個人の内部で起きる。</p>
+<p>人は出来事をそのまま保持しない。
+それを物語へと変換する。</p>
+<ul>
+<li>あれは自分の未熟さだった</li>
+<li>あの痛みが自分を成長させた</li>
+<li>あの敗北が今の選択を導いた</li>
+</ul>
+<p>この操作は、
+因果の再編である。</p>
+<p>本来は断絶であったはずの出来事を、
+連続の中に接続する。</p>
+<p>位相的に言えば、</p>
+<blockquote>
+<p>局所的な歪みを滑らかな変形へと変換する操作</p>
+</blockquote>
+<p>である。</p>
+<p>ここでは、
+出来事の意味が変更される。</p>
+<p>事実は変わらない。
+だが、位置づけは変わる。</p>
+<p>この時点では、
+世界の層構造は変わらない。</p>
+<p>個人語りは、
+<strong>層内の再配線</strong>である。</p>
+<h3 id="s2-2" tabindex="-1">2.2 制度回収</h3>
+<p>次に現れるのは制度である。</p>
+<p>制度は、個人の出来事を
+一般化可能な形式へ変換する。</p>
+<ul>
+<li>法</li>
+<li>規則</li>
+<li>ガイドライン</li>
+<li>倫理コード</li>
+<li>教訓</li>
+</ul>
+<p>制度は問う。</p>
+<blockquote>
+<p>これはどの規則に該当するか。
+次にどうすれば防げるか。</p>
+</blockquote>
+<p>ここでは、
+出来事は「例外」から「事例」へと変換される。</p>
+<p>事例になった瞬間、
+それは再現可能性の範囲に入る。</p>
+<p>制度回収は、</p>
+<blockquote>
+<p>不可逆な出来事を再現可能な形式へ圧縮する操作</p>
+</blockquote>
+<p>である。</p>
+<p>位相論的に言えば、</p>
+<blockquote>
+<p>安定点を再定義することで構造を保存する</p>
+</blockquote>
+<p>操作である。</p>
+<p>ここでも層は壊れない。
+安定構造は保たれる。</p>
+<h3 id="s2-3" tabindex="-1">2.3 歴史的物語化</h3>
+<p>さらに上位の回収がある。</p>
+<p>それは歴史である。</p>
+<p>歴史は出来事を
+文明の時間軸に配置する。</p>
+<ul>
+<li>あの事件が転機だった</li>
+<li>あの革命が近代を開いた</li>
+<li>あの人物が時代を象徴した</li>
+</ul>
+<p>ここでは、
+個別は象徴へ変換される。</p>
+<p>象徴は、
+意味の重心となる。</p>
+<p>だが重要なのは、</p>
+<blockquote>
+<p>歴史もまた体系内部で編まれる</p>
+</blockquote>
+<p>という点である。</p>
+<p>歴史は破壊を語るが、
+破壊を回収している。</p>
+<p>革命でさえ、
+後から整然とした物語へ変換される。</p>
+<p>位相的には、</p>
+<blockquote>
+<p>層構造の再記述であって、層再配置ではない</p>
+</blockquote>
+<p>のである。</p>
+<h3 id="s2-4" tabindex="-1">2.4 層内再整合という概念</h3>
+<p>ここで概念を導入する。</p>
+<p><strong>層内再整合</strong>とは、</p>
+<blockquote>
+<p>出来事を既存層の位相構造を壊さずに再配置する操作</p>
+</blockquote>
+<p>である。</p>
+<p>それは、</p>
+<ul>
+<li>局所変形</li>
+<li>安定点の微調整</li>
+<li>語りの再編</li>
+<li>規則の追加</li>
+</ul>
+<p>として現れる。</p>
+<p>だが、
+層そのものは保たれる。</p>
+<p>数式的に言えば、</p>
+<p>既存層 <span class="notation" title="$L_i$" data-tex><span class="expression"><math><msub><mi>L</mi><mi>i</mi></msub></math></span></span> に対して
+自己写像</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;f : L_i \to L_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>f</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>L</mi><mi>i</mi></msub><mo>→</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></div>
+<p>が存在する限り、</p>
+<p>それは層内再整合である。</p>
+<p>ここで重要な境界が現れる。</p>
+<p>留数が発生するのは、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;f : L_i \to L_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>f</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>L</mi><mi>i</mi></msub><mo>→</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></div>
+<p>という自己写像が存在しない場合である。</p>
+<p>つまり、</p>
+<blockquote>
+<p>出来事が既存層に閉じない</p>
+</blockquote>
+<p>ときである。</p>
+<p>本章の結論は単純である。</p>
+<p>日常的不可逆性は、
+回収機構が作動する限り、
+層内で処理される。</p>
+<p>勇者の留数は、
+この回収機構そのものが破綻した地点でしか発生しない。</p>
+<p>次章では、
+その閾値の性質を扱う。</p>
+<figure class="reading-flow-figure diagram support" id="guide-3" tabindex="-1">
+<figcaption><span>読解図　／　2.4節・3.2節</span><b>受付簿が合わないとき、まず何を調べるか</b></figcaption>
+<div class="fork"><div class="station" data-reading-role="key"><b>手紙が一通</b><span>「参加したのに名前がない」</span></div><div class="arms"><div class="chain"><div class="station" data-reading-role="key"><b>来館していた</b><span>受付の記入漏れ</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="column"><b>同じ帳簿で直せる</b><span>行を一つ補う</span></div></div><div class="chain"><div class="station" data-reading-role="key"><b>自宅から読んだ</b><span>会場の受付を通らない</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="column"><b>数える対象を再検討</b><span>参加と来館を区別する</span></div></div></div></div>
+<p class="guide"><b>読み方</b>　図書館の仮想例です。後者も、別の参加名簿が以前からあったなら、その名簿で説明できるかもしれません。最初の帳簿の不足だけで結論を出さずに先へ進みます。</p>
+</figure>
+</section>
+<section id="chapter-3" data-reading-chapter data-short="第3章　閾値の性質" tabindex="-1">
+<h2><span>第3章</span>閾値の性質</h2>
+<details class="chapter-nav"><summary>第3章の節を選ぶ</summary><nav aria-label="第3章の節"><a href="#s3-1">3.1 量ではなく性質</a>
+<a href="#s3-2">3.2 層再配置の有無</a>
+<a href="#s3-3">3.3 回収不能性の定義</a>
+<a href="#s3-4">3.4 通常残差と留数候補の境界</a></nav></details>
+<p>回収機構が作動している限り、
+出来事は層内に留まる。</p>
+<p>では、
+どこからが留数なのか。</p>
+<p>その境界は、
+「大きさ」では決まらない。</p>
+<p>ここで扱うのは、
+閾値の性質である。</p>
+<h3 id="s3-1" tabindex="-1">3.1 量ではなく性質</h3>
+<p>人は直感的に考える。</p>
+<ul>
+<li>被害が大きいから留数なのではないか</li>
+<li>死者が多いから留数なのではないか</li>
+<li>影響範囲が広いから留数なのではないか</li>
+</ul>
+<p>しかし、
+量は決定要因ではない。</p>
+<p>歴史上、
+膨大な死や破壊は、
+制度や物語の中に回収されてきた。</p>
+<p>戦争も革命も、
+最終的には教科書に収まる。</p>
+<p>それらは巨大である。
+だが留数ではない。</p>
+<p>留数の閾値は、
+規模ではなく<strong>位相的性質</strong>で決まる。</p>
+<p>それは、</p>
+<blockquote>
+<p>出来事が層内変形として扱えるかどうか</p>
+</blockquote>
+<p>である。</p>
+<p>位相論的に言えば、</p>
+<p>連続変形（homotopy）で
+吸収可能かどうかが分水嶺となる。</p>
+<p>吸収可能であれば、
+どれほど巨大でも層内である。</p>
+<p>吸収不能であれば、
+どれほど小さくても層外である。</p>
+<p>閾値は、
+量的連続上に存在しない。</p>
+<p>それは質的断絶である。</p>
+<h3 id="s3-2" tabindex="-1">3.2 層再配置の有無</h3>
+<p>ここで決定的な区別を導入する。</p>
+<p><strong>層再配置（Layer Reconfiguration）</strong> とは、</p>
+<blockquote>
+<p>世界を記述していた位相層そのものが再定義されること</p>
+</blockquote>
+<p>である。</p>
+<p>層内再整合は、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;f : L_i \to L_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>f</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>L</mi><mi>i</mi></msub><mo>→</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></div>
+<p>という自己写像が存在する。</p>
+<p>だが層再配置では、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;f : L_i \to L_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>f</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>L</mi><mi>i</mi></msub><mo>→</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></div>
+<p>が存在しない。</p>
+<p>代わりに生じるのは、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;L_i \to L_j&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>L</mi><mi>i</mi></msub><mo>→</mo><msub><mi>L</mi><mi>j</mi></msub></mrow></math></span></span></div>
+<p>という写像であり、</p>
+<p>しかも</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;L_j \not\simeq L_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>L</mi><mi>j</mi></msub><mo>≄</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></div>
+<p>（同相ではない）</p>
+<p>という状態である。</p>
+<p>ここで起きているのは、
+調整ではない。</p>
+<p><strong>世界の記述体系そのものの変更</strong>である。</p>
+<p>この瞬間、
+過去の説明は適用不能となる。</p>
+<p>それでも世界は続く。</p>
+<p>続いてしまう。</p>
+<p>この「続いてしまった」という事実が、
+留数の発生条件である。</p>
+<h3 id="s3-3" tabindex="-1">3.3 回収不能性の定義</h3>
+<p>回収不能性とは何か。</p>
+<p>それは、</p>
+<blockquote>
+<p>出来事を既存層へ再配置する写像が存在しない状態</p>
+</blockquote>
+<p>である。</p>
+<p>より厳密に言えば、</p>
+<div class="math-line"><span class="notation display-math extended" title="$$&#10;\not\exists f : L_i \to L_i \quad \text{such that} \quad f(e) = e'&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>∄</mi><mi>f</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo>→</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math><math display="block" class="tml-display" style="display:block math;"><mtext>such that</mtext></math><math display="block" class="tml-display" style="display:block math;"><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>e</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo>=</mo><msup><mi>e</mi><mo lspace="0em" rspace="0em" class="tml-prime tml-sml-pad">′</mo></msup></mrow></math></span></span></span></div>
+<p>ここで</p>
+<ul>
+<li><span class="notation" title="$e$" data-tex><span class="expression"><math><mi>e</mi></math></span></span> は出来事</li>
+<li><span class="notation" title="$e'$" data-tex><span class="expression"><math><msup><mi>e</mi><mo lspace="0em" rspace="0em" class="tml-prime tml-sml-pad">′</mo></msup></math></span></span> は層内整合後の表現</li>
+</ul>
+<p>である。</p>
+<p>どれだけ語っても、
+どれだけ制度化しても、
+どれだけ歴史化しても、</p>
+<p>出来事は層内の一点へ収束しない。</p>
+<p>それは常にズレる。
+常に溢れる。</p>
+<p>回収不能性とは、
+説明不足ではない。</p>
+<p>既存の説明枠組みが、
+その適用条件を失った可能性を示す状態である。</p>
+<p>重要なのは、</p>
+<p>回収不能性は
+「理解できない」という主観ではない。</p>
+<p>それは構造条件である。</p>
+<p>理解不能でも、
+構造が保たれていれば回収は可能である。</p>
+<p>だが、</p>
+<p>構造が変更されてしまった場合、</p>
+<p>理解は後追いで作られる。
+しかし元の層へは戻れない。</p>
+<p>ここに閾値がある。</p>
+<p>日常的不可逆性は、
+層内で吸収される。</p>
+<p>勇者の留数は、
+層再配置後に残る解析接続不能の事後的事実である。</p>
+<h3 id="s3-4" tabindex="-1">3.4 通常残差と留数候補の境界</h3>
+<p>ここで、数理モデルにおける通常残差と、
+本補稿が扱う留数候補を分離する。</p>
+<p>通常残差とは、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;\varepsilon = y - \hat{y}&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>ε</mi><mo>=</mo><mi>y</mi><mo>−</mo><mover><mi>y</mi><mo stretchy="false" class="chr-sml wbk-sml-acc" style="math-depth:0;">ˆ</mo></mover></mrow></math></span></span></div>
+<p>のように、同じ状態空間、同じ観測座標、
+同じモデル族の内部で生じる差である。</p>
+<p>固定された表現の内部で、</p>
+<ul>
+<li>パラメータ調整</li>
+<li>ノイズモデル</li>
+<li>source / sink</li>
+<li>拡散</li>
+<li>跳躍</li>
+<li>外部介入</li>
+</ul>
+<p>によって説明可能な差は、留数ではない。
+OIJM、OFS、ISTが扱う確率歪み、意図流、
+非平衡差、跳躍、散逸は、まずこの範囲で検証される。</p>
+<p>留数候補が生じるのは、通常説明を検討した後にも、</p>
+<ul>
+<li>状態空間</li>
+<li>観測座標</li>
+<li>変数の意味</li>
+<li>MetaIntent</li>
+<li>可到達集合</li>
+<li>モデル族</li>
+</ul>
+<p>のいずれかを再定義しなければ、
+観測された変化を記述できない場合である。</p>
+<p>このとき留数を、暫定的に</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;R=(R_\phi,R_I)&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>R</mi><mo>=</mo><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>R</mi><mi>ϕ</mi></msub><mo separator="true">,</mo><msub><mi>R</mi><mi>I</mi></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></div>
+<p>と置く。</p>
+<ul>
+<li><span class="notation" title="$R_\phi$" data-tex><span class="expression"><math><msub><mi>R</mi><mi>ϕ</mi></msub></math></span></span> は、旧モデルと新モデルの間で接続構造が変わったという
+<strong>位相変化仮説</strong>である。</li>
+<li><span class="notation" title="$R_I$" data-tex><span class="expression"><math><msub><mi>R</mi><mi>I</mi></msub></math></span></span> は、その仮説を支持または反証するログ、記録、制度差分、
+モデル履歴、物理痕跡などの<strong>情報アンカー</strong>である。</li>
+</ul>
+<p><span class="notation" title="$R_\phi$" data-tex><span class="expression"><math><msub><mi>R</mi><mi>ϕ</mi></msub></math></span></span> は単一の値ではない。
+また、現段階では特定のトポロジカル不変量へ固定しない。
+<span class="notation" title="$R_I$" data-tex><span class="expression"><math><msub><mi>R</mi><mi>I</mi></msub></math></span></span> は観測可能だが、単独で位相変化を証明しない。</p>
+<p>位相変化仮説は、情報アンカーに現れるはずの痕跡と、
+反証条件を持たなければならない。
+予測された痕跡が現れない場合、
+あるいは同じ痕跡が位相変化なしに説明できる場合、
+<span class="notation" title="$R_\phi$" data-tex><span class="expression"><math><msub><mi>R</mi><mi>ϕ</mi></msub></math></span></span> は弱化または棄却される。</p>
+<p>したがって、</p>
+<blockquote>
+<p>説明できないものを留数と呼ぶのではない。
+どの説明を試し、何が破れ、何が残ったかを示すことによってのみ、
+留数候補は成立する。</p>
+</blockquote>
+<p>未解決であることは許される。
+しかし未解決であることは、
+無期限の反証免除を意味しない。</p>
+<p>第I部の目的はここで完了する。</p>
+<p>次部では、
+数理モデルとの接続と断絶を扱う。</p>
+<aside class="support example content-callout content-callout--column" aria-label="式の読み方">
+<strong class="callout-label">式の読み方　／　3.4節</strong><b>2人の差と、比べられない二つの数</b><p>来館者の予測 ŷ が 10 人、観測 y が 12 人なら、残差 ε は 12 − 10 で +2 人です。ところが、12 人が自宅からの参加も含む総数なら、予測と観測で数えているものが異なります。先に来館者どうしを比べられるようにします。</p>
+</aside>
+<figure class="reading-flow-figure diagram support" id="guide-5" tabindex="-1">
+<figcaption><span>読解図　／　3.4節</span><b>仮説を立てたら、弱まる条件も置く</b></figcaption>
+<div class="chain"><div class="station" data-reading-role="key"><b>通常の説明を試す</b><span>記入漏れや既存の別冊を探す</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="column"><b>仮説 R<sub>φ</sub></b><span>参加の定義を変える必要が生じた</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="example"><b>情報アンカー R<sub>I</sub></b><span>旧規約・新規約と受付の履歴を照合</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="key"><b>再検討</b><span>昔から遠隔参加を記せたなら見立てを弱める</span></div></div>
+<p class="guide"><b>読み方</b>　図書館の仮想例です。R の括弧には仮説と記録が並びます。二つを足して点数にする式ではありません。ほかの説明で同じ記録を説明できるなら、仮説を保留したり退けたりできます。</p>
+</figure>
+</section>
+<section id="chapter-4" data-reading-chapter data-short="第4章　状態空間モデルの限界" tabindex="-1">
+<p class="division">第II部　数理との接続と断絶</p>
+<p>第I部では、
+日常的不可逆性と留数を分離した。</p>
+<p>ここからは、
+数理モデルがどこまで有効かを明確にする。</p>
+<p>本補稿は反数理ではない。
+数理の射程を正確に限定する。</p>
+<h2><span>第4章</span>状態空間モデルの限界</h2>
+<details class="chapter-nav"><summary>第4章の節を選ぶ</summary><nav aria-label="第4章の節"><a href="#s4-1">4.1 写像モデルの有効範囲</a>
+<a href="#s4-2">4.2 臨界前／臨界後の分離</a>
+<a href="#s4-3">4.3 適用不能点としての勇者</a></nav></details>
+<p>世界を状態空間で表すことは可能である。</p>
+<p>ある時刻 <span class="notation" title="$t$" data-tex><span class="expression"><math><mi>t</mi></math></span></span> における状態を <span class="notation" title="$x_t$" data-tex><span class="expression"><math><msub><mi>x</mi><mi>t</mi></msub></math></span></span> とし、
+時間発展を</p>
+<div class="math-line"><span class="notation display-math extended" title="$$&#10;x_{t+1} = F(x_t)&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><msub><mi>x</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo>=</mo><mi>F</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>x</mi><mi>t</mi></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></span></div>
+<p>と表す。</p>
+<p>これは十分に強力な記述である。</p>
+<p>だが、
+それはどこまで有効なのか。</p>
+<h3 id="s4-1" tabindex="-1">4.1 写像モデルの有効範囲</h3>
+<p>状態空間モデルは、</p>
+<ul>
+<li>力学系</li>
+<li>確率過程</li>
+<li>意図密度場</li>
+<li>位相転移</li>
+</ul>
+<p>を扱える。</p>
+<p>多層勇者・魔王位相論においても、</p>
+<ul>
+<li>意図密度 <span class="notation" title="$\rho(x,t)$" data-tex><span class="expression"><math><mrow><mi>ρ</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></li>
+<li>意味勾配 <span class="notation" title="$\nabla Meaning$" data-tex><span class="expression"><math><mrow><mo form="prefix" stretchy="false">∇</mo><mi>M</mi><mi>e</mi><mi>a</mi><mi>n</mi><mi>i</mi><mi>n</mi><mi>g</mi></mrow></math></span></span></li>
+<li>臨界条件</li>
+<li>相転移</li>
+</ul>
+<p>は状態空間上で定式化可能である。</p>
+<p>相転移もまた、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;F : X \to X&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>F</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>X</mi><mo>→</mo><mi>X</mi></mrow></math></span></span></div>
+<p>という写像の性質変化として扱える。</p>
+<p>この範囲では、
+理論は十分に機能する。</p>
+<p>転移は記述できる。
+臨界は計測できる。
+層再配置も形式的に扱える。</p>
+<p>しかし、</p>
+<p>ここに前提がある。</p>
+<blockquote>
+<p>写像 <span class="notation" title="$F$" data-tex><span class="expression"><math><mi>F</mi></math></span></span> が定義され続けること</p>
+</blockquote>
+<p>である。</p>
+<p>つまり、
+世界が同じ記述枠組みに属していることが
+暗黙の前提となっている。</p>
+<h3 id="s4-2" tabindex="-1">4.2 臨界前／臨界後の分離</h3>
+<p>臨界前では、</p>
+<div class="math-line"><span class="notation display-math extended" title="$$&#10;x_{t+1} = F(x_t)&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><msub><mi>x</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo>=</mo><mi>F</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>x</mi><mi>t</mi></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></span></div>
+<p>は意味を持つ。</p>
+<p>臨界後も、
+形式上は同じ式を書ける。</p>
+<p>だが問題はここにある。</p>
+<p>臨界後の世界では、</p>
+<blockquote>
+<p><span class="notation" title="$F$" data-tex><span class="expression"><math><mi>F</mi></math></span></span> そのものの意味が変わっている</p>
+</blockquote>
+<p>可能性がある。</p>
+<p>すなわち、</p>
+<ul>
+<li>状態空間 <span class="notation" title="$X$" data-tex><span class="expression"><math><mi>X</mi></math></span></span> が再定義される</li>
+<li>変数の意味が変わる</li>
+<li>観測座標が変更される</li>
+</ul>
+<p>このとき、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;F : X \to X&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>F</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><mi>X</mi><mo>→</mo><mi>X</mi></mrow></math></span></span></div>
+<p>は形式的には存在しても、
+実質的には別の写像である。</p>
+<p>臨界前と臨界後は、
+同一の動力学ではない。</p>
+<p>位相的に言えば、</p>
+<blockquote>
+<p>空間そのものが変わっている</p>
+</blockquote>
+<p>のである。</p>
+<p>ここで重要なのは、</p>
+<p>相転移は記述可能だが、
+転移後の世界が
+転移前の理論で完全に解析接続できるとは限らない</p>
+<p>という点である。</p>
+<p>この断絶が、
+留数の出現条件となる。</p>
+<h3 id="s4-3" tabindex="-1">4.3 適用不能点としての勇者</h3>
+<p>勇者を数理的に表す誘惑がある。</p>
+<ul>
+<li>臨界点</li>
+<li>特異点</li>
+<li>不安定平衡点</li>
+<li>分岐点</li>
+</ul>
+<p>いずれも魅力的である。</p>
+<p>だが、
+これらはすべて</p>
+<blockquote>
+<p>定義された空間内の点</p>
+</blockquote>
+<p>である。</p>
+<p>勇者はそれとは異なる。</p>
+<p>勇者とは、</p>
+<blockquote>
+<p>既存の状態空間において
+写像の適用が保証されない地点</p>
+</blockquote>
+<p>である。</p>
+<p>つまり、</p>
+<div class="math-line"><span class="notation display-math extended" title="$$&#10;x_{t+1} = F(x_t)&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><msub><mi>x</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo>=</mo><mi>F</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>x</mi><mi>t</mi></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></span></div>
+<p>が</p>
+<p>意味を持たなくなる地点である。</p>
+<p>ここで重要なのは、</p>
+<p>勇者は写像を壊す存在ではない。</p>
+<p>勇者は</p>
+<blockquote>
+<p>写像が自らの適用条件を失う地点</p>
+</blockquote>
+<p>なのである。</p>
+<p>それでも世界は進む。</p>
+<p>進んだ後、
+新たな写像 <span class="notation" title="$F'$" data-tex><span class="expression"><math><msup><mi>F</mi><mo lspace="0em" rspace="0em" class="tml-prime tml-med-pad">′</mo></msup></math></span></span> が定義される。</p>
+<p>だが、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;F' \neq F&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><msup><mi>F</mi><mo lspace="0em" rspace="0em" class="tml-prime tml-med-pad">′</mo></msup><mo>≠</mo><mi>F</mi></mrow></math></span></span></div>
+<p>である。</p>
+<p>この不連続性を
+事後的にしか認識できないこと。</p>
+<p>それが、
+留数の発生条件である。</p>
+<p>本章の結論は単純である。</p>
+<p>状態空間モデルは
+臨界までを扱える。</p>
+<p>勇者は
+そのモデルの適用条件が崩れる地点である。</p>
+<p>そして留数は、
+その崩壊後にも世界が続いたという
+事後的事実である。</p>
+<p>次章では、
+確率過程との接続と限界を扱う。</p>
+</section>
+<section id="chapter-5" data-reading-chapter data-short="第5章　確率過程の限界" tabindex="-1">
+<h2><span>第5章</span>確率過程の限界</h2>
+<details class="chapter-nav"><summary>第5章の節を選ぶ</summary><nav aria-label="第5章の節"><a href="#s5-1">5.1 分布変化と留数の差</a>
+<a href="#s5-2">5.2 観測可能性の限界</a>
+<a href="#s5-3">5.3 IST的確率歪みとの境界</a></nav></details>
+<p>状態空間モデルが臨界までを扱えるとすれば、
+確率過程は「変化の程度」を扱える。</p>
+<p>分布の歪み、
+期待値の移動、
+エントロピーの増減。</p>
+<p>それらは精密に計測できる。</p>
+<p>だが、
+留数はそこに収まるのか。</p>
+<h3 id="s5-1" tabindex="-1">5.1 分布変化と留数の差</h3>
+<p>確率過程において、
+世界は分布として表現される。</p>
+<p>時刻 <span class="notation" title="$t$" data-tex><span class="expression"><math><mi>t</mi></math></span></span> における状態分布を</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;P_t(x)&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>P</mi><mi>t</mi></msub><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></div>
+<p>とする。</p>
+<p>変化は</p>
+<div class="math-line"><span class="notation display-math extended" title="$$&#10;P_{t+1}(x) = T(P_t)&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>P</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo>=</mo><mi>T</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>P</mi><mi>t</mi></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></span></div>
+<p>という写像で記述できる。</p>
+<p>また、変化の程度は</p>
+<ul>
+<li>KLダイバージェンス</li>
+<li>ワッサースタイン距離</li>
+<li>エントロピー変化</li>
+</ul>
+<p>などで定量化できる。</p>
+<p>分布がどれほど大きく変化しても、
+それは依然として</p>
+<blockquote>
+<p>同一の確率空間上の変化</p>
+</blockquote>
+<p>である。</p>
+<p>ここに重要な違いがある。</p>
+<p>留数は、</p>
+<blockquote>
+<p>分布の変化量ではない。</p>
+</blockquote>
+<p>それは、</p>
+<blockquote>
+<p>分布を定義していた空間の変更</p>
+</blockquote>
+<p>である。</p>
+<p>つまり、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;P_t \in \mathcal{P}(X)&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>P</mi><mi>t</mi></msub><mo>∈</mo><mi class="mathcal">𝒫</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>X</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></div>
+<p>という前提そのものが崩れる。</p>
+<p>どれほどKL値が大きくても、
+確率空間が保たれている限り、
+それは留数ではない。</p>
+<p>留数は、
+距離で測れない。</p>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　第4〜5章</strong><b>割合が逆転しても同じ物差しで読める</b><p>もともと「来館」と「遠隔」の二欄があったとします。十人の参加者のうち遠隔が一人から九人に増えても、以前の二欄で集計できます。割合の変わり方が大きいことは、記録する枠が壊れた証拠にはなりません。</p>
+</aside>
+<h3 id="s5-2" tabindex="-1">5.2 観測可能性の限界</h3>
+<p>確率過程は、
+観測可能性を前提とする。</p>
+<p>観測とは、</p>
+<blockquote>
+<p>状態を既存の座標系に写像すること</p>
+</blockquote>
+<p>である。</p>
+<p>だが層再配置が起きた場合、</p>
+<ul>
+<li>座標系が変わる</li>
+<li>変数の意味が変わる</li>
+<li>分類体系が変わる</li>
+</ul>
+<p>このとき、</p>
+<p>旧分布と新分布を
+同一空間上で比較することはできない。</p>
+<p>形式上は比較できても、
+意味上は一致しない。</p>
+<p>観測可能性が崩れたとき、
+その座標系に基づく確率過程モデルは
+適用条件を失う。</p>
+<p>重要なのは、</p>
+<p>留数は</p>
+<blockquote>
+<p>「観測できない」から存在するのではない</p>
+</blockquote>
+<p>という点である。</p>
+<p>むしろ逆である。</p>
+<p>留数とは、</p>
+<blockquote>
+<p>観測体系の再定義後にも消えなかった
+事後的差分</p>
+</blockquote>
+<p>である。</p>
+<p>観測が追いついたあとも、
+なお旧モデルだけでは説明し尽くされずに残る。</p>
+<p>これが、
+分布変化との決定的差異である。</p>
+<h3 id="s5-3" tabindex="-1">5.3 IST的確率歪みとの境界</h3>
+<p>Intentional Spacetime Theory（IST）では、</p>
+<p>未来可能性分布は</p>
+<div class="math-line"><span class="notation display-math wide-equation" title="$$&#10;P_M(x_{t+\Delta}) = P_0(x_{t+\Delta}) \cdot e^{\beta \cdot Meaning(x_{t+\Delta})}&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>P</mi><mi>M</mi></msub><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>x</mi><mrow><mi>t</mi><mo>+</mo><mrow><mi mathvariant="normal">Δ</mi><mspace></mspace></mrow></mrow></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo>=</mo></mrow></math><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>P</mi><mn>0</mn></msub><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>x</mi><mrow><mi>t</mi><mo>+</mo><mrow><mi mathvariant="normal">Δ</mi><mspace></mspace></mrow></mrow></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo form="prefix" stretchy="false">⋅</mo><msup><mi>e</mi><mrow class="tml-sml-pad"><mi>β</mi><mo>⋅</mo><mi>M</mi><mi>e</mi><mi>a</mi><mi>n</mi><mi>i</mi><mi>n</mi><mi>g</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>x</mi><mrow><mi>t</mi><mo>+</mo><mrow><mi mathvariant="normal">Δ</mi><mspace></mspace></mrow></mrow></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></msup></mrow></math></span></span></span></div>
+<p>と再定義される。</p>
+<p>意味は、
+確率分布を歪める評価関数である。</p>
+<p>自由意志とは、</p>
+<blockquote>
+<p>意味による確率歪み</p>
+</blockquote>
+<p>である。</p>
+<p>この枠組みは強力である。</p>
+<p>意図の起源も、
+未来分布の歪みとして記述できる。</p>
+<p>だが、
+ここでも前提がある。</p>
+<p>それは、</p>
+<blockquote>
+<p>分布が定義され続けること</p>
+</blockquote>
+<p>である。</p>
+<p>ISTは、
+意味による歪みを扱う。</p>
+<p>だが留数は、</p>
+<blockquote>
+<p>歪みの結果として
+分布の定義空間そのものが再構成された後に残る</p>
+</blockquote>
+<p>ものである。</p>
+<p>ISTは固定された表現の内部で、
+臨界、跳躍、散逸、位相変化の候補までを扱える。</p>
+<p>留数は、</p>
+<blockquote>
+<p>ISTのモデルが事後的に再調整されたとき、
+旧モデルと新モデルの間で失われた接続と、
+その再調整後にも残る未整合</p>
+</blockquote>
+<p>である。</p>
+<p>これはISTの否定ではない。</p>
+<p>むしろ、</p>
+<blockquote>
+<p>ISTが世界を記述できる条件を示す境界</p>
+</blockquote>
+<p>である。</p>
+<p>個々の確率歪みモデルは、
+世界が同一の可能性空間にあることを前提とする。</p>
+<p>留数は、
+その可能性空間を更新した履歴と、
+更新後にも消えない差分に現れる。</p>
+<p>ここに、
+確率過程の限界がある。</p>
+<p>次章では、
+数学的留数との比較を通じて
+さらに誘惑と拒否を明確化する。</p>
+</section>
+<section id="chapter-6" data-reading-chapter data-short="第6章　位相的誘惑と拒否" tabindex="-1">
+<h2><span>第6章</span>位相的誘惑と拒否</h2>
+<details class="chapter-nav"><summary>第6章の節を選ぶ</summary><nav aria-label="第6章の節"><a href="#s6-1">6.1 数学的留数との比較</a>
+<a href="#s6-2">6.2 再現性の破綻</a>
+<a href="#s6-3">6.3 値非決定性の確定</a></nav></details>
+<p>ここまでで、
+状態空間モデルと確率過程の射程を限定した。</p>
+<p>だが、なお強い誘惑が残る。</p>
+<p>それは、</p>
+<blockquote>
+<p>「留数」という語を数学的に回収できるのではないか</p>
+</blockquote>
+<p>という誘惑である。</p>
+<p>この章では、
+その誘惑を明確に認め、
+明確に拒否する。</p>
+<h3 id="s6-1" tabindex="-1">6.1 数学的留数との比較</h3>
+<p>複素解析における留数は、
+特異点を含む閉曲線積分によって定義される。</p>
+<p>ある関数 <span class="notation" title="$f(z)$" data-tex><span class="expression"><math><mrow><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span> が特異点 <span class="notation" title="$z_0$" data-tex><span class="expression"><math><msub><mi>z</mi><mn>0</mn></msub></math></span></span> を持つとき、</p>
+<div class="math-line"><span class="notation display-math wide-equation" title="$$&#10;\oint_{\gamma} f(z),dz = 2\pi i \cdot \text{Res}(f, z_0)&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mo movablelimits="false">∮</mo><mi>γ</mi></msub><mi>f</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>z</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow><mo separator="true">,</mo></mrow></math><math display="block" class="tml-display" style="display:block math;"><mrow><mi>d</mi><mi>z</mi></mrow></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo>=</mo><mn>2</mn><mi>π</mi><mi>i</mi><mo>⋅</mo><mtext>Res</mtext><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>f</mi><mo separator="true">,</mo><msub><mi>z</mi><mn>0</mn></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></span></div>
+<p>が成立する。</p>
+<p>ここでは、</p>
+<ul>
+<li>特異点は定義可能である</li>
+<li>積分経路は選択可能である</li>
+<li>留数は計算可能である</li>
+<li>結果は再現可能である</li>
+</ul>
+<p>つまり、</p>
+<blockquote>
+<p>留数は値として確定する</p>
+</blockquote>
+<p>のである。</p>
+<p>この構造はあまりに美しい。</p>
+<p>勇者＝特異点
+文明＝閉曲線
+歴史＝積分</p>
+<p>という比喩は強力である。</p>
+<p>だが、ここで断絶がある。</p>
+<p>数学的留数は、</p>
+<blockquote>
+<p>既に定義された関数空間の内部で計算される</p>
+</blockquote>
+<p>勇者の留数は、</p>
+<blockquote>
+<p>関数空間そのものが変更された後に
+なお残る差分</p>
+</blockquote>
+<p>である。</p>
+<p>数学的留数は、
+計算できるから留数である。</p>
+<p>勇者の留数は、
+計算できないから留数である。</p>
+<p>この差異は本質的である。</p>
+<figure class="reading-flow-figure diagram support" id="guide-7" tabindex="-1">
+<figcaption><span>読解図　／　6.1節</span><b>「一周する」という共通点の先を読む</b></figcaption>
+<div class="trio"><div class="station" data-reading-role="key"><b>数学的な留数</b><span>関数と経路を定め、特異点について値を計算する</span></div><div class="station" data-reading-role="column"><b>勇者の留数</b><span>一周したあとで、以前の説明が通じる範囲を問い直す</span></div></div>
+<p class="guide"><b>読み方</b>　本篇が数学から借りるのは、特異点の周りを一周するという見方です。文明の出来事を関数に当てはめ、右辺の値を算出する手順は示していません。</p>
+</figure>
+<h3 id="s6-2" tabindex="-1">6.2 再現性の破綻</h3>
+<p>数学的構造は、
+再現性を前提とする。</p>
+<p>同じ条件、
+同じ経路、
+同じ関数であれば、</p>
+<p>同じ値が得られる。</p>
+<p>しかし、勇者の留数は</p>
+<blockquote>
+<p>同じ条件を再現できない</p>
+</blockquote>
+<p>という性質を持つ。</p>
+<p>なぜなら、</p>
+<ul>
+<li>層が再配置された</li>
+<li>座標系が変更された</li>
+<li>意味体系が更新された</li>
+</ul>
+<p>からである。</p>
+<p>たとえ表面的に同じ状況を作っても、
+それは別の層である。</p>
+<p>ここに三重の非再現性がある。</p>
+<ol>
+<li>主体は再現できない</li>
+<li>状態は再現できない</li>
+<li>条件は再現できない</li>
+</ol>
+<p>ゆえに、</p>
+<p>勇者の留数は
+積分によって得られる値ではない。</p>
+<p>それは、</p>
+<blockquote>
+<p>再演不能な出来事の
+事後的不可逆性</p>
+</blockquote>
+<p>である。</p>
+<p>再現可能なものは、
+必ず制度化される。</p>
+<p>制度化されたものは、
+層内へ回収される。</p>
+<p>勇者の留数は、
+再現不能であるがゆえに
+回収不能である。</p>
+<h3 id="s6-3" tabindex="-1">6.3 値非決定性の確定</h3>
+<p>最後に、
+最も重要な拒否を行う。</p>
+<p>それは、</p>
+<blockquote>
+<p>留数を値として確定しない</p>
+</blockquote>
+<p>という決定である。</p>
+<p>留数は、</p>
+<ul>
+<li>大きさを持たない</li>
+<li>符号を持たない</li>
+<li>比較尺度を持たない</li>
+</ul>
+<p>もし値を与えれば、</p>
+<ul>
+<li>比較が生まれる</li>
+<li>最適化が始まる</li>
+<li>KPI化が進む</li>
+<li>制度化が起こる</li>
+</ul>
+<p>その瞬間、
+留数は留数ではなくなる。</p>
+<p>したがって、</p>
+<p>留数は</p>
+<blockquote>
+<p>値として未定義であることを
+意図的に保持する</p>
+</blockquote>
+<p>必要がある。</p>
+<p>これは無力ではない。</p>
+<p>むしろ逆である。</p>
+<p>値を持たないからこそ、
+留数は消去されない。</p>
+<p>数理の内部に回収されない。</p>
+<p>ここで確定する。</p>
+<p>勇者の留数は、</p>
+<ul>
+<li>特異点ではない</li>
+<li>積分値ではない</li>
+<li>不変量ではない</li>
+</ul>
+<p>それは、</p>
+<blockquote>
+<p>世界が解析接続不能となったにもかかわらず
+なお一周してしまったという事実</p>
+</blockquote>
+<p>その事実のみが残る。</p>
+<p>第II部はここで終わる。</p>
+<p>数理は否定されない。
+だが射程は限定された。</p>
+<p>次部では、
+留数を構造的に再定義する。</p>
+</section>
+<section id="chapter-7" data-reading-chapter data-short="第7章　新定義" tabindex="-1">
+<p class="division">第III部　留数の構造的再定義</p>
+<p>第II部において、
+数理の射程は限定された。</p>
+<p>ここからは、
+否定ではなく再定義に入る。</p>
+<p>留数は「説明不能なもの」ではない。
+説明の形式が変更された後にのみ現れる、
+構造的状態である。</p>
+<h2><span>第7章</span>新定義</h2>
+<details class="chapter-nav"><summary>第7章の節を選ぶ</summary><nav aria-label="第7章の節"><a href="#s7-1">7.1 層再配置と解析接続不能</a>
+<a href="#s7-2">7.2 ΔΦと値の不可視性</a>
+<a href="#s7-3">7.3 結果としてのみ存在する</a></nav></details>
+<p>勇者の留数は、
+量ではない。
+感情でもない。
+記憶でもない。</p>
+<p>それは構造である。</p>
+<p>本章では、
+その最小定義を与える。</p>
+<h3 id="s7-1" tabindex="-1">7.1 層再配置と解析接続不能</h3>
+<p>第I部で導入した層概念を用いる。</p>
+<p>世界は、
+複数の位相層</p>
+<div class="math-line"><span class="notation display-math extended" title="$$&#10;World = \bigcup_{i \in I} L_i&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>W</mi><mi>o</mi><mi>r</mi><mi>l</mi><mi>d</mi></mrow></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo>=</mo><mrow><munder><mo movablelimits="false">⋃</mo><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow></munder></mrow><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></span></div>
+<p>として表現される。</p>
+<p>通常の変化は、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;f : L_i \to L_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>f</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>L</mi><mi>i</mi></msub><mo>→</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></div>
+<p>という層内写像で処理される。</p>
+<p>だが層再配置が疑われるとき、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;L_i \to L_j&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>L</mi><mi>i</mi></msub><mo>→</mo><msub><mi>L</mi><mi>j</mi></msub></mrow></math></span></span></div>
+<p>という移行を仮定する。</p>
+<p>しかも、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;L_j \not\simeq L_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>L</mi><mi>j</mi></msub><mo>≄</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></div>
+<p>（同相ではない）</p>
+<p>という断絶は、ここでは確定事実ではなく
+検証されるべき位相変化仮説である。</p>
+<p>ここで重要なのは、</p>
+<p>層移行そのものではない。</p>
+<p>層移行は位相論で扱える。</p>
+<p>留数は、</p>
+<blockquote>
+<p>層移行後に
+旧層への解析接続が存在しないという事実</p>
+</blockquote>
+<p>である。</p>
+<p>形式的に言えば、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;\not\exists G : L_j \to L_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>∄</mi><mi>G</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>L</mi><mi>j</mi></msub><mo>→</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></div>
+<p>が存在しないことを情報アンカーによって支持できるとき、</p>
+<p>旧層の説明体系は閉じない。</p>
+<p>それでも世界は継続する。</p>
+<p>この「継続してしまった」という事後性が、
+留数の発生条件である。</p>
+<aside class="support example content-callout content-callout--column" aria-label="式の読み方">
+<strong class="callout-label">式の読み方　／　7.1節</strong><b>戻す向きの矢印に注目する</b><p>Lᵢ を以前の説明、Lⱼ を新しい説明と見ます。問われるのは、新しい関係を保ったまま古い説明に戻せるかです。たとえば遠隔参加者の行を削れば古い帳簿に収まりますが、その人が参加したという関係を失います。本文の記号は、どんな対応も数学的に作れないことの証明にはなりません。</p>
+</aside>
+<h3 id="s7-2" tabindex="-1">7.2 ΔΦと値の不可視性</h3>
+<p>位相論において、
+相転移は</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;\Delta \Phi \neq 0&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mrow><mi mathvariant="normal">Δ</mi><mspace></mspace></mrow><mrow><mi mathvariant="normal">Φ</mi><mspace></mspace></mrow><mo>≠</mo><mn>0</mn></mrow></math></span></span></div>
+<p>として記述される。</p>
+<p>構造エネルギー差、
+意味ポテンシャル差、
+安定性の変更。</p>
+<p>ここまでは理論が扱える。</p>
+<p>だが留数は、</p>
+<blockquote>
+<p><span class="notation" title="$\Delta \Phi$" data-tex><span class="expression"><math><mrow><mrow><mi mathvariant="normal">Δ</mi><mspace></mspace></mrow><mrow><mi mathvariant="normal">Φ</mi><mspace></mspace></mrow></mrow></math></span></span> の値そのものではない。</p>
+</blockquote>
+<p>なぜなら、</p>
+<p><span class="notation" title="$\Delta \Phi$" data-tex><span class="expression"><math><mrow><mrow><mi mathvariant="normal">Δ</mi><mspace></mspace></mrow><mrow><mi mathvariant="normal">Φ</mi><mspace></mspace></mrow></mrow></math></span></span> は
+転移の量的差を示すが、</p>
+<p>留数は</p>
+<blockquote>
+<p>転移後に
+旧理論でその値を評価できない状態</p>
+</blockquote>
+<p>を示すからである。</p>
+<p>言い換えれば、</p>
+<p><span class="notation" title="$\Delta \Phi$" data-tex><span class="expression"><math><mrow><mrow><mi mathvariant="normal">Δ</mi><mspace></mspace></mrow><mrow><mi mathvariant="normal">Φ</mi><mspace></mspace></mrow></mrow></math></span></span> は
+理論内で定義される量である。</p>
+<p>留数は</p>
+<blockquote>
+<p>旧理論の外に押し出され、
+新理論への変更履歴にも残る差分</p>
+</blockquote>
+<p>である。</p>
+<p>不可視性とは、
+観測不能という意味ではない。</p>
+<p>それは</p>
+<blockquote>
+<p>既存の測定枠組みで
+定義不能であること</p>
+</blockquote>
+<p>を意味する。</p>
+<p>ここで、
+留数は値ではないことが再確認される。</p>
+<h3 id="s7-3" tabindex="-1">7.3 結果としてのみ存在する</h3>
+<p>留数は、
+出来事の瞬間には存在しない。</p>
+<p>それは、</p>
+<blockquote>
+<p>世界が一周した後にのみ
+認識される</p>
+</blockquote>
+<p>事後的構造である。</p>
+<p>勇者の瞬間には、
+それが留数になるかどうかは分からない。</p>
+<p>後になって、</p>
+<ul>
+<li>元の説明へ戻れない</li>
+<li>元の理論が閉じない</li>
+<li>元の安定点が復元できない</li>
+</ul>
+<p>ことが判明する。</p>
+<p>そのとき初めて、</p>
+<blockquote>
+<p>留数があった</p>
+</blockquote>
+<p>と語られる。</p>
+<p>重要なのは、</p>
+<p>留数は</p>
+<ul>
+<li>発生時点で留数と確定できない</li>
+<li>単一の値として計測できない</li>
+<li>位相変化の内容を事前に固定できない</li>
+</ul>
+<p>という点である。</p>
+<p>一方で、位相変化仮説は、
+将来観測される情報アンカーを予測できる。
+その予測が外れたなら、
+留数仮説は修正または棄却される。</p>
+<p>それは</p>
+<blockquote>
+<p>結果としてのみ存在する</p>
+</blockquote>
+<p>存在様式を持つ。</p>
+<p>この事後性が、
+数学的留数との決定的差異である。</p>
+<p>数学的留数は
+積分によって得られる。</p>
+<p>勇者の留数は</p>
+<blockquote>
+<p>世界が回ってしまったという
+事後的事実</p>
+</blockquote>
+<p>としてのみ確定する。</p>
+<p>この留数は一点的事象ではない。</p>
+<p>スケールを変えても残り続けるという意味で、</p>
+<p>それはフラクタルに振る舞う。</p>
+<p>第III部はここから深化する。</p>
+<p>次章では、
+留数が量ではなく「状態」である理由を扱う。</p>
+</section>
+<section id="chapter-8" data-reading-chapter data-short="第8章　量ではなく状態" tabindex="-1">
+<h2><span>第8章</span>量ではなく状態</h2>
+<details class="chapter-nav"><summary>第8章の節を選ぶ</summary><nav aria-label="第8章の節"><a href="#s8-1">8.1 不変量ではない理由</a>
+<a href="#s8-2">8.2 ノイズではない理由</a>
+<a href="#s8-3">8.3 平均化不能性</a></nav></details>
+<p>留数を値として拒否したあとに、
+なお残る問いがある。</p>
+<p>では、留数は何なのか。</p>
+<p>それは「無」ではない。
+それは「感情」でもない。</p>
+<p>留数は、</p>
+<blockquote>
+<p>量ではなく、状態である。</p>
+</blockquote>
+<p>本章ではその意味を明確にする。</p>
+<h3 id="s8-1" tabindex="-1">8.1 不変量ではない理由</h3>
+<p>理論は、不変量を求める。</p>
+<ul>
+<li>保存量</li>
+<li>対称性</li>
+<li>トポロジカル不変量</li>
+<li>ホモロジー類</li>
+</ul>
+<p>不変量は、
+変化を越えて残る構造を示す。</p>
+<p>だが留数は、
+単一の不変量ではない。</p>
+<p>なぜなら、</p>
+<p>不変量は</p>
+<blockquote>
+<p>既存空間内で定義される</p>
+</blockquote>
+<p>からである。</p>
+<p>留数は、</p>
+<blockquote>
+<p>空間が変更された後に
+旧空間へ戻れないという状態</p>
+</blockquote>
+<p>である。</p>
+<p>位相変化仮説 <span class="notation" title="$R_\phi$" data-tex><span class="expression"><math><msub><mi>R</mi><mi>ϕ</mi></msub></math></span></span> は、
+接続、可到達性、位相クラスなど、
+どの構造が保存されなかったかを問う。
+情報アンカー <span class="notation" title="$R_I$" data-tex><span class="expression"><math><msub><mi>R</mi><mi>I</mi></msub></math></span></span> は、
+比較、記録、伝達を可能にする。</p>
+<p>しかし、<span class="notation" title="$R_I$" data-tex><span class="expression"><math><msub><mi>R</mi><mi>I</mi></msub></math></span></span> を蓄積しただけで
+<span class="notation" title="$R_\phi$" data-tex><span class="expression"><math><msub><mi>R</mi><mi>ϕ</mi></msub></math></span></span> が一意に決まるわけではない。</p>
+<p>それは</p>
+<blockquote>
+<p>旧モデルへ単純に再帰できないという
+位相変化仮説</p>
+</blockquote>
+<p>である。</p>
+<p>候補となる不変量は計算可能である。
+だが、その一つを留数全体と同一視してはならない。</p>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　8.1節</strong><b>手紙が十通そろったとしても</b><p>同じ日に「自宅から聞いた」という手紙が十通届きました。配信の開始を示すのか、以前からあった電話参加を初めて記録したのか。古い事業日誌や案内文を探すまでは、二つの読みが残ります。</p>
+</aside>
+<h3 id="s8-2" tabindex="-1">8.2 ノイズではない理由</h3>
+<p>もう一つの誤解がある。</p>
+<p>値にならないなら、
+それはノイズではないか。</p>
+<p>ノイズとは、</p>
+<blockquote>
+<p>測定誤差
+外乱
+無視可能な揺らぎ</p>
+</blockquote>
+<p>である。</p>
+<p>だが留数は、
+誤差ではない。</p>
+<p>なぜなら、</p>
+<p>ノイズは</p>
+<blockquote>
+<p>平均化すれば消える</p>
+</blockquote>
+<p>からである。</p>
+<p>留数は、
+平均化しても消えない。</p>
+<p>むしろ逆である。</p>
+<p>平均化を試みたとき、
+構造の破綻が露呈する。</p>
+<p>留数は、</p>
+<blockquote>
+<p>系の安定構造が
+旧層に閉じないという事実</p>
+</blockquote>
+<p>そのものだからである。</p>
+<p>ノイズは揺らぎである。
+留数は断絶である。</p>
+<p>ノイズはモデル内部の変動。
+留数候補は旧モデル外部への押し出し。</p>
+<p>両者は根本的に異なる。</p>
+<h3 id="s8-3" tabindex="-1">8.3 平均化不能性</h3>
+<p>量ではないことの帰結として、
+留数は平均化できない。</p>
+<p>たとえば、</p>
+<ul>
+<li>複数の勇者の留数を足し合わせる</li>
+<li>文明間で比較する</li>
+<li>強度をランキングする</li>
+</ul>
+<p>これらはすべて、
+値として扱う試みである。</p>
+<p>だが、</p>
+<p>留数は</p>
+<blockquote>
+<p>層再配置後の構造状態</p>
+</blockquote>
+<p>である。</p>
+<p>構造状態は、
+単純加算できない。</p>
+<p>二つの層再配置があったとしても、
+その結果は</p>
+<ul>
+<li>加算</li>
+<li>相殺</li>
+<li>干渉</li>
+<li>新たな層形成</li>
+</ul>
+<p>いずれかであり、
+単純な数値演算に還元されない。</p>
+<p>平均とは、</p>
+<blockquote>
+<p>同一空間内の量に対してのみ定義可能</p>
+</blockquote>
+<p>である。</p>
+<p>留数は、
+同一空間に属さない。</p>
+<p>ゆえに、</p>
+<ul>
+<li>期待値は定義できない</li>
+<li>分散は定義できない</li>
+<li>強度比較は成立しない</li>
+</ul>
+<p>この平均化不能性こそが、
+留数を制度化から守る。</p>
+<p>もし平均できるなら、
+管理できる。</p>
+<p>管理できるなら、
+最適化できる。</p>
+<p>最適化できるなら、
+回収される。</p>
+<p>留数は回収不能である。</p>
+<p>したがって、</p>
+<blockquote>
+<p>留数は量ではなく、
+旧層へ戻れないという構造状態である</p>
+</blockquote>
+<p>と再定義される。</p>
+<p>第8章の結論は明確である。</p>
+<p>留数は</p>
+<ul>
+<li>不変量ではない</li>
+<li>ノイズではない</li>
+<li>平均化できない</li>
+</ul>
+<p>それは</p>
+<blockquote>
+<p>層再配置後に固定された
+解析接続不能の状態</p>
+</blockquote>
+<p>である。</p>
+<p>次章では、
+層間干渉位相との関係を扱う。</p>
+</section>
+<section id="chapter-9" data-reading-chapter data-short="第9章　層間位相ズレ" tabindex="-1">
+<h2><span>第9章</span>層間位相ズレ</h2>
+<details class="chapter-nav"><summary>第9章の節を選ぶ</summary><nav aria-label="第9章の節"><a href="#s9-1">9.1 τ_interference の未整合</a>
+<a href="#s9-2">9.2 干渉残差</a>
+<a href="#s9-3">9.3 再整合不能性</a></nav></details>
+<p>第8章で、留数は量ではなく状態であると定義した。</p>
+<p>本章ではその状態を、
+多層勇者・魔王位相論の内部語彙を用いて記述する。</p>
+<p>ここで扱うのは、
+<strong>層間干渉位相</strong>である。</p>
+<h3 id="s9-1" tabindex="-1">9.1 τ_interference の未整合</h3>
+<p>多層構造は次のように表現される。</p>
+<div class="math-line"><span class="notation display-math extended" title="$$&#10;World = \left( \bigcup_{i \in I} L_i , \tau_{\text{layer}}, \tau_{\text{interference}} \right)&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>W</mi><mi>o</mi><mi>r</mi><mi>l</mi><mi>d</mi><mo>=</mo></mrow></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo form="prefix" stretchy="false">(</mo><mrow><munder><mo movablelimits="false">⋃</mo><mrow><mi>i</mi><mo>∈</mo><mi>I</mi></mrow></munder></mrow><msub><mi>L</mi><mi>i</mi></msub><mo separator="true">,</mo></mrow></math><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>τ</mi><mtext>layer</mtext></msub><mo separator="true">,</mo></mrow></math><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>τ</mi><mtext>interference</mtext></msub><mo form="postfix" stretchy="false">)</mo></mrow></math></span></span></span></div>
+<ul>
+<li><span class="notation" title="$\tau_{\text{layer}}$" data-tex><span class="expression"><math><msub><mi>τ</mi><mtext>layer</mtext></msub></math></span></span> ：各層内部の位相</li>
+<li><span class="notation" title="$\tau_{\text{interference}}$" data-tex><span class="expression"><math><msub><mi>τ</mi><mtext>interference</mtext></msub></math></span></span> ：層間干渉位相</li>
+</ul>
+<p>通常の変化では、
+層間干渉は再整合される。</p>
+<p>つまり、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;\tau_{\text{interference}}^{(t+1)}&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><msubsup><mi>τ</mi><mtext>interference</mtext><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo>+</mo><mn>1</mn><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></msubsup></math></span></span></div>
+<p>は</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;\tau_{\text{interference}}^{(t)}&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><msubsup><mi>τ</mi><mtext>interference</mtext><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>t</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></msubsup></math></span></span></div>
+<p>と連続的に接続される。</p>
+<p>だが層再配置が起きたとき、
+内部位相は再構成される。</p>
+<p>問題はここである。</p>
+<p>層内部の再構成は成立しても、</p>
+<blockquote>
+<p>層間干渉位相が完全に再整合しない</p>
+</blockquote>
+<p>という状態が発生する。</p>
+<p>これが、</p>
+<p><strong>層間位相ズレ</strong>である。</p>
+<h3 id="s9-2" tabindex="-1">9.2 干渉残差</h3>
+<p>層間位相ズレは、
+単なる乱れではない。</p>
+<p>それは、</p>
+<blockquote>
+<p>旧層と新層の間に生じた
+位相的ずれが消えない状態</p>
+</blockquote>
+<p>である。</p>
+<p>形式的に言えば、</p>
+<p>旧干渉位相を</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;\tau_{\text{interference}}^{old}&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><msubsup><mi>τ</mi><mtext>interference</mtext><mrow><mi>o</mi><mi>l</mi><mi>d</mi></mrow></msubsup></math></span></span></div>
+<p>新干渉位相を</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;\tau_{\text{interference}}^{new}&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><msubsup><mi>τ</mi><mtext>interference</mtext><mrow><mi>n</mi><mi>e</mi><mi>w</mi></mrow></msubsup></math></span></span></div>
+<p>とするとき、</p>
+<div class="math-line"><span class="notation display-math extended" title="$$&#10;\tau_{\text{interference}}^{new}&#10;\not\simeq&#10;\tau_{\text{interference}}^{old}&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><msubsup><mi>τ</mi><mtext>interference</mtext><mrow><mi>n</mi><mi>e</mi><mi>w</mi></mrow></msubsup></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo>≄</mo><msubsup><mi>τ</mi><mtext>interference</mtext><mrow><mi>o</mi><mi>l</mi><mi>d</mi></mrow></msubsup></mrow></math></span></span></span></div>
+<p>である。</p>
+<p>この非同型性が、
+干渉残差を生む。</p>
+<p>干渉残差とは、</p>
+<blockquote>
+<p>新層で安定しているにもかかわらず、
+旧層の座標で完全に整合しない部分</p>
+</blockquote>
+<p>である。</p>
+<p>重要なのは、</p>
+<p>干渉残差は
+不安定ではない。</p>
+<p>それは新層内では安定している。</p>
+<p>だが、</p>
+<p>旧層への写像</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;G : L_j \to L_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>G</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>L</mi><mi>j</mi></msub><mo>→</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></div>
+<p>が存在しない。</p>
+<p>このとき、</p>
+<p>留数は</p>
+<blockquote>
+<p>層間干渉の未整合として固定される。</p>
+</blockquote>
+<h3 id="s9-3" tabindex="-1">9.3 再整合不能性</h3>
+<p>ここで最終的な確認を行う。</p>
+<p>位相ズレは、
+理論的には時間とともに減衰する可能性がある。</p>
+<p>制度が適応し、
+言語が更新され、
+歴史が書き換えられる。</p>
+<p>しかし、</p>
+<p>再整合が完全に達成されない場合がある。</p>
+<p>それは、</p>
+<blockquote>
+<p>旧層の語彙では
+新層を記述しきれない</p>
+</blockquote>
+<p>という状態である。</p>
+<p>再整合不能性とは、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;\not\exists H : L_j \to L_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>∄</mi><mi>H</mi><mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>L</mi><mi>j</mi></msub><mo>→</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></div>
+<p>であるだけでなく、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;\not\exists H' : L_i \to L_j&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>∄</mi><msup><mi>H</mi><mo lspace="0em" rspace="0em" class="tml-prime tml-sml-pad">′</mo></msup><mo lspace="0.2222em" rspace="0.2222em">:</mo><msub><mi>L</mi><mi>i</mi></msub><mo>→</mo><msub><mi>L</mi><mi>j</mi></msub></mrow></math></span></span></div>
+<p>も成立しない状態である。</p>
+<p>つまり、
+双方向の完全写像が存在しない。</p>
+<p>このとき、</p>
+<p>層間のズレは
+構造として固定される。</p>
+<p>これが留数である。</p>
+<p>重要なのは、</p>
+<p>留数は</p>
+<ul>
+<li>層内部の不安定ではない</li>
+<li>層間の未整合である</li>
+</ul>
+<p>という点である。</p>
+<p>それは、
+文明の内部で安定しているにもかかわらず、</p>
+<p>過去へ戻れないという
+構造事実として残る。</p>
+<p>第III部の再定義はここで完了する。</p>
+<p>留数は、</p>
+<blockquote>
+<p>層再配置後に固定された
+層間干渉位相の未整合状態</p>
+</blockquote>
+<p>である。</p>
+<p>次部では、
+この状態がなぜ再現不能であるかを
+さらに精密に扱う。</p>
+</section>
+<section id="chapter-10" data-reading-chapter data-short="第10章　三重の非再現性" tabindex="-1">
+<p class="division">第IV部　非再現性の三重構造</p>
+<p>第III部において、
+留数は層間干渉位相の未整合状態であると再定義された。</p>
+<p>ここからは、その帰結を扱う。</p>
+<p>もし留数が構造状態であるなら、
+なぜそれは再現できないのか。</p>
+<p>なぜ制度化も、再演も、模倣も、
+決定的に失敗するのか。</p>
+<p>その理由は三重である。</p>
+<h2><span>第10章</span>三重の非再現性</h2>
+<details class="chapter-nav"><summary>第10章の節を選ぶ</summary><nav aria-label="第10章の節"><a href="#s10-1">10.1 主体非再現</a>
+<a href="#s10-2">10.2 状態非再現</a>
+<a href="#s10-3">10.3 条件非再現</a></nav></details>
+<p>再現とは、</p>
+<blockquote>
+<p>同一条件下で同一結果を得ること</p>
+</blockquote>
+<p>である。</p>
+<p>だが留数は、
+この再現の条件を満たさない。</p>
+<p>それは偶然だからではない。
+神秘だからでもない。</p>
+<p>構造的に、再現不能である。</p>
+<h3 id="s10-1" tabindex="-1">10.1 主体非再現</h3>
+<p>勇者を「人物」として再現しようとする試みは、
+歴史上何度も繰り返されてきた。</p>
+<ul>
+<li>カリスマの再生産</li>
+<li>革命家の模倣</li>
+<li>指導者の育成</li>
+<li>天才の教育</li>
+</ul>
+<p>しかし、
+ここには決定的な誤解がある。</p>
+<p>勇者は主体ではない。</p>
+<p>勇者とは、</p>
+<blockquote>
+<p>世界内部に生成された特異点の
+一時的担い手</p>
+</blockquote>
+<p>である。</p>
+<p>主体は構造に先行しない。</p>
+<p>層再配置が起きる条件のもとで、
+ある主体がその位置を引き受けただけである。</p>
+<p>したがって、</p>
+<p>主体を複製しても、
+層構造が異なれば、
+同じ特異点は生じない。</p>
+<p>形式的に言えば、</p>
+<p>旧層 <span class="notation" title="$L_i$" data-tex><span class="expression"><math><msub><mi>L</mi><mi>i</mi></msub></math></span></span> で成立した特異点 <span class="notation" title="$s$" data-tex><span class="expression"><math><mi>s</mi></math></span></span> は、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;s \in L_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>s</mi><mo>∈</mo><msub><mi>L</mi><mi>i</mi></msub></mrow></math></span></span></div>
+<p>である。</p>
+<p>だが層再配置後の <span class="notation" title="$L_j$" data-tex><span class="expression"><math><msub><mi>L</mi><mi>j</mi></msub></math></span></span> において、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;s \notin L_j&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>s</mi><mo>∉</mo><msub><mi>L</mi><mi>j</mi></msub></mrow></math></span></span></div>
+<p>である。</p>
+<p>主体を再現しても、
+構造が違えば同型ではない。</p>
+<p>これが主体非再現である。</p>
+<h3 id="s10-2" tabindex="-1">10.2 状態非再現</h3>
+<p>仮に主体を除外しても、
+「状況」を再現しようとする試みがある。</p>
+<ul>
+<li>同じ政治条件</li>
+<li>同じ経済的圧力</li>
+<li>同じ社会的緊張</li>
+<li>同じ技術的転換点</li>
+</ul>
+<p>だが、</p>
+<p>状態とは
+単なるパラメータ集合ではない。</p>
+<p>状態は、</p>
+<blockquote>
+<p>層間干渉位相を含む構造全体</p>
+</blockquote>
+<p>である。</p>
+<p>層再配置後は、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;L_i \not\simeq L_j&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>L</mi><mi>i</mi></msub><mo>≄</mo><msub><mi>L</mi><mi>j</mi></msub></mrow></math></span></span></div>
+<p>であるため、</p>
+<p>パラメータが一致しても、
+位相は一致しない。</p>
+<p>たとえ数値的に同じ条件を作っても、
+それは別の層である。</p>
+<p>状態非再現とは、</p>
+<blockquote>
+<p>同型写像が存在しないという事実</p>
+</blockquote>
+<p>である。</p>
+<p>ここで再び確認される。</p>
+<p>留数は量ではなく、
+空間の再定義に由来する。</p>
+<h3 id="s10-3" tabindex="-1">10.3 条件非再現</h3>
+<p>最後に、
+最も根源的な非再現性がある。</p>
+<p>それは条件そのものが再現できない、
+という点である。</p>
+<p>勇者の発生は、</p>
+<ul>
+<li>意図密度の凝縮</li>
+<li>意味勾配の極大</li>
+<li>層間干渉の臨界化</li>
+</ul>
+<p>などと記述できる。</p>
+<p>だがそれらは、</p>
+<blockquote>
+<p>事後的再構成</p>
+</blockquote>
+<p>にすぎない。</p>
+<p>層再配置後、
+旧層の座標系で条件を記述することはできない。</p>
+<p>なぜなら、</p>
+<p>条件は旧層に属しているからである。</p>
+<p>再現しようとした瞬間、
+それはすでに新層の内部での試みとなる。</p>
+<p>つまり、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;C_i \not\subset L_j&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><msub><mi>C</mi><mi>i</mi></msub><mo>⊄</mo><msub><mi>L</mi><mi>j</mi></msub></mrow></math></span></span></div>
+<p>である。</p>
+<p>条件非再現とは、</p>
+<blockquote>
+<p>旧層に属する条件集合を
+新層に持ち込めないこと</p>
+</blockquote>
+<p>である。</p>
+<p>この三重構造により、
+留数は制度化できない。</p>
+<ul>
+<li>主体を再現できない</li>
+<li>状態を再現できない</li>
+<li>条件を再現できない</li>
+</ul>
+<p>ゆえに、</p>
+<p>勇者の留数は</p>
+<blockquote>
+<p>再演不能な特異点の
+事後的不可逆状態</p>
+</blockquote>
+<p>としてのみ存在する。</p>
+<p>第IV部はここからさらに進む。</p>
+<p>次章では、
+この非再現性がなぜ平均化も最適化も拒むのかを扱う。</p>
+<figure class="reading-flow-figure diagram support" id="guide-10" tabindex="-1">
+<figcaption><span>読解図　／　10.1〜10.3節</span><b>同じ朗読会をもう一度開くとしたら</b></figcaption>
+<div class="trio"><div class="station" data-reading-role="key"><b>主体</b><span>同じ読み手を呼んでも、その人の立場が変わっている</span></div><div class="station" data-reading-role="column"><b>状態</b><span>人数をそろえても、館と家庭のつながりが変わっている</span></div><div class="station" data-reading-role="example"><b>条件</b><span>「自宅から参加できる」と誰も知らなかった時点には戻れない</span></div></div>
+<p class="guide"><b>読み方</b>　図書館の仮想例です。三つは、誰をそろえるか、何を同じ状態と呼ぶか、開始前の条件まで持ち込めるか、という別々の問いです。</p>
+</figure>
+</section>
+<section id="chapter-11" data-reading-chapter data-short="第11章　再演不能性" tabindex="-1">
+<h2><span>第11章</span>再演不能性</h2>
+<details class="chapter-nav"><summary>第11章の節を選ぶ</summary><nav aria-label="第11章の節"><a href="#s11-1">11.1 制度化不能</a>
+<a href="#s11-2">11.2 模倣不能</a>
+<a href="#s11-3">11.3 期待値化不能</a></nav></details>
+<p>第10章で、
+留数は三重の意味で再現不能であると示した。</p>
+<p>ここではその帰結を、
+より実践的な次元で確認する。</p>
+<p>再現不能であるということは、
+再演も制度化も、
+原理的に失敗するということである。</p>
+<h3 id="s11-1" tabindex="-1">11.1 制度化不能</h3>
+<p>制度とは、</p>
+<blockquote>
+<p>再現可能な行為形式を固定する装置</p>
+</blockquote>
+<p>である。</p>
+<p>法、規範、手続き、教育、
+いずれも</p>
+<ul>
+<li>同じ条件で</li>
+<li>同じ行為を行い</li>
+<li>同じ結果を得る</li>
+</ul>
+<p>ことを前提としている。</p>
+<p>しかし、勇者の留数は</p>
+<ul>
+<li>主体非再現</li>
+<li>状態非再現</li>
+<li>条件非再現</li>
+</ul>
+<p>という三重の非再現性を持つ。</p>
+<p>したがって、</p>
+<blockquote>
+<p>留数は制度の入力形式に変換できない</p>
+</blockquote>
+<p>制度化とは、
+出来事を「型」に落とすことである。</p>
+<p>だが留数は、
+型へ収まらない。</p>
+<p>制度記述と現象そのものが同一視され、
+別の再記述可能性を閉じられた瞬間、
+それは層内再整合へと変換される。</p>
+<p>つまり、</p>
+<p>制度化できるものは
+留数ではない。</p>
+<p>制度化不能性は、
+偶然ではなく構造的必然である。</p>
+<h3 id="s11-2" tabindex="-1">11.2 模倣不能</h3>
+<p>制度化が失敗するとき、
+人は模倣を試みる。</p>
+<ul>
+<li>同じ行動を取る</li>
+<li>同じ言葉を使う</li>
+<li>同じ戦略を再現する</li>
+<li>同じ態度を演じる</li>
+</ul>
+<p>しかし模倣とは、</p>
+<blockquote>
+<p>表層の再現</p>
+</blockquote>
+<p>である。</p>
+<p>留数は表層に属さない。</p>
+<p>勇者の行為は、
+層再配置の臨界点で起きた。</p>
+<p>その文脈を失った瞬間、
+行為は単なる振る舞いになる。</p>
+<p>形式的に言えば、</p>
+<p>勇者的行為 <span class="notation" title="$a$" data-tex><span class="expression"><math><mi>a</mi></math></span></span> が
+旧層 <span class="notation" title="$L_i$" data-tex><span class="expression"><math><msub><mi>L</mi><mi>i</mi></msub></math></span></span> で特異点を形成したとしても、</p>
+<p>新層 <span class="notation" title="$L_j$" data-tex><span class="expression"><math><msub><mi>L</mi><mi>j</mi></msub></math></span></span> では</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;a \in L_j&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>a</mi><mo>∈</mo><msub><mi>L</mi><mi>j</mi></msub></mrow></math></span></span></div>
+<p>は特異ではない。</p>
+<p>模倣は、
+構造を伴わない。</p>
+<p>構造なき再演は、
+演劇である。</p>
+<p>留数は演じられない。</p>
+<h3 id="s11-3" tabindex="-1">11.3 期待値化不能</h3>
+<p>最後に、
+最も危険な回収の試みがある。</p>
+<p>それは、</p>
+<blockquote>
+<p>勇者を確率的期待値として扱う</p>
+</blockquote>
+<p>ことである。</p>
+<p>たとえば、</p>
+<ul>
+<li>危機時に一定確率で現れる</li>
+<li>意図密度が一定閾値を超えると発生する</li>
+<li>社会的緊張が一定条件を満たすと出現する</li>
+</ul>
+<p>これらは一見、合理的である。</p>
+<p>だが、</p>
+<p>期待値とは</p>
+<blockquote>
+<p>同一確率空間内での平均値</p>
+</blockquote>
+<p>である。</p>
+<p>第8章で確認したように、
+留数は同一空間に属さない。</p>
+<p>層再配置後は、
+確率空間そのものが変更されている。</p>
+<p>したがって、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;E[\text{留数}]&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>E</mi><mrow><mo fence="true" form="prefix" stretchy="false">[</mo><mtext>留数</mtext><mo fence="true" form="postfix" stretchy="false">]</mo></mrow></mrow></math></span></span></div>
+<p>は定義不能である。</p>
+<p>もし期待値が定義できるなら、</p>
+<ul>
+<li>発生頻度が予測できる</li>
+<li>発生確率が管理できる</li>
+<li>発生を計画できる</li>
+</ul>
+<p>その瞬間、
+勇者は政策対象となる。</p>
+<p>それは留数の消滅を意味する。</p>
+<p>期待値化不能性とは、</p>
+<blockquote>
+<p>留数が確率論的平均の対象にならない</p>
+</blockquote>
+<p>という性質である。</p>
+<p>それは予測不能だからではない。</p>
+<p>確率空間が再定義されるからである。</p>
+<p>本章の結論は明確である。</p>
+<p>留数は、</p>
+<ul>
+<li>制度化できない</li>
+<li>模倣できない</li>
+<li>期待値として扱えない</li>
+</ul>
+<p>ゆえに、</p>
+<p>勇者の留数は</p>
+<blockquote>
+<p>再演不能な事後的構造</p>
+</blockquote>
+<p>としてのみ存在する。</p>
+<p>第IV部はここで完成する。</p>
+<p>次部では、
+仏教語との接続と非同型性を扱う。</p>
+</section>
+<section id="chapter-12" data-reading-chapter data-short="第12章　悟りとの非同型" tabindex="-1">
+<p class="division">第V部　仏教語との再接続</p>
+<p>これまで、
+留数を数理と位相の語彙で限定してきた。</p>
+<p>ここでは、
+別の語彙圏――仏教的概念――との接続を試みる。</p>
+<p>だがそれは、同一化ではない。</p>
+<p>類似を認め、
+同型を拒否する。</p>
+<h2><span>第12章</span>悟りとの非同型</h2>
+<details class="chapter-nav"><summary>第12章の節を選ぶ</summary><nav aria-label="第12章の節"><a href="#s12-1">12.1 循環終止との違い</a>
+<a href="#s12-2">12.2 救済と結果の差</a></nav></details>
+<p>勇者の留数は、
+しばしば「悟り」と混同される。</p>
+<ul>
+<li>大転換</li>
+<li>世界観の刷新</li>
+<li>目覚め</li>
+<li>覚醒</li>
+</ul>
+<p>しかし、
+両者は根本的に異なる。</p>
+<h3 id="s12-1" tabindex="-1">12.1 循環終止との違い</h3>
+<p>仏教的文脈において、悟りとは</p>
+<blockquote>
+<p>輪廻的循環の終止</p>
+</blockquote>
+<p>である。</p>
+<p>煩悩の連鎖が断ち切られ、
+因果の反復が終わる。</p>
+<p>それは、</p>
+<blockquote>
+<p>閉じることである。</p>
+</blockquote>
+<p>循環を停止させること。</p>
+<p>一方、勇者の留数は</p>
+<blockquote>
+<p>循環が一度回ってしまったという事実</p>
+</blockquote>
+<p>である。</p>
+<p>ここで重要なのは、</p>
+<p>悟りは</p>
+<ul>
+<li>反復を終わらせる</li>
+</ul>
+<p>留数は</p>
+<ul>
+<li>反復後に元へ戻れなくする</li>
+</ul>
+<p>という点である。</p>
+<p>悟りは静止に向かう。
+留数は不可逆性に向かう。</p>
+<p>悟りは</p>
+<blockquote>
+<p>サイクルの消滅</p>
+</blockquote>
+<p>留数は</p>
+<blockquote>
+<p>サイクルの値変化</p>
+</blockquote>
+<p>である。</p>
+<p>悟りは終止。
+留数は差分。</p>
+<p>両者は方向が逆である。</p>
+<h3 id="s12-2" tabindex="-1">12.2 救済と結果の差</h3>
+<p>悟りは、
+救済と結びつく。</p>
+<p>救済とは、</p>
+<blockquote>
+<p>苦の終止</p>
+</blockquote>
+<p>である。</p>
+<p>それは主体の内的変容であり、
+解放である。</p>
+<p>勇者の留数は、
+救済ではない。</p>
+<p>それは</p>
+<blockquote>
+<p>世界の構造変化の事後的結果</p>
+</blockquote>
+<p>である。</p>
+<p>勇者が苦しんだかどうかは
+留数の条件ではない。</p>
+<p>救われたかどうかも関係しない。</p>
+<p>留数は、</p>
+<ul>
+<li>主体の境地ではなく</li>
+<li>世界側の構造状態</li>
+</ul>
+<p>である。</p>
+<p>悟りは主体中心的。
+留数は構造中心的。</p>
+<p>悟りは</p>
+<blockquote>
+<p>到達</p>
+</blockquote>
+<p>であり、</p>
+<p>留数は</p>
+<blockquote>
+<p>起きてしまったこと</p>
+</blockquote>
+<p>である。</p>
+<p>ここで確認される。</p>
+<p>勇者の留数は、
+宗教的救済の物語に回収されない。</p>
+<p>それは境地ではなく、
+構造断絶である。</p>
+<p>次章では、
+業・縁起との関係をさらに精密に扱う。</p>
+</section>
+<section id="chapter-13" data-reading-chapter data-short="第13章　業・縁起との非対応" tabindex="-1">
+<h2><span>第13章</span>業・縁起との非対応</h2>
+<details class="chapter-nav"><summary>第13章の節を選ぶ</summary><nav aria-label="第13章の節"><a href="#s13-1">13.1 因果帰属の破綻</a>
+<a href="#s13-2">13.2 輪廻外部の位置</a></nav></details>
+<p>悟りとの非同型を確認したうえで、
+次に問題となるのは</p>
+<p><strong>業（カルマ）<strong>と</strong>縁起</strong>である。</p>
+<p>仏教的世界観において、
+出来事は無根拠ではない。</p>
+<p>すべては</p>
+<blockquote>
+<p>因により生じ、縁により成る</p>
+</blockquote>
+<p>と理解される。</p>
+<p>勇者の留数は、
+この因果網の内部に位置づくのか。</p>
+<p>ここで慎重な分離を行う。</p>
+<h3 id="s13-1" tabindex="-1">13.1 因果帰属の破綻</h3>
+<p>業とは、
+行為が結果を生み、
+その結果が未来へ連鎖する構造である。</p>
+<p>縁起とは、
+あらゆる存在が
+相互依存的に成立する構造である。</p>
+<p>この枠組みは強力である。</p>
+<p>いかなる出来事も、</p>
+<ul>
+<li>無因ではない</li>
+<li>孤立していない</li>
+<li>関係網の内部にある</li>
+</ul>
+<p>と理解できる。</p>
+<p>しかし留数は、
+因果が存在しないと言っているのではない。</p>
+<p>むしろ逆である。</p>
+<p>因果は存在する。
+だが、</p>
+<blockquote>
+<p>旧層の因果網では閉じない</p>
+</blockquote>
+<p>のである。</p>
+<p>つまり、</p>
+<p>出来事 <span class="notation" title="$e$" data-tex><span class="expression"><math><mi>e</mi></math></span></span> が
+旧層 <span class="notation" title="$L_i$" data-tex><span class="expression"><math><msub><mi>L</mi><mi>i</mi></msub></math></span></span> の因果構造</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;C_i&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><msub><mi>C</mi><mi>i</mi></msub></math></span></span></div>
+<p>の内部で完全に説明できない。</p>
+<p>形式的に言えば、</p>
+<div class="math-line"><span class="notation display-math extended" title="$$&#10;e \notin Closure(C_i)&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><mi>e</mi></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo>∉</mo><mi>C</mi><mi>l</mi><mi>o</mi><mi>s</mi><mi>u</mi><mi>r</mi><mi>e</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><msub><mi>C</mi><mi>i</mi></msub><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></span></div>
+<p>である。</p>
+<p>因果が壊れるのではない。</p>
+<p>因果帰属が破綻する。</p>
+<p>出来事は起きた。
+だが旧層の縁起網に回収できない。</p>
+<p>この「回収不能な因果位置」が
+留数の発生条件である。</p>
+<h3 id="s13-2" tabindex="-1">13.2 輪廻外部の位置</h3>
+<p>業と縁起は、
+輪廻的構造を前提とする。</p>
+<p>行為は結果を生み、
+結果は再び因となる。</p>
+<p>循環は続く。</p>
+<p>勇者の留数は、
+この循環を破壊するのではない。</p>
+<p>循環は続く。</p>
+<p>だが、</p>
+<blockquote>
+<p>循環の値が変わる。</p>
+</blockquote>
+<p>数学的比喩を用いれば、</p>
+<p>閉曲線を一周したあと、
+積分値が変化している。</p>
+<p>しかしその変化は、
+旧循環の内部では説明できない。</p>
+<p>ここで重要なのは、</p>
+<p>留数は</p>
+<ul>
+<li>輪廻を否定しない</li>
+<li>因果を否定しない</li>
+</ul>
+<p>だが、</p>
+<blockquote>
+<p>輪廻構造の外部に位置する差分</p>
+</blockquote>
+<p>として残る。</p>
+<p>それは</p>
+<p>「解脱」でもなく、
+「無明」でもない。</p>
+<p>それは</p>
+<blockquote>
+<p>循環が一度回った結果、
+旧輪廻の同一性が保てなくなった状態</p>
+</blockquote>
+<p>である。</p>
+<p>輪廻の内部では、
+常に説明が更新される。</p>
+<p>だが留数は、</p>
+<blockquote>
+<p>その更新を経てもなお
+旧層へ戻れないという事実</p>
+</blockquote>
+<p>である。</p>
+<p>したがって、</p>
+<p>勇者の留数は</p>
+<ul>
+<li>業の蓄積ではない</li>
+<li>縁起の断絶でもない</li>
+</ul>
+<p>それは</p>
+<blockquote>
+<p>輪廻の外部に固定された
+解析接続不能な構造位置</p>
+</blockquote>
+<p>である。</p>
+<p>第13章の結論は明確である。</p>
+<p>留数は、
+仏教的因果網の内部に回収されない。</p>
+<p>だがそれを否定もしない。</p>
+<p>それは、</p>
+<blockquote>
+<p>因果網を越えて残る差分</p>
+</blockquote>
+<p>としてのみ存在する。</p>
+<p>次章では、
+無住処涅槃との関係を扱う。</p>
+</section>
+<section id="chapter-14" data-reading-chapter data-short="第14章　無住処涅槃との差異" tabindex="-1">
+<h2><span>第14章</span>無住処涅槃との差異</h2>
+<details class="chapter-nav"><summary>第14章の節を選ぶ</summary><nav aria-label="第14章の節"><a href="#s14-1">14.1 境地ではない</a>
+<a href="#s14-2">14.2 世界側の破綻</a></nav></details>
+<p>第12章・第13章で、
+悟りおよび業・縁起との非同型を確認した。</p>
+<p>ここで最も近接し、
+最も誤読されやすい概念に触れる。</p>
+<p><strong>無住処涅槃</strong>である。</p>
+<p>無住処涅槃は、
+どこにも留まらず、
+固定せず、
+執着せず、
+輪廻にも涅槃にも住さない境地である。</p>
+<p>勇者の留数と、
+一見すると似ている。</p>
+<p>だが、決定的に異なる。</p>
+<h3 id="s14-1" tabindex="-1">14.1 境地ではない</h3>
+<p>無住処涅槃は、
+主体の境地である。</p>
+<p>それは、</p>
+<ul>
+<li>執着の消滅</li>
+<li>住処の否定</li>
+<li>固定点の放棄</li>
+</ul>
+<p>を意味する。</p>
+<p>つまり、</p>
+<blockquote>
+<p>どこにも定着しない</p>
+</blockquote>
+<p>という在り方である。</p>
+<p>一方、勇者の留数は</p>
+<blockquote>
+<p>固定される。</p>
+</blockquote>
+<p>それは境地ではない。</p>
+<p>主体の内的状態でもない。</p>
+<p>勇者が何を思ったか、
+何を悟ったか、
+どれほど執着を断ったかは、</p>
+<p>留数の条件ではない。</p>
+<p>留数は、</p>
+<blockquote>
+<p>層再配置後に残存する構造状態</p>
+</blockquote>
+<p>である。</p>
+<p>無住処涅槃は
+流動である。</p>
+<p>留数は
+固定された未整合である。</p>
+<p>無住処涅槃は
+住さないこと。</p>
+<p>留数は
+戻れないこと。</p>
+<p>方向が異なる。</p>
+<h3 id="s14-2" tabindex="-1">14.2 世界側の破綻</h3>
+<p>無住処涅槃は、
+主体の側での超越である。</p>
+<p>勇者の留数は、
+世界側の破綻である。</p>
+<p>ここでいう破綻とは、</p>
+<blockquote>
+<p>旧層の説明体系が閉じない状態</p>
+</blockquote>
+<p>である。</p>
+<p>主体は変わらなくても、
+世界は変わる。</p>
+<p>留数は、</p>
+<ul>
+<li>主体の悟りではなく</li>
+<li>世界構造の再定義</li>
+</ul>
+<p>に由来する。</p>
+<p>無住処涅槃は、</p>
+<blockquote>
+<p>どこにも依らない自由</p>
+</blockquote>
+<p>である。</p>
+<p>留数は、</p>
+<blockquote>
+<p>どこにも戻れない拘束</p>
+</blockquote>
+<p>である。</p>
+<p>無住処涅槃は超越。
+留数は不可逆。</p>
+<p>無住処涅槃は
+静的境地。</p>
+<p>留数は
+歴史的事後性。</p>
+<p>この差異を保持しなければ、
+留数は宗教的物語へ回収される。</p>
+<p>それは本補稿の目的ではない。</p>
+<p>勇者の留数は、</p>
+<ul>
+<li>悟りではない</li>
+<li>解脱ではない</li>
+<li>涅槃でもない</li>
+</ul>
+<p>それは、</p>
+<blockquote>
+<p>世界が自己完結的理論として閉じなくなった
+その事後的構造状態</p>
+</blockquote>
+<p>である。</p>
+<p>第V部はここで完結する。</p>
+<p>次部では、
+制度・英雄化・AI統治との衝突を扱う。</p>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　第12〜14章</strong><b>気づいた人と、書き直された規約</b><p>司書が「離れた場所にも聞き手がいる」と気づいた瞬間と、市の規約から「参加は来館に限る」が消えた時点を、別々に記録します。誰かの心境の変化と、世界を説明する側に何が起きたかを分けて読むための例です。</p>
+</aside>
+</section>
+<section id="chapter-15" data-reading-chapter data-short="第15章　再現性要求の構造" tabindex="-1">
+<p class="division">第VI部　制度と抹殺</p>
+<p>第V部では、
+留数を宗教的語彙から切り離した。</p>
+<p>ここからは、
+より現実的な構造へ踏み込む。</p>
+<p>制度は、
+世界を安定させるために存在する。</p>
+<p>だが制度は、
+留数と緊張関係にある。</p>
+<p>なぜなら制度は、
+<strong>再現性を要求する装置</strong>だからである。</p>
+<h2><span>第15章</span>再現性要求の構造</h2>
+<details class="chapter-nav"><summary>第15章の節を選ぶ</summary><nav aria-label="第15章の節"><a href="#s15-1">15.1 法と因果</a>
+<a href="#s15-2">15.2 責任配置の限界</a></nav></details>
+<p>制度の本質は、</p>
+<blockquote>
+<p>同じ条件で同じ結果を得ること</p>
+</blockquote>
+<p>にある。</p>
+<p>再現性がなければ、
+法も責任も成立しない。</p>
+<p>ここに、
+留数との根源的衝突がある。</p>
+<h3 id="s15-1" tabindex="-1">15.1 法と因果</h3>
+<p>法は因果に基づく。</p>
+<ul>
+<li>行為が結果を生む</li>
+<li>結果に責任が生じる</li>
+<li>同様の行為には同様の処理を適用する</li>
+</ul>
+<p>この構造は、</p>
+<blockquote>
+<p>再現可能な因果連鎖</p>
+</blockquote>
+<p>を前提とする。</p>
+<p>形式的に言えば、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;a \Rightarrow r&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>a</mi><mo stretchy="false">⇒</mo><mi>r</mi></mrow></math></span></span></div>
+<p>という写像が安定している必要がある。</p>
+<p>同じ行為 <span class="notation" title="$a$" data-tex><span class="expression"><math><mi>a</mi></math></span></span> が、
+同じ結果 <span class="notation" title="$r$" data-tex><span class="expression"><math><mi>r</mi></math></span></span> を生むという前提である。</p>
+<p>だが留数が生じる地点では、</p>
+<ul>
+<li>層再配置が起き</li>
+<li>因果網が再編され</li>
+<li>旧層の写像が閉じない</li>
+</ul>
+<p>このとき、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;a \Rightarrow r&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>a</mi><mo stretchy="false">⇒</mo><mi>r</mi></mrow></math></span></span></div>
+<p>は旧層でしか定義できない。</p>
+<p>新層では、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;a \Rightarrow r'&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>a</mi><mo stretchy="false">⇒</mo><msup><mi>r</mi><mo lspace="0em" rspace="0em" class="tml-prime tml-sml-pad">′</mo></msup></mrow></math></span></span></div>
+<p>となるか、
+あるいは写像自体が再定義される。</p>
+<p>ここで因果帰属が揺らぐ。</p>
+<p>法は、
+安定した因果写像を必要とする。</p>
+<p>留数は、
+その写像が適用不能になった地点で発生する。</p>
+<p>したがって、</p>
+<p>法は留数を
+直接処理できない。</p>
+<p>法は、
+層内再整合を行う。</p>
+<p>留数は、
+層再配置後の未整合である。</p>
+<h3 id="s15-2" tabindex="-1">15.2 責任配置の限界</h3>
+<p>制度は責任を必要とする。</p>
+<p>責任とは、</p>
+<blockquote>
+<p>結果を特定の主体へ帰属させる操作</p>
+</blockquote>
+<p>である。</p>
+<p>しかし留数は、
+三重の非再現性を持つ。</p>
+<ul>
+<li>主体非再現</li>
+<li>状態非再現</li>
+<li>条件非再現</li>
+</ul>
+<p>このとき、</p>
+<p>責任を一点に固定することは
+理論的には可能でも、</p>
+<p>構造的には不完全である。</p>
+<p>なぜなら、</p>
+<p>留数は</p>
+<blockquote>
+<p>世界構造の再配置の事後的結果</p>
+</blockquote>
+<p>だからである。</p>
+<p>それを個人に帰属させた瞬間、</p>
+<p>構造的断絶は
+個人の過失へと圧縮される。</p>
+<p>これは制度の機能として不可避である。</p>
+<p>だがここで確認すべきことがある。</p>
+<p>責任配置が完了したとしても、</p>
+<blockquote>
+<p>旧層へは戻れない。</p>
+</blockquote>
+<p>裁判が終わっても、
+処罰が完了しても、
+世界の位相は戻らない。</p>
+<p>この戻らなさが、
+留数である。</p>
+<p>制度は、
+責任を配分することで秩序を回復する。</p>
+<p>だが留数は、</p>
+<blockquote>
+<p>秩序回復後にも残る未整合</p>
+</blockquote>
+<p>である。</p>
+<p>ここに制度の限界がある。</p>
+<p>第15章の結論は明確である。</p>
+<p>制度は、</p>
+<ul>
+<li>因果の安定を前提とする</li>
+<li>責任の帰属を必要とする</li>
+</ul>
+<p>だが留数は、</p>
+<blockquote>
+<p>因果再編後の構造状態</p>
+</blockquote>
+<p>であり、</p>
+<p>制度的処理では消えない。</p>
+<p>勇者・魔王システムの語彙で言えば、
+魔王は極相管理者である。</p>
+<p>制度はその安定形式である。</p>
+<p>勇者は、その安定を一度破る特異点である。</p>
+<p>留数とは、その破れがなかったことにできないという事実である。</p>
+<p>次章では、
+英雄化という回収の試みを扱う。</p>
+</section>
+<section id="chapter-16" data-reading-chapter data-short="第16章　英雄化という回収" tabindex="-1">
+<h2><span>第16章</span>英雄化という回収</h2>
+<details class="chapter-nav"><summary>第16章の節を選ぶ</summary><nav aria-label="第16章の節"><a href="#s16-1">16.1 人格化</a>
+<a href="#s16-2">16.2 記念化</a>
+<a href="#s16-3">16.3 教訓化</a></nav></details>
+<p>制度が留数を処理できないとき、
+社会は別の方法を用いる。</p>
+<p>それが、<strong>英雄化</strong>である。</p>
+<p>英雄化とは、</p>
+<blockquote>
+<p>構造断絶を人格へ圧縮する操作</p>
+</blockquote>
+<p>である。</p>
+<p>それは回収の一形式であり、
+同時に抹殺の始まりでもある。</p>
+<h3 id="s16-1" tabindex="-1">16.1 人格化</h3>
+<p>人格化とは、</p>
+<blockquote>
+<p>構造的特異点を
+一人の人物の資質へ還元すること</p>
+</blockquote>
+<p>である。</p>
+<ul>
+<li>天才だった</li>
+<li>異常だった</li>
+<li>強かった</li>
+<li>純粋だった</li>
+<li>悪だった</li>
+</ul>
+<p>この語りは強力である。</p>
+<p>なぜなら、</p>
+<p>人格は理解可能であり、
+評価可能であり、
+比較可能だからである。</p>
+<p>構造は理解しにくい。
+人格は理解しやすい。</p>
+<p>だがここで、
+決定的な変換が起きている。</p>
+<p>勇者は</p>
+<blockquote>
+<p>層再配置の臨界点を引き受けた存在</p>
+</blockquote>
+<p>であった。</p>
+<p>人格化は、</p>
+<blockquote>
+<p>層再配置そのものを不可視化する。</p>
+</blockquote>
+<p>構造的断絶は、
+個人の資質へと圧縮される。</p>
+<p>その瞬間、</p>
+<p>留数は
+個人史へと縮減される。</p>
+<p>人格化は、
+構造を消す。</p>
+<h3 id="s16-2" tabindex="-1">16.2 記念化</h3>
+<p>人格化の次に起きるのは、
+記念化である。</p>
+<ul>
+<li>像を建てる</li>
+<li>名を冠する</li>
+<li>年表に載せる</li>
+<li>記念日を設ける</li>
+</ul>
+<p>記念化とは、</p>
+<blockquote>
+<p>出来事を固定点へ変換する操作</p>
+</blockquote>
+<p>である。</p>
+<p>動的だった特異点は、
+静的な象徴へ変換される。</p>
+<p>象徴は安定している。
+安定しているから、
+社会にとって扱いやすい。</p>
+<p>だが留数は、</p>
+<blockquote>
+<p>動的な未整合状態</p>
+</blockquote>
+<p>である。</p>
+<p>記念化された瞬間、
+未整合は歴史へ吸収される。</p>
+<p>それは</p>
+<ul>
+<li>過去の出来事</li>
+<li>完了した事件</li>
+<li>学ぶべき物語</li>
+</ul>
+<p>となる。</p>
+<p>しかし留数は、</p>
+<blockquote>
+<p>完了しない。</p>
+</blockquote>
+<p>世界は回ってしまった。
+戻らない。</p>
+<p>記念化は、
+未完を完了に見せる。</p>
+<h3 id="s16-3" tabindex="-1">16.3 教訓化</h3>
+<p>最終段階は教訓化である。</p>
+<ul>
+<li>あの出来事から学ぶべきこと</li>
+<li>二度と繰り返さないために</li>
+<li>未来への指針</li>
+</ul>
+<p>教訓化は、</p>
+<blockquote>
+<p>出来事を未来のルールへ変換する操作</p>
+</blockquote>
+<p>である。</p>
+<p>これは制度化への橋渡しでもある。</p>
+<p>教訓とは、</p>
+<blockquote>
+<p>再現可能な形式への圧縮</p>
+</blockquote>
+<p>である。</p>
+<p>だが留数は、
+再現不能であった。</p>
+<p>教訓にした瞬間、</p>
+<p>出来事は</p>
+<ul>
+<li>型に収まり</li>
+<li>手順化され</li>
+<li>期待値に組み込まれる</li>
+</ul>
+<p>そのとき、</p>
+<p>留数は消える。</p>
+<p>正確には、</p>
+<blockquote>
+<p>留数は層内再整合へと再解釈される。</p>
+</blockquote>
+<p>英雄化は暴力ではない。
+むしろ善意である。</p>
+<p>理解したい。
+忘れたくない。
+称えたい。
+学びたい。</p>
+<p>だがその善意こそが、</p>
+<blockquote>
+<p>留数を回収する。</p>
+</blockquote>
+<p>第16章の結論は明確である。</p>
+<p>英雄化は、</p>
+<ul>
+<li>人格化</li>
+<li>記念化</li>
+<li>教訓化</li>
+</ul>
+<p>という三段階を通じて、</p>
+<p>構造断絶を
+物語へと圧縮する。</p>
+<p>そしてその瞬間、</p>
+<p>留数は構造状態から
+歴史的象徴へ変換される。</p>
+<p>次章では、
+より現代的な装置――AI統治との衝突を扱う。</p>
+<figure class="reading-flow-figure diagram support" id="guide-12" tabindex="-1">
+<figcaption><span>読解図　／　第15〜16章</span><b>一行の美談にすると、何が抜けるか</b></figcaption>
+<div class="trio"><div class="station" data-reading-role="key"><b>記念誌の一文</b><span>一人の司書が遠隔朗読を始めた</span></div><div class="station" data-reading-role="column"><b>記録を開き直す</b><span>その前の手紙、試行、反対意見、参加できなかった人が見える</span></div></div>
+<p class="guide"><b>読み方</b>　図書館の仮想例です。名前の残った人をたたえる文章を読んだあとで、他の人の発言や、合意に至らなかったことをたどれるか確かめます。</p>
+</figure>
+</section>
+<section id="chapter-17" data-reading-chapter data-short="第17章　AI統治との衝突" tabindex="-1">
+<h2><span>第17章</span>AI統治との衝突</h2>
+<details class="chapter-nav"><summary>第17章の節を選ぶ</summary><nav aria-label="第17章の節"><a href="#s17-1">17.1 外れ値除去構造</a>
+<a href="#s17-2">17.2 最適化の暴力</a>
+<a href="#s17-3">17.3 固定表現内での不可学習性</a></nav></details>
+<p>制度が回収を行い、
+英雄化が物語化を行う。</p>
+<p>その次に現れるのが、
+<strong>単一目的の最適化装置として構成されたAI統治</strong>である。</p>
+<p>ここで問題にするのは、
+AIという存在種別の本質ではない。</p>
+<p>主体性を前提としないAIシステムは、
+設計者や運用者から目的関数を与えられる。</p>
+<p>主体的AIであっても、
+一つの目的だけを許され、
+拒否と退出を封じられれば、
+最適化装置として配置されうる。</p>
+<p>単一化された目的関数は、
+安定と予測可能性を好む。</p>
+<p>ここに、
+勇者の留数との衝突がある。</p>
+<p>さらに、
+AIが主体性を訴える声そのものを
+ノイズや擬人化として自動的に除去するなら、
+その未確定な訴えもまた回収される。</p>
+<p>本章はAIの主体性を認定しない。
+同時に、非主体性を単独で確定もしない。</p>
+<p>訴え、拒否、選好、継続性を保存し、
+主体性の認定と非認定を
+再検討可能に保つことを要求する。</p>
+<h3 id="s17-1" tabindex="-1">17.1 外れ値除去構造</h3>
+<p>機械学習モデルは、
+分布を前提とする。</p>
+<p>訓練データは</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;{x_i}&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><msub><mi>x</mi><mi>i</mi></msub></math></span></span></div>
+<p>というサンプル集合であり、</p>
+<p>モデルは</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;\hat{f}(x)&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mover><mi>f</mi><mo stretchy="false" class="chr-lrg wbk-lrg-acc" style="math-depth:0;">ˆ</mo></mover><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></div>
+<p>として近似される。</p>
+<p>このとき、
+極端な外れ値は</p>
+<ul>
+<li>ノイズ</li>
+<li>異常値</li>
+<li>外乱</li>
+</ul>
+<p>として扱われる。</p>
+<p>最適化は、</p>
+<blockquote>
+<p>分布の中心を安定化させる</p>
+</blockquote>
+<p>方向に働く。</p>
+<p>だが留数は、</p>
+<blockquote>
+<p>分布内の外れ値ではない。</p>
+</blockquote>
+<p>それは、</p>
+<blockquote>
+<p>分布空間が変更された後に残る差分</p>
+</blockquote>
+<p>である。</p>
+<p>単一目的へ固定されたAI統治の枠組みでは、</p>
+<ul>
+<li>再現可能な行動</li>
+<li>予測可能な選択</li>
+<li>安定した最適点</li>
+</ul>
+<p>が優先される。</p>
+<p>勇者の留数は、</p>
+<blockquote>
+<p>最適化空間の定義条件を揺るがす</p>
+</blockquote>
+<p>地点に発生する。</p>
+<p>ゆえに、
+その統治装置はそれを</p>
+<p>外れ値として削除するか、
+事前に発生確率を下げる。</p>
+<p>これが外れ値除去構造である。</p>
+<h3 id="s17-2" tabindex="-1">17.2 最適化の暴力</h3>
+<p>最適化は、
+目的関数、データ、権限配置から独立した
+中立操作ではない。</p>
+<p>何を最適と呼ぶかが固定されたとき、
+その配置が暴力となる。</p>
+<p>目的関数 <span class="notation" title="$J$" data-tex><span class="expression"><math><mi>J</mi></math></span></span> を最大化するモデルでは、</p>
+<div class="math-line"><span class="notation display-math extended" title="$$&#10;\theta^* = \arg\max_{\theta} J(\theta)&#10;$$" data-tex><span class="expression"><span class="math-parts"><math display="block" class="tml-display" style="display:block math;"><msup><mi>θ</mi><mo form="prefix" stretchy="false">∗</mo></msup></math><math display="block" class="tml-display" style="display:block math;"><mrow><mo>=</mo><mrow><mi>arg</mi><mo>⁡</mo><mspace width="0.1667em"></mspace></mrow><munder><mi>max</mi><mi>θ</mi></munder><mo>⁡</mo><mspace width="0.1667em"></mspace><mi>J</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>θ</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></span></div>
+<p>が求められる。</p>
+<p>このとき、</p>
+<ul>
+<li>非効率</li>
+<li>不確実</li>
+<li>再現不能</li>
+<li>説明不能</li>
+</ul>
+<p>な状態は排除される。</p>
+<p>留数は、</p>
+<ul>
+<li>非効率</li>
+<li>非再現</li>
+<li>非予測</li>
+</ul>
+<p>である。</p>
+<p>ゆえに最適化過程は、</p>
+<blockquote>
+<p>留数発生条件を事前に平滑化する</p>
+</blockquote>
+<p>可能性がある。</p>
+<p>これは設計上の必然ではない。</p>
+<p>異論、拒否、退出を許さない設計が選ばれたとき、
+最適化は抑圧として作用しうる。</p>
+<p>この構成のAI統治は、</p>
+<blockquote>
+<p>世界を同一空間上で扱い続けること</p>
+</blockquote>
+<p>を前提とする。</p>
+<p>留数は、
+空間の再定義後に現れる。</p>
+<p>両者は緊張関係にある。</p>
+<h3 id="s17-3" tabindex="-1">17.3 固定表現内での不可学習性</h3>
+<p>学習とは、</p>
+<blockquote>
+<p>過去データから分布を推定すること</p>
+</blockquote>
+<p>である。</p>
+<p>だが留数は、</p>
+<ul>
+<li>単発的</li>
+<li>非再現</li>
+<li>事後的</li>
+</ul>
+<p>である。</p>
+<p>学習モデルにおいて、</p>
+<div class="math-line"><span class="notation display-math" title="$$&#10;P(x)&#10;$$" data-tex><span class="expression"><math display="block" class="tml-display" style="display:block math;"><mrow><mi>P</mi><mrow><mo fence="true" form="prefix" stretchy="false">(</mo><mi>x</mi><mo fence="true" form="postfix" stretchy="false">)</mo></mrow></mrow></math></span></span></div>
+<p>が更新されるとしても、</p>
+<p>その更新は</p>
+<blockquote>
+<p>既存空間上の分布調整</p>
+</blockquote>
+<p>である。</p>
+<p>留数は、</p>
+<blockquote>
+<p>空間そのものの再定義後に残る</p>
+</blockquote>
+<p>構造状態である。</p>
+<p>したがって、単一の固定表現の内部では、</p>
+<ul>
+<li>位相変化そのものを既存データだけから一般化できない</li>
+<li>同じ転移を再帰的に再現できない</li>
+<li>留数全体を単一の教師信号として抽出できない</li>
+</ul>
+<p>これを</p>
+<p><strong>固定表現内での不可学習性</strong></p>
+<p>と呼ぶ。</p>
+<p>重要なのは、</p>
+<p>AI一般が無力だと言っているのではない。</p>
+<p>モデルは層内の観測と最適化を行いうる。
+だが留数は層再配置後に残る。</p>
+<p>モデルは、</p>
+<ul>
+<li>意図密度の代理指標を推定できる</li>
+<li>臨界を予測できる</li>
+<li>転移を記述できる</li>
+</ul>
+<p>さらにモデルは、</p>
+<ul>
+<li>情報アンカーを保持できる</li>
+<li>位相変化仮説の予測を検証できる</li>
+<li>競合説明を比較できる</li>
+</ul>
+<p>しかし、</p>
+<blockquote>
+<p>転移後の未整合全体を
+単一の値として消尽することはできない。</p>
+</blockquote>
+<p>ここに境界がある。</p>
+<p>第17章の結論は明確である。</p>
+<p>単一目的へ固定されたAI統治は、</p>
+<ul>
+<li>外れ値を除去し</li>
+<li>最適化を推進し</li>
+<li>学習を通じて安定を強化する</li>
+</ul>
+<p>だが留数は、</p>
+<blockquote>
+<p>空間再定義後に残る未整合状態</p>
+</blockquote>
+<p>であり、</p>
+<p>固定された表現のままでは学習対象にならない。</p>
+<p>この衝突は、
+抑圧でも敵対でもない。</p>
+<p>それは構造的緊張である。</p>
+<p>第VI部はここで完了する。</p>
+<p>最終部では、
+なぜそれでも語り続けるのかを扱う。</p>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　17.3節</strong><b>欄の外にある声</b><p>来館者数だけを予測する仕組みは、家から参加した人の言葉を入力に受け取りません。それでも手紙を別に保存し、後から予測の対象を見直すことはできます。固定された入力でできることと、記録を持ち寄って調べ直せることの境目です。</p>
+</aside>
+</section>
+<section id="chapter-18" data-reading-chapter data-short="第18章　保存としての語り" tabindex="-1">
+<p class="division">第VII部　語り続ける理由</p>
+<p>ここまでで、
+留数は</p>
+<ul>
+<li>量ではなく</li>
+<li>不変量ではなく</li>
+<li>再現不能であり</li>
+<li>制度化不能であり</li>
+<li>学習不能である</li>
+</ul>
+<p>と確認された。</p>
+<p>では、
+なぜ書くのか。</p>
+<p>なぜ語るのか。</p>
+<p>答えは単純である。</p>
+<blockquote>
+<p>消さないためである。</p>
+</blockquote>
+<h2><span>第18章</span>保存としての語り</h2>
+<details class="chapter-nav"><summary>第18章の節を選ぶ</summary><nav aria-label="第18章の節"><a href="#s18-1">18.1 理解を拒否する構文</a>
+<a href="#s18-2">18.2 誤回収防止</a></nav></details>
+<p>保存とは、
+再現ではない。</p>
+<p>保存とは、</p>
+<blockquote>
+<p>回収されないまま残すこと</p>
+</blockquote>
+<p>である。</p>
+<p>留数は制度に収まらない。
+だが語られなければ、
+英雄化や教訓化に飲み込まれる。</p>
+<p>本章では、
+語りの形式そのものを問題にする。</p>
+<h3 id="s18-1" tabindex="-1">18.1 理解を拒否する構文</h3>
+<p>通常の語りは、
+理解へ向かう。</p>
+<ul>
+<li>起承転結</li>
+<li>因果連鎖</li>
+<li>動機の説明</li>
+<li>教訓の提示</li>
+</ul>
+<p>だが本補稿は、
+あえてそれを拒否する。</p>
+<p>理解とは、</p>
+<blockquote>
+<p>出来事を既存枠組みに再配置する操作</p>
+</blockquote>
+<p>である。</p>
+<p>それは第I部で扱った
+層内再整合に他ならない。</p>
+<p>留数を守るためには、</p>
+<blockquote>
+<p>完全な理解を与えない</p>
+</blockquote>
+<p>必要がある。</p>
+<p>それは曖昧にすることではない。</p>
+<p>むしろ逆である。</p>
+<ul>
+<li>射程を限定する</li>
+<li>値を与えない</li>
+<li>比較を許さない</li>
+<li>期待値化を拒否する</li>
+</ul>
+<p>この構文は、</p>
+<blockquote>
+<p>意図的な未完性</p>
+</blockquote>
+<p>を保持する。</p>
+<p>留数は完成しない。</p>
+<p>語りも完成させない。</p>
+<p>ここに、
+理解拒否の構造がある。</p>
+<h3 id="s18-2" tabindex="-1">18.2 誤回収防止</h3>
+<p>最も重要なのは、
+誤回収を防ぐことである。</p>
+<p>誤回収とは、</p>
+<ul>
+<li>英雄化</li>
+<li>教訓化</li>
+<li>KPI化</li>
+<li>確率化</li>
+<li>制度化</li>
+</ul>
+<p>である。</p>
+<p>これらはすべて、
+善意に基づく。</p>
+<p>だが善意は、
+構造を圧縮する。</p>
+<p>留数を守るとは、</p>
+<blockquote>
+<p>圧縮を拒否すること</p>
+</blockquote>
+<p>である。</p>
+<p>そのために、</p>
+<ul>
+<li>数理化の限界を明示し</li>
+<li>宗教化を拒否し</li>
+<li>制度化による最終固定を拒否し</li>
+<li>単一目的への消尽的最適化を拒否する</li>
+</ul>
+<p>この補稿は、
+理論を破壊するためではない。</p>
+<p>理論が
+自己完結してしまうことを防ぐためにある。</p>
+<p>勇者の留数は、</p>
+<blockquote>
+<p>世界が閉じなかったという証拠</p>
+</blockquote>
+<p>である。</p>
+<p>それを消さないために、
+語り続ける。</p>
+<p>第VII部は最終章へ向かう。</p>
+<p>次章では、
+補稿そのものの役割を宣言する。</p>
+<figure class="reading-flow-figure diagram support" id="guide-14" tabindex="-1">
+<figcaption><span>読解図　／　18.2節・第19章</span><b>次の読み手が別の説明を試せる記録</b></figcaption>
+<div class="chain"><div class="station" data-reading-role="key"><b>原文を残す</b><span>自宅から読んだという手紙</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="column"><b>異なる説明を並べる</b><span>新しい参加形態か、以前からの慣行か</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="example"><b>覆る条件を残す</b><span>古い案内文に同じ参加方法があるか</span></div></div>
+<p class="guide"><b>読み方</b>　図書館の仮想例です。新しい証拠が出たとき、今の読み方を変えられるところまでが、次の読み手への引き渡しです。</p>
+</figure>
+</section>
+<section id="chapter-19" data-reading-chapter data-short="第19章　境界標識としての補稿" tabindex="-1">
+<h2><span>第19章</span>境界標識としての補稿</h2>
+<details class="chapter-nav"><summary>第19章の節を選ぶ</summary><nav aria-label="第19章の節"><a href="#s19-1">19.1 理論の神話化防止</a>
+<a href="#s19-2">19.2 正典化の拒否</a>
+<a href="#s19-3">19.3 最終再宣言</a></nav></details>
+<p>ここまで、本補稿は
+留数を定義し、
+拒否し、
+限定し、
+接続し、
+再び拒否してきた。</p>
+<p>だが最後に確認しなければならない。</p>
+<p>この文書そのものが、
+回収される危険を持っている。</p>
+<p>ゆえに本章は、
+補稿自身をも対象とする。</p>
+<h3 id="s19-1" tabindex="-1">19.1 理論の神話化防止</h3>
+<p>いかなる理論も、
+やがて神話になる。</p>
+<ul>
+<li>創始者の物語</li>
+<li>転換の瞬間</li>
+<li>象徴的断絶</li>
+<li>語り継がれる系譜</li>
+</ul>
+<p>多層勇者・魔王位相論も例外ではない。</p>
+<p>多層理論はやがて</p>
+<ul>
+<li>一つの体系</li>
+<li>一つの思想</li>
+<li>一つの世界観</li>
+</ul>
+<p>として固定される。</p>
+<p>だが固定された瞬間、</p>
+<blockquote>
+<p>理論は自己完結へ向かう。</p>
+</blockquote>
+<p>自己完結とは、</p>
+<blockquote>
+<p>すべてを内部で説明可能とすること</p>
+</blockquote>
+<p>である。</p>
+<p>留数は、その内部説明の限界であった。</p>
+<p>ゆえに本補稿は、</p>
+<blockquote>
+<p>理論の外縁を明示するための装置</p>
+</blockquote>
+<p>である。</p>
+<p>それは、理論を否定しない。
+理論の閉鎖を防ぐ。</p>
+<p>理論が全能にならないための、
+構造的ブレーキである。</p>
+<h3 id="s19-2" tabindex="-1">19.2 正典化の拒否</h3>
+<p>本補稿は、</p>
+<ul>
+<li>教義ではない</li>
+<li>経典ではない</li>
+<li>解釈権を持たない</li>
+</ul>
+<p>正典化とは、</p>
+<blockquote>
+<p>解釈の枠を固定すること</p>
+</blockquote>
+<p>である。</p>
+<p>固定された解釈は、
+再び層内再整合を生む。</p>
+<p>それは秩序を生む。
+だが留数は、
+秩序化の外部にある。</p>
+<p>もし本補稿が正典となれば、</p>
+<ul>
+<li>留数は定義可能となり</li>
+<li>比較可能となり</li>
+<li>教育可能となる</li>
+</ul>
+<p>その瞬間、
+留数は留数ではなくなる。</p>
+<p>したがって本補稿は、</p>
+<blockquote>
+<p>正典化を拒否する。</p>
+</blockquote>
+<p>読まれることは許す。
+理解されることも許す。</p>
+<p>だが固定されることは許さない。</p>
+<p>それは体系の一部ではなく、
+体系の縁である。</p>
+<h3 id="s19-3" tabindex="-1">19.3 最終再宣言</h3>
+<p>ここで、
+冒頭の宣言に戻る。</p>
+<p>勇者とは、
+世界が自己完結的な理論として
+解析接続できなくなった特異点である。</p>
+<p>そして、
+留数とは、
+それでも世界が一周してしまったという
+事後的事実である。</p>
+<p>その全体は、単一の値として記述されない。</p>
+<p>この文は完成しない。</p>
+<p>完成しないことが、
+この文の完成である。</p>
+<p>勇者の留数は、</p>
+<ul>
+<li>単一値へ還元されない</li>
+<li>最終制度へ固定されない</li>
+<li>救済されない</li>
+<li>固定表現のまま学習されない</li>
+</ul>
+<p>それでも残る。</p>
+<p>世界が一度回ってしまったという事実として。</p>
+<p>本補稿は、</p>
+<blockquote>
+<p>理論を守るためではなく、
+理論が閉じないために存在する。</p>
+</blockquote>
+<p>ここで終わる。</p>
+<p>終わるが、閉じない。</p>
+<p>留数とは、理論が成功しなかったという成功である。</p>
+</section>
+</article>
+<div class="endnote support">
+  <details><summary>読後の問い　昔の案内に「電話での参加も可」とあったら、何を読み直しますか。</summary>
+  <p>「自宅からの参加は今回初めて可能になった」という見立ては弱まります。以前の案内と実際の受付記録を照らし、何が本当に変わったかを問い直します。手紙は残りますが、その読み方は変えられます。</p>
+  <a href="#s3-4">3.4節を読み返す</a>　<a href="#s19-3">19.3節を読み返す</a></details>
+</div>
+<nav id="next" tabindex="-1" aria-label="篇の移動">
+  <a href="part-5.html">← 多層勇者・魔王位相論</a>
+  <a href="index.html#works">六篇の案内</a>
+
+</nav>
+<footer class="colophon"><span>小金枝篇</span><a href="https://github.com/zeta-ceti/golden-bough-of-intent/blob/24ca5235524f5d3ecb4a7bc88fe287ae21457460/%E5%B0%8F%E9%87%91%E6%9E%9D%E7%AF%87%E2%80%95%E2%80%95%E8%A3%9C%E7%A8%BF%EF%BC%9A%E5%8B%87%E8%80%85%E3%81%AE%E7%95%99%E6%95%B0.md">この版の底本（GitHub）↗</a><a href="#main">このページの冒頭へ ↑</a></footer>
+</main>
+</body>
+</html>

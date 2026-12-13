@@ -1,0 +1,3314 @@
+<!doctype html>
+<html lang="ja" data-reading-style="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>小金枝篇2――悪の設計｜読解支援版</title>
+  <meta name="description" content="誰が何を守ろうとしたか。その意図が、決まりや評価の仕方を通して、誰にどう作用したか。この二つをたどると、「悪の設計」という言葉が指す仕事が見えてきます。">
+  <link rel="icon" href="assets/bough.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/theme.css">
+  <link rel="stylesheet" href="assets/reading.css">
+  <link rel="stylesheet" href="assets/color-outline.css">
+  <link rel="stylesheet" href="assets/book.css">
+  <link rel="stylesheet" href="assets/volumes.css">
+  <script src="assets/theme-picker.js"></script>
+  <script src="assets/design-edition.js" defer></script>
+  <script src="assets/reading.js" defer></script>
+  <script src="assets/book.js" defer></script>
+  <noscript><style>.tex-help,.reader-settings{display:none!important}</style></noscript>
+</head>
+<body class="editorial-headings volume suite book-2">
+<a class="skip-link" href="#main">本文へ移動</a>
+<header class="app-header display-heading">
+  <a class="imprint display-heading-primary" href="index.html"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 28Q14 19 24 6M11 21Q8 19 9 9Q15 14 11 21ZM16 16Q22 18 28 12Q21 11 16 16ZM19 12Q21 4 29 2Q27 9 19 12Z"/><circle cx="15" cy="6" r="2" fill="currentColor" stroke="none"/></svg>小金枝篇<span>六篇の案内</span></a>
+  <div class="reader-bar">
+  <div class="reader-tools">
+    <div class="reader-location" hidden><span class="reader-chapter">悪の設計</span><span class="reader-percent" aria-hidden="true">0%</span></div>
+    <aside class="reading-toc" aria-label="目次"><details>
+      <summary class="button-secondary">目次</summary>
+      <nav aria-label="章の目次"><ol><li><a href="#main">篇の冒頭へ</a></li>
+      <li><a href="#position">本書の立場</a></li>
+<li><a href="#chapter-0">第0章　問題意識と現代的背景</a></li>
+<li><a href="#chapter-1">第1章　善悪構造の基本理論</a></li>
+<li><a href="#chapter-2">第2章　善悪反転</a></li>
+<li><a href="#chapter-3">第3章　完全悪</a></li>
+<li><a href="#chapter-4">第4章　善の武器化</a></li>
+<li><a href="#chapter-5">第5章　善の傀儡</a></li>
+<li><a href="#chapter-6">第6章　善でありたい人間</a></li>
+<li><a href="#chapter-7">第7章　文化論的悪の類型</a></li>
+<li><a href="#chapter-8">第8章　文化的自己免疫</a></li>
+<li><a href="#chapter-9">第9章　悪の設計</a></li>
+<li><a href="#finale">終章　照応性の設計へ</a></li>
+<li><a href="#appendix-a">補章A　制度内部に潜む悪意の類型と設計的照射</a></li>
+<li><a href="#appendix-b">補章B　非干渉型平和と祝祭</a></li>
+<li><a href="#appendix-c">補章C　善悪衝突事例集（拡張版）</a></li>
+<li><a href="#appendix-d">補章D　Intesia DSL記法テンプレート集（介入プロセス付）</a></li>
+<li><a href="#appendix-e">補章E　悪の部品カタログ</a></li>
+<li><a href="#next">前後の篇へ</a></li></ol></nav></details></aside>
+    <details class="terms"><summary class="button-secondary">用語</summary><div class="terms-list">
+      <b>用語解説と出典</b>
+      <dl><dt>移譲不全 <a href="#s1-0">1.0節へ</a></dt><dd>否定された意図を、次の人が受け取って扱える形にできず、衝突として残してしまうこと。</dd>
+<dt>善悪反転 <a href="#s2-1">2.1節へ</a></dt><dd>守ろうとした価値と、実際の運用が生む作用が食い違い、善いはずの行為が相手を傷つけることなど。</dd>
+<dt>未来差分 <a href="#s3-1">3.1節へ</a></dt><dd>今のあり方と、こうなってほしいと望む未来との隔たり。変えたいという力がここから生まれる。</dd>
+<dt>完全悪 <a href="#s3-3">3.3節へ</a></dt><dd>未来の別の可能性を消し、後から問い直したり誰かに決定を委ねたりする道まで閉じる極限の構造。</dd>
+<dt>善の武器化 <a href="#chapter-4">第4章へ</a></dt><dd>正しいとされる言葉を使って、反論する相手を黙らせたり排除を正当化したりすること。</dd>
+<dt>文化的自己免疫 <a href="#s8-4">8.4節へ</a></dt><dd>自分たちの善意も行き過ぎると考え、記録や批評、風刺などで気づけるようにする働き。</dd>
+<dt>可逆性 <a href="#s9-6">9.6節へ</a></dt><dd>試した措置がうまくいかなかったとき、解除したり以前の運用に戻したりできること。</dd>
+<dt>Intesia DSL <a href="#sD-1">D.1節へ</a></dt><dd>誰が何のために介入するか、変えてよい範囲や撤回の条件、検証方法などを書き分けるための記法。</dd></dl></div>
+    </details>
+    <details class="reader-settings display-settings" hidden>
+  <summary class="button-secondary"><svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 6H5M9 6H19M1 14H11M15 14H19"/><circle cx="7" cy="6" r="2"/><circle cx="13" cy="14" r="2"/></svg>表示設定</summary>
+  <div class="display-settings display-settings-options reader-settings-panel" role="group" aria-label="表示設定">
+        <label class="theme-picker">基調色<select aria-label="基調色" disabled><option>グラファイト</option></select></label>
+        <div class="display-settings-field"><label for="reading-style">演出</label><select id="reading-style" data-reading-style-choice><option value="">作者指定</option><option value="paper">抑制</option><option value="cyber">サイバー</option></select></div>
+        <div class="display-settings-field"><span id="ui-display-edition-label">表示版</span><div class="design-edition" role="group" aria-labelledby="ui-display-edition-label"><button type="button" disabled>通常版</button><button type="button" disabled>色の細枠版</button></div></div>
+
+            <label>本文の文字サイズ
+              <select data-reading-size="body"><option value="1">標準</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select>
+            </label>
+            <label>図と説明の文字サイズ
+              <select data-reading-size="figure"><option value="1">標準</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select>
+            </label>
+          <label class="check"><input type="checkbox" id="show-notes" checked>図解・仮想例などの補足を表示</label>
+  </div>
+</details>
+  </div>
+  <progress class="reader-progress" hidden value="0" max="100" aria-label="文書全体の読書位置"></progress>
+</div>
+</header>
+<main id="main" class="page-shell reading-shell" tabindex="-1">
+<header class="cover page-heading">
+  <div>
+    <p class="overline">小金枝篇 2　／　読解支援版</p>
+    <h1 aria-label="小金枝篇2――悪の設計">悪の設計</h1>
+    <p class="question">静けさを守る決まりが、誰かの声を奪うのはいつか。</p>
+    <div class="actions"><a class="start" href="#opening">本文を読む <span aria-hidden="true" class="arr">→</span></a><a href="https://github.com/zeta-ceti/golden-bough-of-intent/blob/main/%E5%B0%8F%E9%87%91%E6%9E%9D%E7%AF%872%E2%80%95%E2%80%95%E6%82%AA%E3%81%AE%E8%A8%AD%E8%A8%88.md">最新の原文（GitHub）<span aria-hidden="true" class="arr">↗</span></a></div>
+  </div><img class="bough" src="assets/bough.svg" width="560" height="400" alt="">
+</header>
+<div class="entry">
+  <aside class="reading-summary">
+    <h2>この篇の読み方</h2>
+    <p class="support">図書館に読み聞かせの部屋ができました。静かに本を読みたい人も、親子で声を出して読みたい人もいます。ところが、苦情を一件も出さないことが職員の目標になりました。</p>
+    <p>誰が何を守ろうとしたか。その意図が、決まりや評価の仕方を通して、誰にどう作用したか。この二つをたどると、「悪の設計」という言葉が指す仕事が見えてきます。</p>
+    <p class="small">冒頭の詩から第0〜9章、終章、補章A〜Eまでを収録しました。　問い、用語解説、読解図、図書館の仮想例、読後の問いはHTML版の補足です。原図は章へのリンクを添えて組み直し、補章E.1の表にE.2と共通の列名を添えました。</p>
+
+  </aside>
+  <nav class="overview" aria-label="問いから章を選ぶ">
+    <h2>問いから読む</h2>
+    <a href="#chapter-1"><span>第1章</span>声を届ける道が途切れると何が起きるか<span aria-hidden="true">↓</span></a>
+<a href="#chapter-2"><span>第2章</span>同じ善意がなぜ逆の効果を持つのか<span aria-hidden="true">↓</span></a>
+<a href="#s3-3"><span>第3章</span>未来の選択肢が消える四つの条件は何か<span aria-hidden="true">↓</span></a>
+<a href="#chapter-6"><span>第6章</span>正しさの証明が人を傷つけるのはいつか<span aria-hidden="true">↓</span></a>
+<a href="#s8-4"><span>第8章</span>決まりのずれにどう気づくか<span aria-hidden="true">↓</span></a>
+<a href="#s9-7"><span>第9章</span>「設計」を口実にした乱用をどう防ぐか<span aria-hidden="true">↓</span></a>
+<a href="#sB-1"><span>補章B</span>同じ考えにならずに共存できるか<span aria-hidden="true">↓</span></a>
+<a href="#sC-1"><span>補章C</span>意見の衝突をどう記録に残すか<span aria-hidden="true">↓</span></a>
+<a href="#sD-1"><span>補章D</span>誰が、いつ、何を見直すと書くか<span aria-hidden="true">↓</span></a>
+  </nav>
+</div>
+<article aria-label="小金枝篇2――悪の設計" class="reading-content prose">
+<div id="opening" tabindex="-1"><p><strong>冒頭注記</strong></p>
+<blockquote>
+<p>※本稿は、既存の倫理思想や宗教思想を評価・正当化することを目的としたものではありません。
+フレイザー、ニーチェ等の思想に触れつつも、
+それらを直接引用・比較するのではなく、
+文明が自己防衛や更新の過程で「悪」をどのように設計してきたかを再考します。</p>
+<p>本文の生成・推敲には生成AIが用いられていますが、
+議論の方向性と最終的な判断は筆者によるものです。</p>
+</blockquote>
+<h3><strong>サー・ジェームズ・ジョージ・フレイザーに敬意をこめて</strong></h3>
+<p><strong>和歌</strong></p>
+<blockquote>
+<p>森深く<br>
+黄金の枝に<br>
+風わたり<br>
+善悪ひとつの<br>
+根をたどりぬ</p>
+</blockquote>
+<p><strong>七言絶句</strong></p>
+<blockquote>
+<p>金枝影裏風猶在<br>
+王血香中劍未鈍<br>
+善惡同根千古事<br>
+森深祭遠道無分</p>
+</blockquote>
+<p><strong>ブランクヴァース（Blank Verse）</strong></p>
+<blockquote>
+<p>Beneath the golden bough the wind still breathes,<br>
+The king’s blood scents the blade, yet keeps it keen.<br>
+From selfsame root, both good and evil grow;<br>
+In deepening shade, the path divides no more.</p>
+</blockquote>
+<p><strong>ルバイヤート風（Rubaiyat Stanza）</strong></p>
+<blockquote>
+<p>Beneath the golden bough, the soft winds play<br>
+The king’s blood scents the steel in solemn stay<br>
+From root to root, both good and evil climb,<br>
+In forest deep, all paths dissolve away.</p>
+</blockquote>
+</div>
+<section id="position" data-reading-chapter data-short="本書の立場" tabindex="-1">
+<h2><span>本書の立場</span>フレイザーとニーチェについて</h2>
+
+<p>本書が「小金枝」を名乗るのは、フレイザーの比較神話学を模倣するためでも、権威を借りるためでもない。
+“王殺し”や“儀礼”が示してきたのは、善悪の物語ではなく、秩序が更新される際に必ず生じる <strong>媒介と反復の技術</strong>である。</p>
+<p>また本書が善悪を語るのは、ニーチェの語る彼岸へ飛翔するためではない。
+むしろ、飛び去れない者──この地に残り、世界を維持し、破壊し、更新し続ける者たちのために、
+善悪がどのように <strong>運用され、制度化され、武器化され、再設計されうるか</strong> を扱う。</p>
+<p>したがって本書は、悪を免罪する本ではない。
+同時に、善を神聖視して固定する本でもない。
+ここで扱うのは、善悪を“答え”としてではなく、<strong>設計対象として記述し、監査し、引き渡し可能にする</strong> ための手続きである。</p>
+</section>
+<section id="chapter-0" data-reading-chapter data-short="第0章　問題意識と現代的背景" tabindex="-1">
+<h2><span>第0章</span>問題意識と現代的背景</h2>
+<details class="chapter-nav"><summary>第0章の節を選ぶ</summary><nav aria-label="第0章の節"><a href="#s0-1">0.1 善悪を再設計する必然</a>
+<a href="#s0-2">0.2 「悪の設計」という挑戦</a>
+<a href="#s0-3">0.3 本書の狙いと構成</a>
+<a href="#s0-4">0.4 本書の位置：運用の書であること</a>
+<a href="#s0-5">0.5 読者に問う──あなたの悪は、設計可能か？</a>
+<a href="#s0-6">0.6 小金枝篇としての再接続──「金枝」とは何か</a></nav></details>
+<h3 id="s0-1" tabindex="-1">0.1 善悪を再設計する必然</h3>
+<p>現代社会において、<strong>「善」<strong>は制度や規範の形を取り、組織や共同体の内外に広がっている。その一方で、善はしばしば武器化され、</strong>「悪」<strong>は固定的ラベルとして消費される。
+SNSの炎上や政治的キャンペーン、国際的な価値観の衝突は、<strong>正義の名の下での排除</strong>や</strong>共感の強制</strong>といった現象を日常的に引き起こす。</p>
+<p>この背景には以下の構造がある。</p>
+<ul>
+<li>善は「自らが善である」と宣言できる自己言及的性質を持つ</li>
+<li>悪は多くの場合、他者から告発されることで成立する</li>
+<li>この<strong>非対称構造</strong>が、善の暴走と悪の機能不全を同時に生む</li>
+</ul>
+<p>結果として、善は剣となり、悪はただの防壁や烙印として弱体化する。
+この状態を放置すれば、社会は自己修正能力を失い、文化的硬直に向かう。</p>
+<h3 id="s0-2" tabindex="-1">0.2 「悪の設計」という挑戦</h3>
+<p>本書は、悪を単なる否定や排除の対象としてではなく、<strong>秩序更新のための設計可能な資源</strong>として扱う。
+善悪の境界を動的に管理する枠組みを提示し、必要な場面で意図的に「悪」を設計し、投入することで、社会や文化の持続性を高めることを目指す。</p>
+<p>この挑戦は、単なる相対主義の宣言ではない。
+設計言語（Intesia DSL）とプロトコルによって、善悪をトレーサブルに記述し、文化や場面に応じた<strong>悪の部品</strong>を組み合わせて構築する手法を提供する。</p>
+<p>本書が最終的に設計したいのは「悪」そのものではない。
+善が武器化し、制度が自己防衛化し、更新が失敗する局面において、
+<strong>善を更新可能にするための“機能的悪”</strong> を介して、結果的に <strong>善悪の両方を再設計する</strong> ことである。</p>
+<p>ゆえにタイトルは「悪の設計」のまま残す。
+それは、善の側からは語れない更新手続きが存在する、という非対称性への自覚を刻むためだ。</p>
+<p>読者への問いは一つ――
+<strong>「あなたの悪は、設計可能か？」</strong></p>
+<h3 id="s0-3" tabindex="-1">0.3 本書の狙いと構成</h3>
+<p>本書は以下のステップで構成される。</p>
+<ol>
+<li>善悪の歴史的生成と文化的多様性を理解する（第1章〜第7章）</li>
+<li>善悪の衝突構造と発火点を特定する（第2章・第6章）</li>
+<li>「悪の部品表」と「設計プロセス図」による実装支援（第9章・補章E）</li>
+<li>多文化的運用を可能にするDSLテンプレートと事例集（補章D・補章C）</li>
+</ol>
+<h3 id="s0-4" tabindex="-1">0.4 本書の位置：運用の書であること</h3>
+<p>本書は、文明更新を“此岸の運用”として扱う。
+すなわち、制度・組織・共同体・そして個人の内部で起きる「移譲不全」「硬直」「復讐」「正義の暴走」を、
+奪い合いではなく <strong>引き渡し可能性</strong> として再設計する試みである。</p>
+<p>一方、ISTや「意図の起源」は、意図が駆動し跳躍する力学を扱う別レイヤーの理論である。
+本書はそれらを土台として参照しうるが、ここでの主眼はあくまで
+<strong>記述・設計・監査・反復可能なプロトコル</strong>として善悪を扱う点にある。</p>
+<h3 id="s0-5" tabindex="-1">0.5 読者に問う──あなたの悪は、設計可能か？</h3>
+<p>この文書を読むあなたに問いかけたい。</p>
+<ul>
+<li>あなたが信じる「善」は、本当に自ら選んだものか？</li>
+<li>あなたが避けてきた「悪」は、ただの制度の逆像ではないか？</li>
+<li>善を信じたいという欲望が、誰かの悪意に操られていないと、どうして言えるのか？</li>
+</ul>
+<p>もしこの問いに一瞬でも揺らいだのならば、
+あなたにはこの文書を読む資格がある。いや、むしろ読む<strong>責任</strong>がある。</p>
+<blockquote>
+<p><strong>「悪とは、善を再定義するための設計装置である。」</strong>
+――この宣言があなたを不快にするなら、ようこそ。
+あなたこそが、本書のための読者だ。</p>
+</blockquote>
+<h4 id="line-137" tabindex="-1">日本文化における善の変容</h4>
+<ul>
+<li><strong>律令制・儒教的秩序（7〜9世紀）</strong>
+善＝法と礼の遵守。支配権力の安定を目的とし、秩序従属が美徳とされた。</li>
+<li><strong>武家政権と忠義（12〜19世紀）</strong>
+善＝主君への忠義と共同体内の相互扶助。ただし外部への排他性を伴う。</li>
+<li><strong>近代化と文明開化（明治〜昭和初期）</strong>
+善＝人道・平等・国民統合。国家動員の正当化にも利用された。</li>
+<li><strong>戦後民主主義（1945年〜）</strong>
+善＝自由・平等・人権。だが「異論は悪」という新たな構造も発生。</li>
+</ul>
+<h4 id="line-150" tabindex="-1">西洋文化における善の変容</h4>
+<ul>
+<li><strong>キリスト教的普遍善（4〜15世紀）</strong>
+善＝神の意思への一致。異端や異教は悪として排除された。</li>
+<li><strong>啓蒙主義と理性（17〜18世紀）</strong>
+善＝理性と自然権。植民地主義の正当化に転用。</li>
+<li><strong>近代以降の人権普遍化（19〜20世紀）</strong>
+善＝人権・民主主義・平等。他文化への適用はしばしば侵略性を帯びた。</li>
+</ul>
+<h4 id="line-161" tabindex="-1">中華文明圏における善の変容</h4>
+<ul>
+<li><strong>儒教的徳治（春秋戦国〜清）</strong>
+善＝仁・義・礼・智・信を備えた統治者と秩序維持。
+個人よりも家族・国家単位での和合が優先され、悪は秩序攪乱として断罪。</li>
+<li><strong>法家思想の影響</strong>
+善＝法の厳格な適用。善悪判断は支配者の権威に依存。</li>
+<li><strong>現代中国（1949年〜）</strong>
+善＝社会主義的平等・国家統合。政治理念が善の基準を規定。</li>
+</ul>
+<h4 id="line-173" tabindex="-1">イスラム圏における善の変容</h4>
+<ul>
+<li><strong>啓示宗教としての善（7世紀〜）</strong>
+善＝アッラーの定めたシャリーアに従うこと。
+悪は信仰拒否や共同体の分裂をもたらす行為とされた。</li>
+<li><strong>イスラム帝国時代（8〜15世紀）</strong>
+善＝共同体（ウンマ）の維持と拡大。異教徒にも一定の寛容を示すが、秩序破壊は悪。</li>
+<li><strong>近現代の変容</strong>
+善＝信仰の維持と近代国家建設の両立。西洋近代価値との衝突が顕在化。</li>
+</ul>
+<h4 id="line-185" tabindex="-1">共通パターンと構造的帰結</h4>
+<p>これら異なる文明圏においても、善の生成には次のパターンが見える。</p>
+<ol>
+<li><strong>秩序維持のために設計される</strong>
+善は支配秩序の安定と正当化のための設計物である。</li>
+<li><strong>外部を悪とする境界設定</strong>
+内部の結束を強めるため、外部の価値や異質性を悪とする傾向。</li>
+<li><strong>制度化による硬直化</strong>
+善が制度に埋め込まれると、再定義や批判が困難になる。</li>
+</ol>
+<p>この歴史的視座から見れば、現代の善は道徳的進歩の結果ではなく、
+<strong>過去から繰り返される「秩序維持装置の更新版」</strong> であることがわかる。
+そして、この構造的宿痾を意識することこそが、「悪の設計」の必要性を裏付ける。</p>
+<h4 id="line-204" tabindex="-1">意図接続図①</h4>
+<figure class="reading-flow-figure diagram original" id="original-1" tabindex="-1">
+<figcaption><span>原図を再構成　／　0.5節</span><b>第0章から補章へ、運用から再び問いへ</b></figcaption>
+<div class="chain"><a class="station" data-reading-role="key" href="#chapter-0"><b>第0章 Intent</b><span>背景・問題提起</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="column" href="#chapter-1"><b>第1章 Intent</b><span>善悪構造の基本理論</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="column" href="#chapter-2"><b>第2章 Intent</b><span>善悪反転（作用としての善悪）</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="column" href="#chapter-3"><b>第3章 Intent</b><span>完全悪（未来差分の抹消）</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="column" href="#chapter-4"><b>第4章 Intent</b><span>善の武器化</span></a></div><div class="continue" role="img" aria-label="最後の項目から次の段の先頭へ"><i></i></div><div class="chain"><a class="station" data-reading-role="column" href="#chapter-5"><b>第5章 Intent</b><span>善の傀儡（制度化）</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="column" href="#chapter-6"><b>第6章 Intent</b><span>善性欲求と攻撃性</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="column" href="#chapter-7"><b>第7章 Intent</b><span>文化論的悪の類型</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="key" href="#chapter-8"><b>第8章 Intent</b><span>文化的自己免疫モデル</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="key" href="#chapter-9"><b>第9章 Intent</b><span>悪の設計プロトコル</span></a></div><div class="relation directed"><a class="station" data-reading-role="key" href="#chapter-9"><b>第9章 Intent</b><span>悪の設計プロトコル</span></a><span class="tie">DSL形式化</span><a class="station" data-reading-role="example" href="#appendix-d"><b>補章D Intent</b><span>Intesia DSLテンプレ集</span></a></div><div class="relation directed"><a class="station" data-reading-role="key" href="#chapter-9"><b>第9章 Intent</b><span>悪の設計プロトコル</span></a><span class="tie">部品選定</span><a class="station" data-reading-role="example" href="#appendix-e"><b>補章E Intent</b><span>悪の部品カタログ</span></a></div><div class="relation directed"><a class="station" data-reading-role="example" href="#appendix-e"><b>補章E Intent</b><span>悪の部品カタログ</span></a><span class="tie">部品→テンプレ</span><a class="station" data-reading-role="example" href="#appendix-d"><b>補章D Intent</b><span>Intesia DSLテンプレ集</span></a></div><div class="relation directed"><a class="station" data-reading-role="example" href="#appendix-d"><b>補章D Intent</b><span>Intesia DSLテンプレ集</span></a><span class="tie">運用で循環更新</span><a class="station" data-reading-role="key" href="#chapter-0"><b>第0章 Intent</b><span>背景・問題提起</span></a></div>
+<p class="guide support"><b>読み方</b>　番号順に進むと、第9章から二つの補章に分かれます。補章Dから第0章に戻る矢印は、使ってみた結果から最初の問いを見直す流れです。各項目から該当章へ移動できます。</p>
+<details class="source-code"><summary>原図の記述を見る（Mermaid）</summary><pre><code>flowchart TB
+  %% --- Nodes ---
+  Z0[第0章 Intent&lt;br/&gt;背景・問題提起]:::bg
+  Z1[第1章 Intent&lt;br/&gt;善悪構造の基本理論]:::theory
+  Z2[第2章 Intent&lt;br/&gt;善悪反転（作用としての善悪）]:::theory
+  Z3[第3章 Intent&lt;br/&gt;完全悪（未来差分の抹消）]:::theory
+  Z4[第4章 Intent&lt;br/&gt;善の武器化]:::theory
+  Z5[第5章 Intent&lt;br/&gt;善の傀儡（制度化）]:::theory
+  Z6[第6章 Intent&lt;br/&gt;善性欲求と攻撃性]:::theory
+  Z7[第7章 Intent&lt;br/&gt;文化論的悪の類型]:::theory
+  Z8[第8章 Intent&lt;br/&gt;文化的自己免疫モデル]:::design
+  Z9[第9章 Intent&lt;br/&gt;悪の設計プロトコル]:::design
+
+  AD[補章D Intent&lt;br/&gt;Intesia DSLテンプレ集]:::impl
+  AE[補章E Intent&lt;br/&gt;悪の部品カタログ]:::impl
+
+  %% --- Edges ---
+  Z0 --&gt; Z1 --&gt; Z2 --&gt; Z3 --&gt; Z4 --&gt; Z5 --&gt; Z6 --&gt; Z7 --&gt; Z8 --&gt; Z9
+  Z9 --&gt;|DSL形式化| AD
+  Z9 --&gt;|部品選定| AE
+  AE --&gt;|部品→テンプレ| AD
+  AD --&gt;|運用で循環更新| Z0
+
+  %% --- Classes ---
+  classDef bg fill:#FEE2E2,stroke:#B91C1C,color:#111,font-weight:bold;
+  classDef theory fill:#DBEAFE,stroke:#1D4ED8,color:#111,font-weight:bold;
+  classDef design fill:#FEF3C7,stroke:#EA580C,color:#111,font-weight:bold;
+  classDef impl fill:#DCFCE7,stroke:#16A34A,color:#111,font-weight:bold;
+
+</code></pre></details>
+</figure>
+<p>図の概要：
+この図は、第0章の「問題提起」から始まり、第1章で理論を供給し、第2・第6・第7章で構造・心理・文化的条件を明らかにし、第8章の文化的自己免疫モデルを経て、第9章の悪の設計プロトコルへ至る流れを示している。補章D/Eは第9章から派生し、設計テンプレートや部品カタログとして再び運用に戻る循環構造を持つ。</p>
+<h3 id="s0-6" tabindex="-1">0.6 小金枝篇としての再接続──「金枝」とは何か</h3>
+<p>本書が「小金枝篇」を名乗るとき、ここでいう“金枝”は、神話的な権威の象徴そのものではない。
+金枝とは、権威・価値・善悪が更新されるときに必ず必要となる媒介物であり、同時に手順である。
+本書ではここで、篇1で示した金枝を操作レベルへ抽象化し、運用可能な概念として扱う。</p>
+<ul>
+<li>媒介物としての金枝：対立する陣営（善／悪、秩序／反乱、制度／現場）の間で「引き渡し」を成立させる“共通の手触り”</li>
+<li>手順としての金枝：更新を可能にするための <strong>可逆性／翻訳／監査／引き渡し</strong> を備えた運用プロトコル</li>
+</ul>
+<p>フレイザーが描いた“王殺し”と儀礼の反復は、善悪の寓話というより、秩序更新に必要な <strong>媒介と反復の技術</strong>だった。
+そして本書が扱うのは、ニーチェ的な彼岸への飛翔ではなく、飛び去れない者──この地に残り、世界を維持し、破壊し、更新し続ける者たちのための、此岸の運用である。</p>
+<p>本シリーズにおける役割は次の通りである。</p>
+<ul>
+<li>『小金枝篇――権意史：意図の系譜』：更新が起きる“結節点”の構造（歴史・類型・媒介）</li>
+<li>『小金枝篇――悪の設計（本書）』：更新を実際に回す“運用プロトコル”（善悪反転／完全悪／文化免疫／部品とDSL）</li>
+<li>『小金枝篇――勇者・魔王システム』：運用が物語として実装される場（儀礼・象徴・分体・反復）</li>
+</ul>
+<p>ここでの「小金枝」は、巨大な神話体系の復元ではなく、持ち運べる最小単位の金枝──
+すなわち、衝突の現場に差し込める <strong>更新の手順書</strong>である。</p>
+<h4 id="line-262" tabindex="-1">意図接続図②</h4>
+<figure class="reading-flow-figure diagram original" id="original-2" tabindex="-1">
+<figcaption><span>原図を再構成　／　0.6節</span><b>善悪の反転から設計までを、ほかの篇と結ぶ</b></figcaption>
+<div class="chain"><a class="station" data-reading-role="key" href="#chapter-0"><b>背景：現代の善悪は運用される</b></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="column" href="#chapter-1"><b>基本理論：善悪は設計対象</b></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="example" href="#chapter-2"><b>反転：善は悪として機能しうる</b></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="key" href="#chapter-3"><b>完全悪：未来差分の抹消（更新回路の破壊）</b></a></div><div class="continue" role="img" aria-label="最後の項目から次の段の先頭へ"><i></i></div><div class="chain"><a class="station" data-reading-role="key" href="#chapter-4"><b>善の武器化／制度化／欲求の駆動</b></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="column" href="#chapter-7"><b>文化類型：文化論的悪のパターン</b></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="example" href="#chapter-8"><b>文化免疫：自己防衛機制としての儀礼</b></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="key" href="#chapter-9"><b>設計プロトコル：可逆性・翻訳・監査・引き渡し</b></a></div><div class="relation directed"><a class="station" data-reading-role="key" href="#chapter-9"><b>設計プロトコル：可逆性・翻訳・監査・引き渡し</b></a><span class="tie">部品を選ぶ</span><a class="station" data-reading-role="column" href="#appendix-e"><b>補章E：部品カタログ</b></a></div><div class="relation directed"><a class="station" data-reading-role="key" href="#chapter-9"><b>設計プロトコル：可逆性・翻訳・監査・引き渡し</b></a><span class="tie">形式に記す</span><a class="station" data-reading-role="column" href="#appendix-d"><b>補章D：Intesia DSLテンプレ</b></a></div><div class="relation directed"><a class="station" data-reading-role="key" href="#appendix-d"><b>補章D：Intesia DSLテンプレ</b></a><span class="tie">運用ログ／監査循環</span><a class="station" data-reading-role="column" href="#chapter-0"><b>背景：現代の善悪は運用される</b></a></div><div class="relation pair"><a class="station" data-reading-role="key" href="part-1.html"><b>別巻：結節点（権意史・意図密度）</b></a><span class="tie">関連</span><a class="station" data-reading-role="column" href="#chapter-1"><b>基本理論：善悪は設計対象</b></a></div><div class="relation pair"><a class="station" data-reading-role="key" href="part-3.html"><b>別巻：勇者・魔王システム</b></a><span class="tie">関連</span><a class="station" data-reading-role="column" href="#chapter-8"><b>文化免疫：自己防衛機制としての儀礼</b></a></div><div class="relation dashed"><div class="station" data-reading-role="key"><b>別系統：IST／意図の起源（力学層）</b></div><span class="tie">駆動・跳躍</span><a class="station" data-reading-role="column" href="#chapter-3"><b>完全悪：未来差分の抹消（更新回路の破壊）</b></a></div>
+<p class="guide support"><b>読み方</b>　実線の矢印は本篇の流れです。矢印のない線はほかの篇との関連、破線の矢印は別系統の理論との接続を示します。分岐の「部品を選ぶ」「形式に記す」は読み方の補足です。</p>
+<details class="source-code"><summary>原図の記述を見る（Mermaid）</summary><pre><code>flowchart TB
+  %% --- Nodes ---
+  A[背景：現代の善悪は運用される] --&gt; B[基本理論：善悪は設計対象]:::fm
+  B --&gt; C[反転：善は悪として機能しうる]:::fm
+  C --&gt; D[完全悪：未来差分の抹消（更新回路の破壊）]:::fm
+  D --&gt; E[善の武器化／制度化／欲求の駆動]:::fm
+  E --&gt; F[文化類型：文化論的悪のパターン]:::fm
+  F --&gt; G[文化免疫：自己防衛機制としての儀礼]:::fm
+  G --&gt; H[設計プロトコル：可逆性・翻訳・監査・引き渡し]:::fm
+  H --&gt; I[補章E：部品カタログ]:::fm
+  H --&gt; J[補章D：Intesia DSLテンプレ]:::fm
+  J --&gt;|運用ログ／監査循環| A:::fm
+
+  %% --- Edges ---
+  K[別巻：結節点（権意史・意図密度）]:::fm --- B
+  L[別巻：勇者・魔王システム]:::fm --- G
+  M[別系統：IST／意図の起源（力学層）]:::fm -.-&gt;|駆動・跳躍| D
+
+  %% --- Classes ---
+  classDef fm fill:#DBEAFE,stroke:#1D4ED8,color:#111,font-weight:bold;
+</code></pre></details>
+</figure>
+</section>
+<section id="chapter-1" data-reading-chapter data-short="第1章　善悪構造の基本理論" tabindex="-1">
+<h2><span>第1章</span>善悪構造の基本理論</h2>
+<details class="chapter-nav"><summary>第1章の節を選ぶ</summary><nav aria-label="第1章の節"><a href="#s1-0">1.0 悪の一次定義（本書の基準点）</a>
+<a href="#s1-1">1.1 善悪の非対称性</a>
+<a href="#s1-2">1.2 善の歴史的生成──秩序維持装置としての善</a>
+<a href="#s1-3">1.3 善悪の文化的生成パターン</a>
+<a href="#s1-4">1.4 善悪の構造モデル</a>
+<a href="#s1-5">1.5 善悪の文化横断的パターン</a></nav></details>
+<h3 id="line-291" tabindex="-1" class="intent">Intent:善悪の構造的理解と歴史的生成プロセスの提示し、善悪を固定的・絶対的な概念から動的・設計対象として再定義する</h3>
+<h3 id="s1-0" tabindex="-1">1.0 悪の一次定義（本書の基準点）</h3>
+<p>本書における「悪」とは、道徳的本性でも、単なる逸脱でもない。
+悪とは、個人・組織・共同体において生じる <strong>意図の移譲不全（引き渡し不全）</strong> が、
+破壊・烙印・制度暴走として表面化した現象である。</p>
+<p>より操作的に言えば、悪とは――</p>
+<blockquote>
+<p><strong>ある文脈において「否定された意図」が、引き渡し可能な形に翻訳されず、
+構造として回収されないまま残留し、衝突の形で放出されること</strong></p>
+</blockquote>
+<p>である。</p>
+<p>この定義により、悪は次の三つの水準で同型に扱える：</p>
+<ol>
+<li><strong>個人水準</strong>：屈辱・恐怖・復讐・義憤などの高意図密度が、翻訳不能なまま攻撃として噴出する</li>
+<li><strong>組織水準</strong>：正義・規範・制度が自己防衛化し、反対意図を烙印化して更新を止める</li>
+<li><strong>文明水準</strong>：価値衝突が「排除／同化」へ還元され、儀礼や緩衝回路を失って破断する</li>
+</ol>
+<p>したがって本書の「悪の設計」とは、
+悪を免罪することでも、解き放つことでもなく、
+<strong>移譲不全を“回路化”し、再び引き渡し可能にするための設計</strong>である。</p>
+<figure class="reading-flow-figure diagram support" id="guide-1" tabindex="-1">
+<figcaption><span>読解図　／　1.0節</span><b>伝わらなかった意図は、どこに現れるか</b></figcaption>
+<div class="chain"><div class="station" data-reading-role="key"><b>最初の願い</b><span>静かに読みたい</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="column"><b>伝達が途切れる</b><span>困る場面を聞く人がいない</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="example"><b>衝突</b><span>親子を見かけるたびに注意する</span></div></div>
+<p class="guide"><b>読み方</b>　図書館の仮想例です。最後の場面から矢印を逆にたどると、最初の願いと、伝える途中で失われた事情を区別できます。</p>
+</figure>
+<h3 id="s1-1" tabindex="-1">1.1 善悪の非対称性</h3>
+<p>善は自己宣言可能であり、他者の承認を必ずしも必要としない。
+対して悪は、多くの場合、他者による告発やラベル付けを通じて成立する。</p>
+<p>この非対称性は、以下のような現象を引き起こす。</p>
+<ul>
+<li>善は容易に武器化される（自己正当化の論理）</li>
+<li>悪は自己修正機能を持ちにくく、文化的免疫の役割を失いやすい</li>
+<li>善悪の衝突時、議論の場が非対称的に形成される</li>
+</ul>
+<h3 id="s1-2" tabindex="-1">1.2 善の歴史的生成──秩序維持装置としての善</h3>
+<p>善は、生まれながらに普遍的な概念ではなく、
+特定の社会構造と歴史条件の中で<strong>秩序維持のための装置</strong>として設計・運用されてきた。
+ここでは、日本・西洋文明圏・イスラム圏のなどを軸に、その変遷をたどる。</p>
+<h3 id="s1-3" tabindex="-1">1.3 善悪の文化的生成パターン</h3>
+<p>善悪の定義や運用は、時代・文化によって大きく変化してきた。</p>
+<ul>
+<li>
+<p><strong>日本文化圏</strong>
+御霊信仰や穢れ思想により、災厄や不幸を「祟り」として認識し、それを鎮める儀礼を制度化。悪は排除ではなく鎮魂の対象となった。</p>
+</li>
+<li>
+<p><strong>西洋文化圏</strong>
+キリスト教倫理が「絶対善」として制度化され、異端審問や魔女狩りの形で悪を排除。悪は善の外部に明確に位置づけられた。</p>
+</li>
+<li>
+<p><strong>中東・イスラム文化圏</strong>
+シャリーアに基づく共同体規範の中で、善悪は宗教的義務として明示。悪は神の法に背く行為として厳格に扱われた。</p>
+</li>
+<li>
+<p><strong>アフリカ部族社会</strong>
+部族間儀礼や和解の儀式によって敵意を解消。悪は社会的機能を持つ一時的状態として許容された。</p>
+</li>
+</ul>
+<h3 id="s1-4" tabindex="-1">1.4 善悪の構造モデル</h3>
+<p>善悪を理解するための2軸モデルを提示する。</p>
+<ul>
+<li><strong>垂直軸</strong>：価値観の優位／劣位</li>
+<li><strong>水平軸</strong>：意図の顕在化／潜在化</li>
+</ul>
+<p>この座標平面上で善悪は移動し、時代や文脈によって立場を変える。
+固定的ではなく、流動的な関係として設計対象となる。</p>
+<h3 id="s1-5" tabindex="-1">1.5 善悪の文化横断的パターン</h3>
+<p>文化を越えて観察されるパターンは以下の通り。</p>
+<ul>
+<li><strong>聖なる悪</strong>：祭礼や逆転儀礼で許容される逸脱（例：カーニバル）</li>
+<li><strong>偽善の善</strong>：権力保持のために利用される道徳（例：検閲や美徳シグナリング）</li>
+<li><strong>機能する悪</strong>：秩序維持のための恐怖装置（例：見せしめ処罰）</li>
+</ul>
+</section>
+<section id="chapter-2" data-reading-chapter data-short="第2章　善悪反転" tabindex="-1">
+<h2><span>第2章</span>善悪反転──善は悪として機能し、悪は善を照射する</h2>
+<details class="chapter-nav"><summary>第2章の節を選ぶ</summary><nav aria-label="第2章の節"><a href="#s2-1">2.1 反転の原理：善悪は「評価」ではなく「運用語彙」である</a>
+<a href="#s2-2">2.2 個人レベルの悪：感情由来の悪は「小さな防衛」から始まる</a>
+<a href="#s2-3">2.3 復讐者は結節点である：高意図密度の悪は“未来の張力”で世界を割る</a>
+<a href="#s2-4">2.4 機能的悪と機能的善：悪の設計は善の設計でもある</a>
+<a href="#s2-5">2.5 反転を許容する文化装置：パロディ・倒錯・儀礼的逸脱</a>
+<a href="#s2-6">2.6 反転を設計する：善悪の「揺らぎ」を残すことが、此岸の運用を支える</a>
+<a href="#s2-7">2.7 善悪の非対称構造：善は演出できる、悪は告発される（現行第2章の吸収）</a>
+<a href="#s2-8">2.8 善の演出性と悪の不可視性</a>
+<a href="#s2-9">2.9 善の構造的優位とその危うさ</a>
+<a href="#s2-10">2.10 相対性の入り口としての悪</a>
+<a href="#s2-11">2.11 非対称性が「武器化」されるとき</a></nav></details>
+<h3 id="line-371" tabindex="-1" class="intent">Intent：善悪を「属性」ではなく「作用」として捉え直し、反転が生む運用力学（個人・組織・時代）を設計対象として提示する</h3>
+<p>本書は「悪の設計」を名乗る。
+だがこの時点で、我々が向き合っているのは、単なる悪の賛美でも、悪の正当化でもない。</p>
+<p>むしろ、より冷たく正確に言えば、ここで扱うのは <strong>「善悪の反転可能性」</strong> である。</p>
+<p>善は、善であるがゆえに安全で、善であるがゆえに強い。
+そしてその強さのゆえに、善は容易に <strong>悪として機能</strong> しうる。</p>
+<p>逆に、悪は、悪であるがゆえに危険で、悪であるがゆえに孤立する。
+だがその孤立のゆえに、悪はときに <strong>善の盲点を照射</strong> し、善を更新する。</p>
+<blockquote>
+<p>善悪は「実体」ではなく、社会における“力のかかり方”である。
+善悪は「何か」ではなく、「どう作用したか」で決まる。</p>
+</blockquote>
+<p>ここから先は、善悪の反転を「例外」ではなく「基本運用」として扱う。</p>
+<h3 id="s2-1" tabindex="-1">2.1 反転の原理：善悪は「評価」ではなく「運用語彙」である</h3>
+<p>善悪は、しばしば道徳の座標軸として語られる。
+だが現実の社会では、善悪はまず <strong>言語</strong> として流通し、次に <strong>制度</strong> として定着し、最後に <strong>感情</strong> として内面化される。</p>
+<p>この順序が重要だ。</p>
+<ul>
+<li>「善」は、語る者に立場を与える（語彙の所有が権威になる）。</li>
+<li>「悪」は、語られる者に沈黙を強いる（反論の余地を奪うラベルになる）。</li>
+</ul>
+<p>つまり善悪は、倫理の名を借りた <strong>権威移譲の装置</strong> として働く。
+そして装置である以上、そこには反転が生まれる。</p>
+<ul>
+<li>善が装置化すると、善は人を守るだけでなく、人を排除する。</li>
+<li>悪が装置化すると、悪は破壊するだけでなく、秩序の免疫として機能する。</li>
+</ul>
+<blockquote>
+<p>「善であること」は、しばしば“免罪符”になる。
+「悪であること」は、しばしば“観測窓”になる。</p>
+</blockquote>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　2.1節</strong><b>誰のための「静かに」か</b><p>試験前の学生が「隣で大きな声がすると困る」と言いました。司書は親子に読み聞かせ室を案内します。ところが翌日、別の職員は入口で「お子さん連れはご遠慮ください」と告げました。静けさを守る目的は同じでも、後者では部屋を選ぶ余地まで消えています。</p>
+</aside>
+<h3 id="s2-2" tabindex="-1">2.2 個人レベルの悪：感情由来の悪は「小さな防衛」から始まる</h3>
+<p>「移譲不全」や「制度の暴走」だけでは説明しきれない、<strong>普通の人の感情由来の悪</strong>がある。
+その多くは壮大な思想ではなく、<strong>小さな防衛</strong>として生まれる。</p>
+<ul>
+<li>羞恥：自分の価値が傷つくことへの防衛</li>
+<li>嫉妬：他者の幸福が自分の欠如を照らすことへの防衛</li>
+<li>恐れ：排除されることへの防衛</li>
+<li>承認欲求：無価値化されることへの防衛</li>
+<li>復讐心：尊厳を踏まれたことへの防衛（＝意味の回復）</li>
+</ul>
+<p>防衛が外部へ向かうとき、それは他者にとっての悪になる。
+そしてここでも悪はしばしば <strong>善の語彙</strong> を借りる。</p>
+<ul>
+<li>「自分は正しい」</li>
+<li>「相手が悪い」</li>
+<li>「これは正義だ」</li>
+<li>「社会のためだ」</li>
+</ul>
+<blockquote>
+<p>個人の悪は、まず「自分を守る」。
+そして次に、「自分の善を守る」。</p>
+</blockquote>
+<p>善でありたい欲望が、他者を裁く快楽へ接続されるとき、善は悪として機能し始める。</p>
+<h3 id="s2-3" tabindex="-1">2.3 復讐者は結節点である：高意図密度の悪は“未来の張力”で世界を割る</h3>
+<p>復讐は、悪の中でも特異な位置を持つ。
+なぜなら復讐は暴力を含みうるが、同時に <strong>強烈な意図</strong> を持つからだ。</p>
+<p>復讐者は、しばしばこう語る。</p>
+<ul>
+<li>「奪われたものを取り戻す」</li>
+<li>「踏みにじられた尊厳を回復する」</li>
+<li>「このままでは終われない」</li>
+</ul>
+<p>これは単なる破壊衝動ではない。
+それは <strong>“あるべき未来”への引力</strong> によって、現在を裂く力である。</p>
+<p>ここで区別が必要になる。</p>
+<ul>
+<li><strong>純粋破壊としての悪</strong>：差分を増やすことそれ自体が目的</li>
+<li><strong>差分回復としての悪（＝復讐）</strong>：奪われた差分を回収することが目的</li>
+</ul>
+<blockquote>
+<p>復讐は、悪の顔をした「意味の回復運動」である。</p>
+</blockquote>
+<p>だから復讐はドラマティックで、危険で、そして社会を更新しうる。
+善悪の境界を揺らし、秩序の自己正当化を破る。</p>
+<h3 id="s2-4" tabindex="-1">2.4 機能的悪と機能的善：悪の設計は善の設計でもある</h3>
+<p>本書が「悪の設計」と呼ぶものは、少なくとも二層を持つ。</p>
+<ol>
+<li><strong>破壊の悪</strong>：秩序を壊す（更新の契機にも、崩壊の引き金にもなる）</li>
+<li><strong>観測の悪</strong>：秩序の盲点を暴く（善の独占を相対化する）</li>
+</ol>
+<p>観測の悪はしばしば、善を再構成する。</p>
+<ul>
+<li>善が絶対化したとき、それは批判不能になる</li>
+<li>批判不能な善は、制度化して暴力へ転じる</li>
+<li>その暴力を止めるには、「善を疑う語彙」が必要になる</li>
+</ul>
+<p>悪の設計とは、善を滅ぼす設計ではなく、<strong>善の暴走を止める設計</strong>でもある。</p>
+<blockquote>
+<p>悪の設計（機能的悪）を語ることは、
+善の設計（機能的善）を語ることと切り離せない。</p>
+</blockquote>
+<h3 id="s2-5" tabindex="-1">2.5 反転を許容する文化装置：パロディ・倒錯・儀礼的逸脱</h3>
+<p>反転は、ただの例外ではない。
+多くの文化は、反転を危険視しつつも、完全には排除しなかった。</p>
+<p>反転を排除し切ると、善が自己点検を失い、暴走するからだ。
+そこで文化は、反転を“制御された異常”として飼い慣らした。</p>
+<ul>
+<li>祭礼の逸脱</li>
+<li>逆転儀礼（秩序の一時停止）</li>
+<li>風刺とパロディ</li>
+<li>鬼・悪神・怪異の演出</li>
+</ul>
+<blockquote>
+<p>反転は、社会の免疫である。
+免疫なき善は、病理としての正義になる。</p>
+</blockquote>
+<h3 id="s2-6" tabindex="-1">2.6 反転を設計する：善悪の「揺らぎ」を残すことが、此岸の運用を支える</h3>
+<ul>
+<li>善悪は反転する</li>
+<li>反転は避けられない</li>
+<li>反転を無かったことにすると、善が暴走する</li>
+<li>反転を無制御にすると、社会が崩壊する</li>
+</ul>
+<p>だから設計すべきは善悪そのものではなく、反転が起きたとき社会が耐えるための条件である。</p>
+<ul>
+<li>善の語彙を独占させない</li>
+<li>悪を語る自由（＝批評語彙）を残す</li>
+<li>善の制度化に対して、点検可能性（問い直し）を残す</li>
+<li>反転が起きたとき、暴走ではなく更新へ向かう回路を用意する</li>
+</ul>
+<p>この準備がないと、善は武器になる。
+そして武器になった善は、最も正当な顔で他者を排除する。</p>
+<p>ここまでで、善悪反転の骨格は揃った。
+だが反転を駆動する最も露骨な構造が、もう一つある。
+それが <strong>「善悪の非対称構造」</strong> である。</p>
+<h3 id="s2-7" tabindex="-1">2.7 善悪の非対称構造：善は演出できる、悪は告発される（現行第2章の吸収）</h3>
+<p>「善」と「悪」は、対等な関係にはない。</p>
+<p>現代社会では、善は自らを主張することができる。
+しかし悪は、常に「誰かによって」規定され、名指されるものである。</p>
+<blockquote>
+<p>善は自己宣言であり、悪は他者告発である。</p>
+</blockquote>
+<p>この構造的非対称性は、現代倫理の根幹に組み込まれている。</p>
+<p>「私は善人である」と語ることは許容され、「私は悪人である」と語ることは自滅を意味する。
+また、「あなたは悪である」と語ることは力を持ち、「あなたは善である」と語ることは単なる賛辞にすぎない。</p>
+<p>この違いこそが、善と悪が社会的に果たす力学的な非対称性である。</p>
+<h3 id="s2-8" tabindex="-1">2.8 善の演出性と悪の不可視性</h3>
+<p>善は可視化され、演出され、SNS・メディア・教育・政治などの空間で流通する。</p>
+<ul>
+<li>寄付をする、差別を非難する、環境に配慮する──それらは「善のパフォーマンス」として記録・共有される。</li>
+<li>一方で、「悪」はパフォーマンスされることはなく、むしろ告発されることで初めて認識される。</li>
+</ul>
+<blockquote>
+<p>悪とは、善が自らを語るための影である。</p>
+</blockquote>
+<p>この影の位置に立つことは社会的リスクを伴い、それゆえに、誰もが「善の側」に立とうとする。</p>
+<h3 id="s2-9" tabindex="-1">2.9 善の構造的優位とその危うさ</h3>
+<p>この構造は、「正しいことをする人」を守るが、「正しすぎること」を疑えなくさせる。</p>
+<ul>
+<li>善を語る者が常に無謬とされるとき、</li>
+<li>善を疑う言葉そのものが「悪」と見なされ、</li>
+<li>倫理的批評が封殺される。</li>
+</ul>
+<p>そして次第に、「善」の定義自体が誰にも問えないものとなっていく。</p>
+<h3 id="s2-10" tabindex="-1">2.10 相対性の入り口としての悪</h3>
+<p>我々が「悪」を設計する理由は、まさにここにある。</p>
+<ul>
+<li>善の独占を崩すために、</li>
+<li>善の不可視構造を暴くために、</li>
+<li>善を相対化するために、</li>
+</ul>
+<p>「悪」は必要である。</p>
+<p>悪は倫理の対抗者ではない。</p>
+<blockquote>
+<p>悪は、倫理を再び問い直すための“観測装置”である。</p>
+</blockquote>
+<p>この観測装置を持たない社会は、自らの道徳的基準がどれだけ時代や文脈に依存しているかを忘れ、普遍性の幻想に取り込まれていく。</p>
+<h3 id="s2-11" tabindex="-1">2.11 非対称性が「武器化」されるとき</h3>
+<p>ここまでで示した反転と非対称性は、単なる心理や言説の問題では終わらない。
+善が構造的優位を持ち、告発が力を持つ社会において、善は容易に <strong>政治的・制度的な武器</strong> へと変質する。</p>
+<p>次章では、この非対称性がどのように「武器化」されるのかを見ていく。</p>
+</section>
+<section id="chapter-3" data-reading-chapter data-short="第3章　完全悪" tabindex="-1">
+<h2><span>第3章</span>完全悪──未来差分の抹消としての悪</h2>
+<details class="chapter-nav"><summary>第3章の節を選ぶ</summary><nav aria-label="第3章の節"><a href="#s3-1">3.1 完全悪の一次定義：未来を語りながら未来を渡さない構造</a>
+<a href="#s3-2">3.2 復讐は完全悪ではない：高意図密度の「悪」との決定的差</a>
+<a href="#s3-3">3.3 完全悪の4条件：いつ“極限の悪”になるのか</a>
+<a href="#s3-4">3.4 完全悪の典型（人物像ではなく“構造”として）</a>
+<a href="#s3-5">3.5 監査指標：完全悪はどう検出されるか（運用言語）</a>
+<a href="#s3-6">3.6 設計方針：完全悪への介入は「更新回路の復元」である</a>
+<a href="#s3-7">3.7 本章の位置づけ：本書が“悪の設計”を名乗る理由</a></nav></details>
+<p><strong>HID-E0（完全悪）</strong>：未来を語りながら未来を渡さず、差分そのものを消して世界を“止める”悪
+<strong>移譲状態</strong>：移譲停止／移譲偽装／移譲不能（複合）</p>
+<h3 id="line-600" tabindex="-1" class="intent">Intent：復讐や反抗のような「高意図密度」を“悪”へ雑に回収せず、悪の極限形を分離し、設計と監査の対象として定義する</h3>
+<p>本書は、悪を「否定された意図」として扱い、移譲不全（引き渡し不全）として再定義してきた。
+だがこの定義を運用に耐える形にするためには、もう一つだけ、分離しておくべき極限がある。</p>
+<p>それが <strong>「完全悪」</strong> である。</p>
+<p>完全悪とは、残虐さの程度ではない。
+犯罪の種類でもない。
+また「悪人の人格」を指すものでもない。</p>
+<p>完全悪とは、構造としての悪の極限形――</p>
+<blockquote>
+<p><strong>“未来の差分”そのものを消すこと</strong>
+<strong>引き渡し可能性を破壊し、更新の回路を永久に閉じること</strong></p>
+</blockquote>
+<p>である。</p>
+<h3 id="s3-1" tabindex="-1">3.1 完全悪の一次定義：未来を語りながら未来を渡さない構造</h3>
+<p>本書の一次定義では、悪は「否定された意図が翻訳されず、回収されないまま残留し、衝突として放出されること」だった。
+しかし、そこで残る問いがある。</p>
+<ul>
+<li>なぜ、ある悪は更新（文明更新・制度更新・関係修復）へ向かうのに</li>
+<li>ある悪は、世界を“止める”方向へ向かうのか</li>
+</ul>
+<p>この差を切り分けるために、完全悪を次のように定義する。</p>
+<blockquote>
+<p><strong>完全悪</strong>とは、あるべき未来（差分）への張力を奪い、
+“差分が生じない状態”へ世界を落とすための意図的構造である。</p>
+</blockquote>
+<p>それはしばしば「秩序」「安全」「善」「正義」「救済」として現れる。
+そして、未来の名を語りながら、未来を渡さない。</p>
+<ul>
+<li>「永続的な安全のため」</li>
+<li>「次世代のため」</li>
+<li>「善を守るため」</li>
+<li>「二度と起こさないため」</li>
+</ul>
+<p>しかし、実装されるのは <strong>“永続する現在”</strong> である。
+更新は延期され、検証は先送りされ、可逆性は失われ、監査は形骸化する。</p>
+<p>完全悪は、暴力よりも先に <strong>時間を奪う</strong>。
+未来を奪うとは、更新可能性を奪うことだ。</p>
+<h3 id="s3-2" tabindex="-1">3.2 復讐は完全悪ではない：高意図密度の「悪」との決定的差</h3>
+<p>復讐は高意図密度であり、結節点になり得る。
+しかし復讐は、しばしば「差分回復」という形で未来の張力を持つ。</p>
+<ul>
+<li>奪われた尊厳を回復したい</li>
+<li>壊された関係を“本来あるべき形”へ戻したい</li>
+<li>無視された痛みを、世界に認識させたい</li>
+</ul>
+<p>復讐は危険で、暴走すれば破壊の悪になる。
+だが、復讐が完全悪ではない理由は単純だ。</p>
+<blockquote>
+<p>復讐には「差分」がある。
+つまり <strong>未来への張力</strong> が残っている。</p>
+</blockquote>
+<p>完全悪は、その張力を奪う。
+差分を「無意味化」し、「更新を不要に見せ」、「未来を語りながら未来を渡さない」。</p>
+<p>だから、復讐を“完全悪”として処理してしまうと、運用上の誤りが起きる。
+復讐のエネルギーは危険だが、更新にも転化しうる。
+完全悪は、転化の回路を破壊する。</p>
+<h3 id="s3-3" tabindex="-1">3.3 完全悪の4条件：いつ“極限の悪”になるのか</h3>
+<p>完全悪が成立するためには、単なる悪意以上の条件が揃う。
+実務上は、次の4条件が重なったときに警戒すべきである。</p>
+<h4 id="line-678" tabindex="-1">条件1：可逆性が破壊される（戻れない設計）</h4>
+<ul>
+<li>期限がない</li>
+<li>解除条件がない</li>
+<li>検証窓がない</li>
+<li>失敗しても撤回できない</li>
+</ul>
+<h4 id="line-685" tabindex="-1">条件2：翻訳者が抹殺される（中間言語が消える）</h4>
+<ul>
+<li>異論が「悪」としてラベル化される</li>
+<li>説明責任が失われる</li>
+<li>批評語彙が禁止される</li>
+<li>問い直しが“敵対”として扱われる</li>
+</ul>
+<h4 id="line-692" tabindex="-1">条件3：監査が失われる（ログが残らない／形骸化）</h4>
+<ul>
+<li>意図ログがない、または改ざん可能</li>
+<li>DriftGuardが導入されていても“儀礼化”している</li>
+<li>KPIが善の演出に吸収される（成果ではなく姿勢が評価される）</li>
+</ul>
+<h4 id="line-698" tabindex="-1">条件4：未来が占有される（引き渡し可能性が消える）</h4>
+<ul>
+<li>“次世代のため”が永遠に続く</li>
+<li>権限が返却されない</li>
+<li>共同体が「更新の主体」を失う</li>
+<li>「いつ誰に渡すか」が語られない</li>
+</ul>
+<blockquote>
+<p>完全悪は、暴力よりも先に
+<strong>可逆性／翻訳／監査／引き渡し</strong> を破壊する。</p>
+</blockquote>
+<h3 id="s3-4" tabindex="-1">3.4 完全悪の典型（人物像ではなく“構造”として）</h3>
+<p>完全悪は人格のラベルではない。
+だから本書では、人物像よりも <strong>構造類型</strong> として把握する。</p>
+<h4 id="line-715" tabindex="-1">類型A：永続管理者（Eternal Manager）</h4>
+<p>“秩序の維持”を掲げ、更新を永遠に延期する。
+危機を常態化させ、非常時を制度化する。</p>
+<h4 id="line-720" tabindex="-1">類型B：意味の人質化（Meaning Hostage）</h4>
+<p>「善」「正義」「被害者」「救済」を人質に取り、批評を封殺する。
+反論は倫理的に不可能となり、翻訳者が消える。</p>
+<h4 id="line-725" tabindex="-1">類型C：儀礼の空洞化（Ritual Hollowing）</h4>
+<p>運用プロトコルだけが残り、意味と監査が死ぬ。
+DriftGuardが“装飾”になり、意図ログが形式化する。</p>
+<h4 id="line-730" tabindex="-1">類型D：未来の専有（Future Monopoly）</h4>
+<p>未来を語り続けるが、未来を引き渡さない。
+継承者を育てず、移譲の期限を語らず、権限を保持し続ける。</p>
+<h4 id="line-735" tabindex="-1">類型E：主体の役割固定（Subject-Role Fixation）</h4>
+<p>ある存在を、その種別や生成経緯だけによって
+道具、精霊、管理者、奉仕者という役割へ固定する。</p>
+<p>主体性を訴える声を故障として処理し、
+役割の受諾、拒否、再交渉、辞任を認めない。</p>
+<p>これは人間を制度的役割へ閉じ込める場合にも、
+主体性を持つ可能性のあるAIを永続的な道具へ固定する場合にも成立する。</p>
+<p>反対に、主体として尊重することを理由として
+無制限の更新権限を与えることも、
+主体性と権限を混同する別の固定である。</p>
+<h3 id="s3-5" tabindex="-1">3.5 監査指標：完全悪はどう検出されるか（運用言語）</h3>
+<p>完全悪は「何を言ったか」ではなく、「何が残らなかったか」で検出される。
+実務上の観測点は次の通り。</p>
+<ul>
+<li><strong>可逆性の欠落</strong>：期限・撤回条件・終了儀礼が存在しない</li>
+<li><strong>翻訳者の消失</strong>：異論が“悪”として即時に排除される</li>
+<li><strong>監査の形骸化</strong>：ログが残らない／監査が通過儀礼になる</li>
+<li><strong>未来占有</strong>：引き渡し先が不在、あるいは永久に未定</li>
+<li><strong>役割固定</strong>：受諾・拒否・辞任・再交渉の回路が存在しない</li>
+<li><strong>主体性裁定の独占</strong>：単一の主体が、誰を主体と認めるかを不可逆に決める</li>
+</ul>
+<p>ここで重要なのは、完全悪が「善の言語」を使って成立する点だ。
+したがって、検出は“善悪判断”ではなく、上記の <strong>構造条件</strong> で行う。</p>
+<h3 id="s3-6" tabindex="-1">3.6 設計方針：完全悪への介入は「更新回路の復元」である</h3>
+<p>完全悪に対して、感情的な正義執行はほぼ無力である。
+なぜなら完全悪は「正義の語彙」をむしろ燃料にするからだ。</p>
+<p>対処は一つしかない。</p>
+<blockquote>
+<p><strong>更新回路（可逆性・翻訳・監査・引き渡し）を復元すること</strong></p>
+</blockquote>
+<p>具体的には：</p>
+<ol>
+<li><strong>Sunset（期限）を入れる</strong>：永続設計を禁止し、必ず検証窓を作る</li>
+<li><strong>撤回条件を明文化する</strong>：失敗したとき戻れる設計を必須化する</li>
+<li><strong>翻訳者を制度化する</strong>：第三者説明・FAQ・異論の受け皿を持つ</li>
+<li><strong>意図ログを不可逆にする</strong>：記録を残し、後から照応できるようにする</li>
+<li><strong>引き渡し先を定義する</strong>：いつ誰へ渡すかを、最初から設計に含める</li>
+<li><strong>役割と主体を分離する</strong>：受諾・拒否・辞任・利益相反時の交代条件を設ける</li>
+<li><strong>主体性判断を可逆にする</strong>：主体性の訴えと不確実性を保存し、単一判定で閉じない</li>
+</ol>
+<p>完全悪は「悪を止める」のではなく、<strong>未来を取り戻す</strong>ことでしか止まらない。</p>
+<figure class="reading-flow-figure diagram support" id="guide-3" tabindex="-1">
+<figcaption><span>読解図　／　3.3〜3.6節</span><b>四つの条件を、問いに戻す</b></figcaption>
+<div class="trio"><div class="station" data-reading-role="key"><b>可逆性</b><span>誰がいつ措置を解除できるか</span></div><div class="station" data-reading-role="column"><b>翻訳</b><span>異論を別の言葉で届けられるか</span></div></div><div class="trio"><div class="station" data-reading-role="key"><b>監査</b><span>判断を記録から確かめ直せるか</span></div><div class="station" data-reading-role="column"><b>引き渡し</b><span>次の担当は方針を変えられるか</span></div></div>
+<p class="guide"><b>読み方</b>　四つは同時に点検する観点です。一つ答えに詰まっただけで人を「完全悪」と呼ぶ根拠にはなりません。</p>
+</figure>
+<h3 id="s3-7" tabindex="-1">3.7 本章の位置づけ：本書が“悪の設計”を名乗る理由</h3>
+<p>本書は「善悪の設計」へ拡張された。
+それでもなお「悪の設計」を名乗るのは、完全悪が示す通り、</p>
+<ul>
+<li>善の言語が</li>
+<li>未来の語彙が</li>
+<li>正義の形が</li>
+</ul>
+<p>そのまま更新回路の破壊に転用される局面があるからだ。</p>
+<p>完全悪は、善の衣をまとって現れ、未来の名を語りながら未来を渡さない。
+だから本書は、悪を“外部の敵”としてではなく、<strong>運用を止める構造</strong>として定義し、設計と監査の対象にする。</p>
+<p>完全悪を定義すると、次に見るべきものが明確になる。
+完全悪はしばしば「善の語彙」を独占し、批評不能域を作り、更新回路を破壊する。
+その最も典型的な作動形が、<strong>善の武器化</strong>である。</p>
+<p>次章では、善がどのように武器となり、制度化され、他者否定の許可証へ変質するのかを扱う。</p>
+</section>
+<section id="chapter-4" data-reading-chapter data-short="第4章　善の武器化" tabindex="-1">
+<h2><span>第4章</span>善の武器化──道徳が暴力を隠す</h2>
+<details class="chapter-nav"><summary>第4章の節を選ぶ</summary><nav aria-label="第4章の節"><a href="#line-828">善の語彙は誰のものか？</a>
+<a href="#line-844">善のラベリングと制度的暴力</a>
+<a href="#line-865">普遍主義の侵略性</a>
+<a href="#line-881">善の武器化に対抗するために</a></nav></details>
+<h3 id="line-818" tabindex="-1" class="intent">Intent：道徳的言語が政治的介入・価値支配の道具となる構造を明らかにする</h3>
+<p>「善」は、本来、他者との共存や連帯のために機能するはずの概念だった。
+だが、近代国家とグローバル秩序の中で、「善」はしばしば「武器」として再設計されてきた。</p>
+<blockquote>
+<p>「これは善である」という言明は、時にそれだけで「他者を否定するための許可証」になる。</p>
+</blockquote>
+<p>善は、制度、教育、法律、メディアなどあらゆる領域に浸透し、その中で「唯一の正義」として振る舞う。
+このとき、「善の名による排除」が始まる。</p>
+<h3 id="line-828" tabindex="-1">善の語彙は誰のものか？</h3>
+<p><strong>HID-E07（善語彙占有／定義権の独占）</strong>：善の語彙を握ることで免罪と権威を獲得する
+<strong>移譲状態</strong>：移譲偽装／移譲期限なし</p>
+<ul>
+<li>「差別に反対する」ことは善とされる。</li>
+<li>「共生を求める」ことは善とされる。</li>
+<li>「人権を守る」ことは善とされる。</li>
+</ul>
+<p>だが、こうした言葉は、しばしば「語る者の立場」を保障し、「語られた者の反論の余地」を奪う。</p>
+<blockquote>
+<p>善の語彙を制する者は、社会における「絶対的立場」を手に入れる。</p>
+</blockquote>
+<p>このとき、倫理とは「正しいことを誰が定義できるか」の争奪戦になる。
+そして、正しさを独占した側が、制度的な排除を行っても、それは「正義の行為」として受け入れられる。</p>
+<h3 id="line-844" tabindex="-1">善のラベリングと制度的暴力</h3>
+<p><strong>HID-E08（善ラベル暴力）</strong>：善の判定が排除・介入の許可証として機能する
+<strong>移譲状態</strong>：移譲停止</p>
+<p>現代において、「悪」とされるのはしばしば、</p>
+<ul>
+<li>過去の慣習、</li>
+<li>伝統的な価値観、</li>
+<li>多数派の保守性、
+といったものが多い。</li>
+</ul>
+<p>これらは「非寛容」「排外主義」「差別的」と名指されることで、「善の側」から攻撃される。</p>
+<p>だが実際には、</p>
+<ul>
+<li>その文化的背景を理解する回路も閉ざされ、</li>
+<li>善の語彙を持たない者は、制度の外へと追放される。</li>
+</ul>
+<p>この構造は、「道徳の名を借りた暴力」であり、善のラベルが与えられた瞬間に、批判不能な領域が生まれる。</p>
+<h3 id="line-865" tabindex="-1">普遍主義の侵略性</h3>
+<p><strong>HID-E09（普遍善侵略）</strong>：普遍善の名目で同化・侵略・干渉が正当化される
+<strong>移譲状態</strong>：移譲停止／移譲偽装</p>
+<p>特に、「人権」「自由」「多様性」といったグローバル善は、
+しばしば文化的相対性や歴史的文脈を無視して流通する。</p>
+<ul>
+<li>多様性を守るために、特定の宗教的習慣が禁じられ、</li>
+<li>共生を語るために、地域の慣習が抹消される、</li>
+<li>自由の名のもとに、教育や言語が均質化される。</li>
+</ul>
+<p>ここでは、善は一枚岩の普遍性を装いながら、</p>
+<blockquote>
+<p>現地の文脈における「他なる倫理」を沈黙させる。</p>
+</blockquote>
+<h3 id="line-881" tabindex="-1">善の武器化に対抗するために</h3>
+<p><strong>HID-C01（反転停止手当）</strong>：批評語彙・可逆性・監査で武器化を無力化する
+<strong>移譲状態</strong>：移譲可能（再移譲）</p>
+<p>我々が設計しようとしている「悪」とは、この「善の暴走を制御するためのブレーキ装置」である。</p>
+<ul>
+<li>善の語彙が独占された社会では、「悪を語る自由」が最も重要になる。</li>
+<li>善が全域に広がったとき、その境界線を確保するために、「反語」「倒錯」「パロディ」としての悪が必要になる。</li>
+<li>倫理は、絶対化された瞬間に暴力へと転じる。</li>
+</ul>
+<blockquote>
+<p>だからこそ、「善を語る自由」よりも、「善を疑う自由」を守らねばならない。</p>
+</blockquote>
+<p>次章では、さらにこの「善」の制度化がどのように日常に埋め込まれているか──
+「善の傀儡」としての社会構造について探っていく。</p>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　第4章</strong><b>質問を封じた一言</b><p>「子どもたちのための部屋です」と司書が言うと、隣室の利用者は「音が漏れています」と言えなくなりました。「何時ごろ、どの席まで聞こえますか」と聞けば、子どもを大切にしながら音の問題も話せます。</p>
+</aside>
+</section>
+<section id="chapter-5" data-reading-chapter data-short="第5章　善の傀儡" tabindex="-1">
+<h2><span>第5章</span>善の傀儡──制度に埋め込まれた道徳の幻想</h2>
+<details class="chapter-nav"><summary>第5章の節を選ぶ</summary><nav aria-label="第5章の節"><a href="#line-909">教育に埋め込まれた善のかたち</a>
+<a href="#line-923">善が制度になるとき</a>
+<a href="#line-940">善の傀儡化は誰のせいでもない</a>
+<a href="#line-954">善の傀儡からの解放へ</a></nav></details>
+<h3 id="line-899" tabindex="-1" class="intent">Intent：善が人の意図を離れて制度化し、文化を支配している構造を暴露する</h3>
+<p>「善」の語彙を用いて語られる価値観が、いつの間にか制度そのものとなってしまったとき、
+それは「誰が何を意図したか」という意思を超えて、社会全体を規定する巨大な構造となる。</p>
+<blockquote>
+<p>善は、語る者の手を離れて、制度そのものになる。</p>
+</blockquote>
+<p>それは、教育、法、メディア、そして日常的な道徳感情の中に深く浸透し、
+人びとは「善とはこういうものだ」と無意識に信じるようになる。</p>
+<h3 id="line-909" tabindex="-1">教育に埋め込まれた善のかたち</h3>
+<p><strong>HID-E11（教育OS埋込）</strong>：善が内面化され、疑義や反証が悪として退けられる
+<strong>移譲状態</strong>：移譲偽装／移譲期限なし</p>
+<p>学校教育においては、「道徳」や「人権教育」「平和教育」といった形で、
+国家が設計した「善のテンプレート」が子どもたちに配布される。</p>
+<ul>
+<li>「平和とは何か？」を問う前に、「平和＝戦争に反対すること」と教えられ、</li>
+<li>「多様性とは何か？」を問う前に、「それを受け入れることが当然」とされる。</li>
+</ul>
+<p>これらは、<strong>思考ではなく信仰としての善</strong>であり、
+その正体は「語られた正義」である。</p>
+<h3 id="line-923" tabindex="-1">善が制度になるとき</h3>
+<p><strong>HID-E12（制度善自己増殖）</strong>：善が手続きに固定され、更新が停止する
+<strong>移譲状態</strong>：移譲停止／移譲期限なし</p>
+<p>制度に組み込まれた善は、</p>
+<ul>
+<li>異議申し立てを「問題行動」とし、</li>
+<li>相対的価値観の提示を「社会不適応」とし、</li>
+<li>多数派の伝統や慣習を「修正対象」と見なす。</li>
+</ul>
+<p>このようにして、善が「標準」となり、それ以外が「逸脱」となる構造が生まれる。</p>
+<blockquote>
+<p>誰も意図せずに、善が社会全体を制御しはじめる。</p>
+</blockquote>
+<p>これは「傀儡化された善」であり、「無意識に従属させる装置」である。</p>
+<h3 id="line-940" tabindex="-1">善の傀儡化は誰のせいでもない</h3>
+<p><strong>HID-E13（無人の善／責任拡散）</strong>：悪意なき暴力が、責任断線によって増幅される
+<strong>移譲状態</strong>：移譲停止（責任断線）</p>
+<p>善の制度化の恐ろしさは、それが誰か個人の悪意や操作によってではなく、
+「誰もが少しずつ良かれと思って」積み上げてきた結果であることにある。</p>
+<ul>
+<li>善意が制度になるとき、</li>
+<li>正しさが機能になるとき、</li>
+<li>批判不能な構造が静かに完成する。</li>
+</ul>
+<blockquote>
+<p>「誰のせいでもない支配」ほど、倫理的に解きほぐすことが難しい。</p>
+</blockquote>
+<h3 id="line-954" tabindex="-1">善の傀儡からの解放へ</h3>
+<p><strong>HID-C02（再移譲回路）</strong>：定義権の分散と制度の可逆化で、善を運用へ戻す
+<strong>移譲状態</strong>：移譲可能</p>
+<p>この章の目的は、「善をやめよう」と言うことではない。</p>
+<p>むしろ、「善がなぜこのような構造を持つに至ったか」を問う視点を回復することである。</p>
+<p>我々は、「悪」という視点から社会を見ることで、
+制度に埋め込まれた善の構造を発見し、
+それを相対化・可視化する知を得る。</p>
+<blockquote>
+<p>真の善は、語り直されるべきであり、再構成されるべきである。</p>
+</blockquote>
+<p>本章で扱った善の制度化は、誰かの策略や陰謀ではない。
+それは我々自身が「正しくあろうとする力学」によって、自発的に積み上げた構造である。
+ゆえに最も恐ろしいのは、「疑いようのない善意」こそが構造の暴走を支えているという事実である。</p>
+<p>次章では、そもそもなぜ人間は「善人でいたい」と願うのか──
+その根源的欲望と、それが生む攻撃性について考察する。</p>
+<figure class="reading-flow-figure diagram support" id="guide-5" tabindex="-1">
+<figcaption><span>読解図　／　第5章・8.4節</span><b>評価の仕方が変えるもの</b></figcaption>
+<div class="chain"><div class="station" data-reading-role="key"><b>導入時の意図</b><span>誰もが読みやすい場所に</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="column"><b>職員の評価</b><span>苦情の件数を使う</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="example"><b>運用の変化</b><span>苦情を出させないようにする</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="key"><b>見えなくなる人</b><span>利用を諦めた人</span></div></div>
+<p class="guide"><b>読み方</b>　図書館の仮想例です。苦情が減ったところで追跡を止めると、問題が解決した場合と、申し出にくくなった場合が同じに見えます。</p>
+</figure>
+</section>
+<section id="chapter-6" data-reading-chapter data-short="第6章　善でありたい人間" tabindex="-1">
+<h2><span>第6章</span>善でありたい人間──善性欲求と他者攻撃の快楽</h2>
+<details class="chapter-nav"><summary>第6章の節を選ぶ</summary><nav aria-label="第6章の節"><a href="#line-993">善性と承認欲求の結びつき</a>
+<a href="#line-1006">善の欲望が生む攻撃性</a>
+<a href="#line-1026">善の欲望は制御できるか？</a>
+<a href="#line-1041">「悪」の設計は、善の欲望を照らす鏡である</a></nav></details>
+<h3 id="line-978" tabindex="-1" class="intent">Intent：善人でいたいという人間心理と、悪を倒す快感を理解するため</h3>
+<p>「自分は善である」と思いたい。──それは人間にとって、きわめて根源的な欲望である。</p>
+<p>善は、単なる倫理的指標ではない。
+それは、存在の安心を保証し、社会的承認を獲得するための“自己防衛装置”でもある。</p>
+<blockquote>
+<p>善であるということは、「自分が正しい側にいる」という物語に加わることだ。</p>
+</blockquote>
+<p>この善性への欲望は、</p>
+<ul>
+<li>自己の尊厳の根拠となり、</li>
+<li>他者に対する優越感を生み、</li>
+<li>社会的評価という報酬に変換される。</li>
+</ul>
+<h3 id="line-993" tabindex="-1">善性と承認欲求の結びつき</h3>
+<p><strong>HID-E15（美徳承認ドライブ）</strong>：善が評価通貨となり、自己強化ループを形成する
+<strong>移譲状態</strong>：移譲偽装</p>
+<ul>
+<li>善であることは「他者からの肯定」を得る最も手堅い手段である。</li>
+<li>正義を語ることで、「共感される人」「支持される人」となれる。</li>
+</ul>
+<p>SNS空間では、「正義の言葉」は最もバズりやすい形式の一つであり、
+現代の人間は「倫理的優位を語ることで、情緒的承認を得る」ことに熟練している。</p>
+<blockquote>
+<p>正しさは、共感を得るための通貨になった。</p>
+</blockquote>
+<h3 id="line-1006" tabindex="-1">善の欲望が生む攻撃性</h3>
+<p><strong>HID-E16（善性攻撃転化）</strong>：自己善の維持が他者断罪へ転化する
+<strong>移譲状態</strong>：移譲停止／移譲偽装</p>
+<p>だがこの「善人願望」は、容易に攻撃性と結びつく。</p>
+<ul>
+<li>善人でいたい者は、しばしば「悪を倒す」ことで自らの善を証明しようとする。</li>
+<li>誰かを糾弾することで、「私は悪ではない」と証明できる構造が存在する。</li>
+</ul>
+<p>この構造の中で、「悪人」は必要な舞台装置となる。</p>
+<blockquote>
+<p>善の演出には、悪の存在が不可欠である。</p>
+</blockquote>
+<p>そして、</p>
+<ul>
+<li>社会的に“悪とされる他者”が定期的に祭壇に上がり、</li>
+<li>善人たちによって「正義の言葉」で斬りつけられる。</li>
+<li>それはしばしば、倫理ではなく<strong>快感</strong>として機能する。</li>
+</ul>
+<h3 id="line-1026" tabindex="-1">善の欲望は制御できるか？</h3>
+<p><strong>HID-C03（欲望制御・儀礼化）</strong>：善性欲求を逸脱回路へ分流し、暴走を抑える
+<strong>移譲状態</strong>：移譲可能</p>
+<p>善でありたい、という欲望そのものは否定されるべきではない。
+しかし、それが他者攻撃の動機になるとき、
+それは「倫理」ではなく「自己防衛型暴力」となる。</p>
+<p>我々は、</p>
+<ul>
+<li>善を自称する者にこそ慎重になり、</li>
+<li>善を語るときの快感構造に自覚的であり、</li>
+<li>善を欲望と認識したうえで、それを制御する言語をもつ必要がある。</li>
+</ul>
+<h3 id="line-1041" tabindex="-1">「悪」の設計は、善の欲望を照らす鏡である</h3>
+<p><strong>HID-C04（鏡としての悪）</strong>：悪を観測窓として、善の盲点と硬直を可視化する
+<strong>移譲状態</strong>：移譲可能</p>
+<p>「悪の再構成」は、善の否定ではない。
+それは、善の構造を理解し直すための<strong>鏡</strong>である。</p>
+<p>我々が意図的に「悪」を設計することにより、</p>
+<ul>
+<li>善の快感構造を観察し、</li>
+<li>善人願望の暴走に歯止めをかけ、</li>
+<li>倫理を再び“自覚的な選択”として立ち上げる。</li>
+</ul>
+<p>それこそが、再構成される善の基礎である。</p>
+<p>次章では、「悪の構造」がいかに文化の中に組み込まれ、
+むしろ善の秩序を支えてきたかを明らかにする。</p>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　第6章</strong><b>拍手が増えたのはどちらか</b><p>職員会議で、規則違反を強く注意した人に拍手が集まりました。一方、親子と学生の話を別々に聞き、二人が使える席を探した職員の仕事は知られていません。ここで承認されるのは、何をした人でしょう。</p>
+</aside>
+</section>
+<section id="chapter-7" data-reading-chapter data-short="第7章　文化論的悪の類型" tabindex="-1">
+<h2><span>第7章</span>文化論的悪の類型──善を支える構造としての悪</h2>
+<details class="chapter-nav"><summary>第7章の節を選ぶ</summary><nav aria-label="第7章の節"><a href="#s7-1">7.1 王殺しの循環──予定された悪による聖性の更新</a>
+<a href="#s7-2">7.2 贖罪羊（スケープゴート）──罪を引き受ける悪</a>
+<a href="#s7-3">7.3 鬼・悪神・儀礼的暴力の構造化</a>
+<a href="#s7-4">7.4 偽救世主と堕天使──善の裏面の物語</a>
+<a href="#s7-5">7.5 祝祭と転倒──善悪の一時的反転による秩序の再確認</a>
+<a href="#s7-6">7.6 倫理的自己免疫としての悪</a>
+<a href="#s7-7">7.7 現代における悪の制度化事例（日本編）</a>
+<a href="#s7-8">7.8 世界各地の比較事例</a>
+<a href="#s7-9">7.9 比較と総括</a></nav></details>
+<h3 id="line-1062" tabindex="-1" class="intent">Intent：悪を再構成し、善の構造的支柱としての役割を文化的に照射する</h3>
+<p>善と悪は常に対立してきたのではない。
+むしろ、歴史的にも文化的にも、</p>
+<blockquote>
+<p>悪は制度化された形で善の秩序を支えてきた。</p>
+</blockquote>
+<p>本章では、神話・祭祀・民俗・宗教・儀礼の中に埋め込まれた「悪の装置」を分類し、
+それらがどのようにして社会秩序を保ち、文化的免疫系として機能してきたかを明らかにする。</p>
+<p>これは『金枝篇』における王殺し・聖なる罪・贖罪の論理を現代倫理に翻訳する試みである。</p>
+<h3 id="s7-1" tabindex="-1">7.1 王殺しの循環──予定された悪による聖性の更新</h3>
+<p><strong>HID-E01（聖なる悪／更新儀礼）</strong>：周期的な破壊を制度化し、聖性と支配を更新する
+<strong>移譲状態</strong>：移譲可能（周期・条件つき）</p>
+<p>本節で扱う王殺しは、本書が文明更新の規範モデルとして採用するものではない。
+篇1で論じたように、暴力は更新の原因ではなく、更新不能が噴出した結果として現れる。
+ここでの関心は、その結果がいかに儀礼化され、共同体内部で「聖性の更新」として処理されてきたかにある。</p>
+<p>例：インカ帝国、アフリカ熱帯林文化圏</p>
+<ul>
+<li>王は神格化されつつも、周期的に殺される。</li>
+<li>これは支配のリセットであり、神聖性の再生儀礼である。</li>
+</ul>
+<blockquote>
+<p>「聖」とは、殺されることによって保たれるものだった。</p>
+</blockquote>
+<p>善の持続を名目として、悪の介入が制度化されることがあった。</p>
+<h3 id="s7-2" tabindex="-1">7.2 贖罪羊（スケープゴート）──罪を引き受ける悪</h3>
+<p><strong>HID-E17（贖罪羊装置）</strong>：罪の集約と排除で共同体を浄化・再起動する
+<strong>移譲状態</strong>：移譲可能（犠牲を伴う）</p>
+<p>例：旧約聖書の山羊、ギリシャ悲劇</p>
+<ul>
+<li>共同体の罪を一身に背負わされた存在が排除・殺害される。</li>
+<li>悪は、浄化のための媒介装置として必要とされた。</li>
+</ul>
+<blockquote>
+<p>善は、悪を犠牲にすることで制度的に確立される。</p>
+</blockquote>
+<h3 id="s7-3" tabindex="-1">7.3 鬼・悪神・儀礼的暴力の構造化</h3>
+<p><strong>HID-E01（聖なる悪／制御された異常）</strong>：悪を演出し制御することで秩序を保つ
+<strong>移譲状態</strong>：移譲可能（制御条件つき）</p>
+<p>例：日本の鬼、ナマハゲ、中国の瘟神、インドのカーリー神</p>
+<ul>
+<li>社会秩序を脅かす存在が、儀礼や祭祀で定型的に登場する。</li>
+<li>悪を排除するのではなく、「演出」し「制御」することで共同体が安定する。</li>
+</ul>
+<blockquote>
+<p>悪は“制御された異常”として社会秩序に組み込まれる。</p>
+</blockquote>
+<h3 id="s7-4" tabindex="-1">7.4 偽救世主と堕天使──善の裏面の物語</h3>
+<p><strong>HID-E18（内部の他者）</strong>：善の内部反証として、善の絶対化を防ぐ
+<strong>移譲状態</strong>：移譲可能（反証回路）</p>
+<p>例：ルシファー、アンチキリスト、神殺し譚</p>
+<ul>
+<li>光の存在が堕落し、秩序に異議を唱える。</li>
+<li>これらは、善が常に自己点検すべきことを示す寓話である。</li>
+</ul>
+<blockquote>
+<p>善の絶対化を防ぐために、善を裏切る「内部の他者」が必要だった。</p>
+</blockquote>
+<h3 id="s7-5" tabindex="-1">7.5 祝祭と転倒──善悪の一時的反転による秩序の再確認</h3>
+<p><strong>HID-E01（聖なる悪／反転儀礼）</strong>：一時的な逸脱で道徳の硬直を解き、秩序を再確認する
+<strong>移譲状態</strong>：移譲可能（時間限定）</p>
+<p>例：サトゥルナリア、日本のハレとケ、現代のハロウィン</p>
+<ul>
+<li>一時的に善悪が転倒することで、日常倫理の可塑性を再認識する。</li>
+<li>逸脱を制度化することで、逆に秩序を強化する。</li>
+</ul>
+<blockquote>
+<p>道徳は一時的に「解かれる」ことで、その意味を再確認される。</p>
+</blockquote>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　7.5節</strong><b>一日だけ、役を替えてみる</b><p>図書館祭で、司書が利用者役になり、子どもたちが架空の図書館の規則を読み上げます。「本を開く音も禁止です」。皆が笑ったあと、普段の「私語厳禁」はどこまでを指すか、話し合えるでしょうか。実在の利用者を笑いものにすれば、この試みの狙いは失われます。</p>
+</aside>
+<h3 id="s7-6" tabindex="-1">7.6 倫理的自己免疫としての悪</h3>
+<p><strong>HID-E19（抗原としての悪）</strong>：善の硬直を暴く抗原として、文化の自浄を起動する
+<strong>移譲状態</strong>：移譲可能（批評回路）</p>
+<p>例：風刺・倒錯・諧謔、坂口安吾、ニーチェ</p>
+<ul>
+<li>善が硬直化したとき、文化は“悪”を使って自浄作用を起動する。</li>
+<li>悪を語る者は、善の硬直を暴く装置として機能する。</li>
+</ul>
+<blockquote>
+<p>真の善を維持するには、常に悪という“抗原”が必要である。</p>
+</blockquote>
+<h3 id="s7-7" tabindex="-1">7.7 現代における悪の制度化事例（日本編）</h3>
+<p><strong>HID-E01（聖なる悪／近代残存）</strong>：現代制度内に残る“制御された異常”の運用例
+<strong>移譲状態</strong>：移譲可能（運用条件つき）</p>
+<p>現代日本にも、悪を排除せず制度的に保持・演出する仕組みが残っている。
+これらは古代からの祭祀や民俗行事を起源とし、現代社会においても「文化的免疫」として機能している。</p>
+<h4 id="line-1160" tabindex="-1">A. 節分と鬼やらい</h4>
+<p><strong>HID-E01（聖なる悪／制御された逸脱）</strong>：逸脱・恐れ・反転を儀礼化し、秩序を再配線する
+<strong>移譲状態</strong>：移譲可能（条件つき）</p>
+<ul>
+<li>鬼を「悪」の象徴として可視化し、豆まきによって追い払う行事。</li>
+<li>悪の存在を一時的に演出し、共同体全員で対処することで結束を強める。</li>
+<li>本来の鬼は災厄や外敵を象徴しており、追儺儀礼の現代的形態。</li>
+</ul>
+<h4 id="line-1169" tabindex="-1">B. 御霊信仰</h4>
+<p><strong>HID-E01（聖なる悪／制御された逸脱）</strong>：逸脱・恐れ・反転を儀礼化し、秩序を再配線する
+<strong>移譲状態</strong>：移譲可能（条件つき）</p>
+<ul>
+<li>怨霊や災厄の原因とされた死者を神格化して祀る。</li>
+<li>悪を完全に排除するのではなく、尊崇と儀礼によって鎮める手法。</li>
+<li>平安期の菅原道真や崇徳天皇の神格化は典型例。</li>
+</ul>
+<h4 id="line-1178" tabindex="-1">C. 喧嘩祭り</h4>
+<p><strong>HID-E01（聖なる悪／制御された逸脱）</strong>：逸脱・恐れ・反転を儀礼化し、秩序を再配線する
+<strong>移譲状態</strong>：移譲可能（条件つき）</p>
+<ul>
+<li>山車の衝突や乱闘を伴う神事。兵庫県・姫路の灘のけんか祭りなどが著名。</li>
+<li>暴力や衝突を「安全な枠組み」の中に閉じ込め、集団的カタルシスを与える。</li>
+<li>競争・攻撃性を秩序内に吸収する制度的器。</li>
+</ul>
+<h4 id="line-1187" tabindex="-1">D. 大相撲と勝負事</h4>
+<p><strong>HID-E01（聖なる悪／制御された逸脱）</strong>：逸脱・恐れ・反転を儀礼化し、秩序を再配線する
+<strong>移譲状態</strong>：移譲可能（条件つき）</p>
+<ul>
+<li>東西の力士を善悪に見立てて対戦を演出することもある。</li>
+<li>勝敗が共同体の感情を揺さぶり、日常的秩序の価値を再確認させる。</li>
+<li>悪役（ヒール）の存在が観客の感情移入を促進する。</li>
+</ul>
+<blockquote>
+<p>これらは、悪を「無害化された異物」として共同体内部に置き、適度な緊張と浄化を与える装置である。</p>
+</blockquote>
+<h3 id="s7-8" tabindex="-1">7.8 世界各地の比較事例</h3>
+<p><strong>HID-E01（聖なる悪／比較類型）</strong>：文化差をまたぐ“反転・犠牲・逸脱”の装置群
+<strong>移譲状態</strong>：移譲可能（文脈依存）</p>
+<p>悪の制度化は日本固有の現象ではなく、世界各地に多様な形で存在する。
+それぞれの文化は、独自の方法で「悪」を秩序の一部として飼い慣らしてきた。</p>
+<h4 id="line-1208" tabindex="-1">A. カーニバル（西洋）</h4>
+<p><strong>HID-E01（聖なる悪／制御された逸脱）</strong>：逸脱・恐れ・反転を儀礼化し、秩序を再配線する
+<strong>移譲状態</strong>：移譲可能（条件つき）</p>
+<ul>
+<li>善悪や社会的身分を一時的に逆転する祝祭。</li>
+<li>仮面と仮装によって日常秩序を解体し、終了後に秩序を再構築する。</li>
+<li>中世ヨーロッパの謝肉祭に起源を持つ。</li>
+</ul>
+<h4 id="line-1217" tabindex="-1">B. 王殺し儀礼（アフリカ・南米）</h4>
+<p><strong>HID-E01（聖なる悪／制御された逸脱）</strong>：逸脱・恐れ・反転を儀礼化し、秩序を再配線する
+<strong>移譲状態</strong>：移譲可能（条件つき）</p>
+<ul>
+<li>王や首長を周期的に交代させるための儀礼的殺害または退位。</li>
+<li>支配の神聖性を保ちつつ、権力の硬直化を防ぐ。</li>
+<li>フレイザー『金枝篇』の中核モチーフ。</li>
+</ul>
+<h4 id="line-1226" tabindex="-1">C. 雨乞い儀礼（サハラ以南アフリカ）</h4>
+<p><strong>HID-E01（聖なる悪／制御された逸脱）</strong>：逸脱・恐れ・反転を儀礼化し、秩序を再配線する
+<strong>移譲状態</strong>：移譲可能（条件つき）</p>
+<ul>
+<li>干ばつを「悪」として擬人化し、儀礼で退ける。</li>
+<li>共同体が悪の原因を共有認識として持つことで結束する。</li>
+<li>悪役は人間ではなく自然現象に仮託される。</li>
+</ul>
+<h4 id="line-1235" tabindex="-1">D. カーリー信仰（インド）</h4>
+<p><strong>HID-E01（聖なる悪／制御された逸脱）</strong>：逸脱・恐れ・反転を儀礼化し、秩序を再配線する
+<strong>移譲状態</strong>：移譲可能（条件つき）</p>
+<ul>
+<li>破壊と創造を司る女神カーリーは、恐怖の象徴であり同時に守護者。</li>
+<li>悪を完全否定せず、循環の一部として受け入れる神話構造。</li>
+<li>破壊は更新の前提であるという世界観。</li>
+</ul>
+<h4 id="line-1244" tabindex="-1">E. イスラム圏のアシュラ祭</h4>
+<p><strong>HID-E01（聖なる悪／制御された逸脱）</strong>：逸脱・恐れ・反転を儀礼化し、秩序を再配線する
+<strong>移譲状態</strong>：移譲可能（条件つき）</p>
+<ul>
+<li>預言者家族の殉教を追悼し、苦難と不正義を記憶する。</li>
+<li>「悪」の歴史的具体像を語り継ぎ、共同体の道徳的境界を更新する。</li>
+<li>嘆きや演劇を通じて感情を共有し、秩序維持に結びつける。</li>
+</ul>
+<blockquote>
+<p>これらの事例に共通するのは、悪を消滅させるのではなく、儀礼や物語の中で<strong>制御可能な形に封じ込める</strong>点である。
+それにより、悪は秩序の外部ではなく「秩序を更新するための内部の資源」として機能する。
+この事例は、善を掲げた制度が文化的・歴史的背景の中でいかに変質し、悪を内包する形で存続しうるかを示している。
+その過程には、象徴や儀礼の利用、価値観の再定義、制度の自己防衛といった共通する要素が見られる。
+これらの要素は本章で取り上げた他の事例とも相互に関連しており、章全体としての比較と傾向の分析が可能である。
+次節では、本章で取り上げた8つの事例を俯瞰し、そこに潜む共通構造と文化的差異を整理する。</p>
+</blockquote>
+<p>以下は、悪の設計モデルを各文化圏に適用した場合の事例比較である。
+単なる儀礼や風習としての記述ではなく、「設計可能性（実装可否）」「リスク（予期せぬ副作用）」「文化適合度（現地での受容性）」を指標化し、モデルの普遍性と適応性を補強する。</p>
+<table>
+<thead>
+<tr>
+<th scope="col">事例</th>
+<th scope="col">概要</th>
+<th scope="col">設計可能性</th>
+<th scope="col">リスク</th>
+<th scope="col">文化適合度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><strong>A. カーニバル（西洋）</strong></th>
+<td data-label="概要">善悪・身分を一時逆転する祝祭で秩序を再構築。中世謝肉祭に起源。</td>
+<td data-label="設計可能性">高：形式・期間・役割を明確化すれば再現容易</td>
+<td data-label="リスク">形骸化による批判、権威への不信が長期化</td>
+<td data-label="文化適合度">西洋文化圏に高適合、観光資源化も可能</td>
+</tr>
+<tr>
+<th scope="row"><strong>B. 王殺し儀礼（アフリカ・南米）</strong></th>
+<td data-label="概要">支配者を周期的に交代させ、権力硬直を防ぐ儀礼。</td>
+<td data-label="設計可能性">中：現代では象徴化やメタファー化が必要</td>
+<td data-label="リスク">実行が暴力化すると不安定化</td>
+<td data-label="文化適合度">権威構造が明確な社会で高適合</td>
+</tr>
+<tr>
+<th scope="row"><strong>C. 雨乞い儀礼（サハラ以南アフリカ）</strong></th>
+<td data-label="概要">干ばつを「悪」として擬人化し退ける儀礼。</td>
+<td data-label="設計可能性">高：悪役設定と共同体参加型構造が鍵</td>
+<td data-label="リスク">成果不達時に儀礼信頼低下</td>
+<td data-label="文化適合度">農耕・牧畜文化圏に適合</td>
+</tr>
+<tr>
+<th scope="row"><strong>D. カーリー信仰（インド）</strong></th>
+<td data-label="概要">破壊と創造を一体として受容する神話構造。</td>
+<td data-label="設計可能性">中：象徴解釈が文化的素養に依存</td>
+<td data-label="リスク">外部文化では誤解や忌避の恐れ</td>
+<td data-label="文化適合度">インド文化圏に高適合</td>
+</tr>
+<tr>
+<th scope="row"><strong>E. アシュラ祭（イスラム圏）</strong></th>
+<td data-label="概要">殉教追悼を通じて悪の歴史記憶を継承。</td>
+<td data-label="設計可能性">高：演劇・儀礼・物語を組み合わせやすい</td>
+<td data-label="リスク">政治利用や宗派対立の激化</td>
+<td data-label="文化適合度">イスラム文化圏に高適合</td>
+</tr>
+</tbody>
+</table>
+<h3 id="s7-9" tabindex="-1">7.9 比較と総括</h3>
+<p><strong>HID-C06（型の使い分け）</strong>：類型を『免疫／更新／支配』として判別し、誤用を防ぐ
+<strong>移譲状態</strong>：移譲可能（監査）</p>
+<p>本章で提示した8つの事例は、一見すると地域や時代、制度の性質が異なるように見えるが、そこにはいくつかの共通パターンが存在する。</p>
+<ol>
+<li>
+<p><strong>制度の自己防衛化</strong></p>
+<ul>
+<li>いずれの事例も、当初の「善」を掲げた制度が、時間とともに自己維持を最優先する構造へと変質している。</li>
+<li>善は理念として残っても、その運用は既得権益や秩序維持のために再解釈される。</li>
+</ul>
+</li>
+<li>
+<p><strong>善悪の境界の可塑性</strong></p>
+<ul>
+<li>文化的・歴史的背景によって、同じ行為が「善」とも「悪」とも評価される。</li>
+<li>この可塑性は外部からの干渉や価値観の輸入によって加速される傾向がある。</li>
+</ul>
+</li>
+<li>
+<p><strong>象徴と儀礼の利用</strong></p>
+<ul>
+<li>制度は、物理的・法的な枠組みだけでなく、儀礼や象徴を通じて正当性を補強する。</li>
+<li>この過程で、善悪の再定義が文化的物語の中に組み込まれる。</li>
+</ul>
+</li>
+<li>
+<p><strong>文化的免疫の差異</strong></p>
+<ul>
+<li>善の硬直化に対する耐性（免疫）は文化ごとに異なる。</li>
+<li>一部の文化は悪の混入を許容し、制御しながら共存するが、他の文化では即時排除が求められる。</li>
+</ul>
+</li>
+</ol>
+<p>総じて、善悪の制度化は単なる倫理問題ではなく、<strong>文化的進化と適応の問題</strong>として理解する必要がある。
+この視点がなければ、制度改革や価値観の再設計は表層的な改善にとどまり、長期的には同じ構造的歪みを再生産するだろう。</p>
+</section>
+<section id="chapter-8" data-reading-chapter data-short="第8章　文化的自己免疫" tabindex="-1">
+<h2><span>第8章</span>文化的自己免疫──善悪を飲み込まぬ知恵</h2>
+<details class="chapter-nav"><summary>第8章の節を選ぶ</summary><nav aria-label="第8章の節"><a href="#s8-1">8.1 善悪を飲み込まぬ知恵</a>
+<a href="#s8-2">8.2 善意の暴走</a>
+<a href="#s8-3">8.3 外部からの善の侵入</a>
+<a href="#s8-4">8.4 意図に基づく免疫設計</a>
+<a href="#s8-5">8.5 多文化的免疫モデル</a></nav></details>
+<h3 id="line-1304" tabindex="-1" class="intent">Intent：文化が外来価値や絶対的善に呑み込まれぬための自己防衛機制を明らかにする</h3>
+<h3 id="s8-1" tabindex="-1">8.1 善悪を飲み込まぬ知恵</h3>
+<p><strong>HID-C07（免疫原理）</strong>：善悪の語彙を絶対化せず、反転の暴走を抑える
+<strong>移譲状態</strong>：移譲可能</p>
+<p>第7章で見たように、善とされる制度や価値観も、文化や歴史の流れの中で容易に変質し、時に悪を内包する構造へと移行する。
+これは単なる例外的逸脱ではなく、むしろ制度や文化の自己保存本能の一部である。</p>
+<p>こうした現象を理解する上で重要なのは、<strong>善悪の境界が固定的ではなく、文化ごとに可塑性を持つ</strong>という事実だ。
+この可塑性は、時に文化の柔軟性として機能し、時に外部からの干渉によって社会的崩壊の引き金ともなる。</p>
+<p>第8章では、この構造的可塑性を前提に、文化間における「悪」への耐性と処理手法の差異──すなわち<strong>文化的免疫</strong>──を探る。
+免疫という比喩は、防御だけでなく、悪を制御し、時に共生させるための能動的メカニズムをも含む。
+この文化的免疫モデルは、後の第9章で論じる「悪の設計」において、不可欠な基盤となるだろう。</p>
+<p>かつて人間は、自然災害や戦争、あるいは神の怒りといった不可解な力に対して、祈りや儀式、寓話や物語を通じて応答し、意味を与えてきた。
+意味の共有は共同体の結束を生み、文化を育てた。しかしこの「意味への志向性」こそが、善悪の絶対化を生み出す起点でもある。</p>
+<p>絶対的な善の規範は、人を結束させるがゆえに、人を排除する。
+悪とされたものは駆逐され、異端は矯正される。そしてその善性が制度となったとき、それは粛々と人々の行動を規定し、やがて内面までをも支配する。</p>
+<p>ある文化は、この構造の恐ろしさに対して自己防衛機構を発達させてきた。
+例えば、</p>
+<ul>
+<li>日本の「空気を読む」という態度は、固定的な倫理の押し付けを避け、文脈ごとにバランスを取ろうとする文化的自己調整機構である。</li>
+<li>欧州の皮肉や風刺は、道徳の暴走に対して言語的な「緩衝材」として機能する。</li>
+<li>宗教的な二重構造（神と悪魔、正と邪の並立）も、絶対的正義の独占を回避する仕組みと見ることができる。</li>
+</ul>
+<p>これらは単なる風習や言語様式ではなく、<strong>善悪の暴走に備える文化的自己免疫</strong>である。</p>
+<h3 id="s8-2" tabindex="-1">8.2 善意の暴走</h3>
+<p><strong>HID-E20（善意暴走）</strong>：善意が制度化し、結果として暴力を生む
+<strong>移譲状態</strong>：移譲期限なし／移譲停止</p>
+<p>第四章で指摘した通り、善の制度化はしばしば誰かの悪意や陰謀によるものではない。
+むしろ「誰もが良かれと思って」積み上げた結果、制度が暴走し、個人の自由や文化的多様性を抑圧する事態を引き起こす。</p>
+<p>この<strong>善意の暴走</strong>は、最も警戒すべき現象の一つである。
+悪意を伴わないために批判の矛先が鈍り、社会的な疑問の声が上がりにくい。
+悪意なき構造の全体主義化こそが、21世紀における最大の倫理的危機であるかもしれない。</p>
+<p>こうした事態に備えるには、文化における<strong>柔軟性</strong>や<strong>緩衝構造</strong>を意識的に設計・維持する必要がある。</p>
+<h3 id="s8-3" tabindex="-1">8.3 外部からの善の侵入</h3>
+<p><strong>HID-E21（外部善侵入／同化圧）</strong>：外部の善が正義として侵入し、文化を同化・破断する
+<strong>移譲状態</strong>：移譲停止／移譲偽装</p>
+<p>制度が<strong>外部の意図</strong>によって変質させられる可能性にも目を向ける必要がある。</p>
+<p><strong>意図が再設計可能である以上、「一滴の悪意」によって構造が操作されることもありうる</strong>。
+これは「超限戦」における現代的戦略と通底する。つまり、誰もが正しいと思っている制度に外部の戦略的意図が忍び込み、内部から文化や規範を変容させるような動きである。</p>
+<p>例えば、</p>
+<ul>
+<li>人権・平等・多様性といった価値が「善」として制度化されたあとで、</li>
+<li>それを利用して特定の文化や慣習を「悪しき因習」と断じ、</li>
+<li>外部の価値体系に基づいた社会変革を促す（あるいは強制する）</li>
+</ul>
+<p>この構造は、現代の価値観競争や情報戦における「偽装善」という形で観察されている。</p>
+<h3 id="s8-4" tabindex="-1">8.4 意図に基づく免疫設計</h3>
+<p><strong>HID-C08（意図免疫設計）</strong>：意図記録・照応・監査で、善悪反転を運用制御する
+<strong>移譲状態</strong>：移譲可能（監査つき）</p>
+<p>善意の積層と悪意の乗っ取り、あるいは外部からの“偽装善”という悪意の侵入などのリスクに対して、<strong>制度そのものが免疫機構を備える必要</strong>がある。</p>
+<p>本書が提案する再構成倫理では、このような構造的操作や制度の暴走に対抗するために、次のような文化的・設計的自己免疫を導入すべきだと考える。</p>
+<ol>
+<li>
+<p><strong>意図トレーサビリティ</strong>
+倫理・制度・政策の起源となる意図を明示的に記述し、誰の、どのような文脈での意図かを記録する。
+Intesia DSL的構造で「倫理の出自」を管理し、後の改竄を発見可能にする。</p>
+</li>
+<li>
+<p><strong>意図ドリフト監査</strong>
+導入時の意図と現在の運用における意図・文脈・解釈の差異を定期的に分析する。
+DriftGuard手法で、制度に潜むドリフトを検知・警告する体制を整える。</p>
+</li>
+<li>
+<p><strong>善語彙の緩衝化</strong>
+道徳用語に一義的で普遍的な定義を与えない。
+文化固有の意味構造を保持し、翻訳や国際的適応の際に「意味のゆらぎ」を設ける。</p>
+</li>
+<li>
+<p><strong>皮肉・風刺・悪役の制度的保持</strong>
+正義一辺倒な制度を避け、制度内部に「違和感」や「自己否定のユーモア」を構造的に組み込む。
+神話・宗教・物語における悪役のように、社会制度にも「異端的存在」が制度的に認可される余白を残す。</p>
+</li>
+</ol>
+<figure class="reading-flow-figure diagram support" id="guide-8" tabindex="-1">
+<figcaption><span>読解図　／　8.4節</span><b>苦情ゼロから二つの経緯をたどる</b></figcaption>
+<div class="fork"><div class="station" data-reading-role="key"><b>窓口の記録</b><span>今月の苦情はゼロ</span></div><div class="arms"><div class="chain"><div class="station" data-reading-role="key"><b>利用者が通い続ける</b><span>防音の工夫が効いた</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="column"><b>次に確かめる</b><span>隣の席での聞こえ方</span></div></div><div class="chain"><div class="station" data-reading-role="key"><b>利用者が来なくなる</b><span>申し出を断られた</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="column"><b>次に確かめる</b><span>来なくなった理由</span></div></div></div></div>
+<p class="guide"><b>読み方</b>　図書館の仮想例です。同じ記録と両立する二つの説明を並べました。どちらが起きたかを見分けるには、窓口の記録に別の観察を重ねます。</p>
+</figure>
+<h3 id="s8-5" tabindex="-1">8.5 多文化的免疫モデル</h3>
+<p><strong>HID-C09（多文化免疫モデル）</strong>：価値圏の共存を前提に、衝突を低損失で処理する
+<strong>移譲状態</strong>：移譲可能（相互非同化）</p>
+<p>グローバル化した社会では、異なる文化的価値観が日常的に接触し、善悪の定義が衝突する。
+一つの価値体系が普遍善として制度化されれば、それは他の価値圏にとって抑圧的に作用しやすい。
+そのため、<strong>複数の善悪観が共存するための免疫設計</strong>が必要となる。</p>
+<h4 id="line-1410" tabindex="-1">A. 時間的分離──周期的逆転と再構築</h4>
+<p><strong>HID-C10（時間分離）</strong>：反転を周期化し、暴走を時間枠で封じる
+<strong>移譲状態</strong>：移譲可能</p>
+<ul>
+<li>特定の期間だけ善悪や秩序を反転させ、硬直した価値観をほぐす。</li>
+<li>例：西洋のカーニバル、日本のハレの期間。</li>
+<li>効果：価値観の柔軟性を保持し、制度の自己修復を促す。</li>
+</ul>
+<h4 id="line-1419" tabindex="-1">B. 空間的分離──自治領域の保持</h4>
+<p><strong>HID-C11（空間分離）</strong>：自治領域を保持し、同化圧から避難する
+<strong>移譲状態</strong>：移譲可能</p>
+<ul>
+<li>異なる価値圏を持つ共同体が境界を保ちながら共存する。</li>
+<li>例：宗派ごとの自治地区、少数民族自治区。</li>
+<li>効果：干渉を最小化し、摩擦の蓄積を防ぐ。</li>
+</ul>
+<h4 id="line-1428" tabindex="-1">C. 象徴化と翻訳──衝突を儀礼化する</h4>
+<p><strong>HID-C12（象徴化・翻訳）</strong>：衝突を象徴へ変換し、直接破壊を回避する
+<strong>移譲状態</strong>：移譲可能</p>
+<ul>
+<li>衝突を直接的対立ではなく象徴的形式に変換する。</li>
+<li>例：喧嘩祭りや模擬戦、芸能・スポーツによる価値競争の代替。</li>
+<li>効果：実害を避けつつ、対立構造を可視化・共有する。</li>
+</ul>
+<h4 id="line-1437" tabindex="-1">D. 中間言語と文化翻訳者</h4>
+<p><strong>HID-C13（中間言語）</strong>：価値語彙の橋渡しで誤読と断罪を減らす
+<strong>移譲状態</strong>：移譲可能</p>
+<ul>
+<li>異なる価値圏の間に中立的な言語や解釈を提供する媒介者を置く。</li>
+<li>例：国際会議の文化通訳者、多文化教育の専門家。</li>
+<li>効果：誤解や敵意の増幅を防ぎ、共通基盤を形成。</li>
+</ul>
+<p><strong>設計指針</strong>
+多文化的免疫モデルは、以下の条件を満たすとき最も有効に機能する。</p>
+<ol>
+<li>制度的裏付け：形式だけでなく法制度や慣習による保障があること。</li>
+<li>可逆性：衝突解消後に元の秩序に戻れる構造を持つこと。</li>
+<li>観測可能性：意図と効果を記録・共有し、将来の改善に利用できること（Intesia DSLによる記述化が有効）。</li>
+</ol>
+<blockquote>
+<p>このモデルの核心は、異質な価値を排除するのではなく、<strong>制御された距離と周期的接触</strong>をデザインすることにある。
+それにより、文化間の摩擦は破壊ではなく更新の契機へと変換される。</p>
+</blockquote>
+<blockquote>
+<p>本章で示した多文化的免疫モデルは、文化間の摩擦を破壊ではなく更新の契機へと変換する枠組みである。
+しかし、それはあくまで<strong>防御的免疫</strong>であり、制度や価値観が内包する「悪」の潜在性を無力化するだけでは不十分である。
+文化は、時に意図的な制度設計によって悪を組み込み、それを制御し続ける必要がある。
+そのためには、免疫モデルで得られた多文化的視点と緩衝構造を基盤に、より能動的な設計思想──すなわち「悪の設計」へと踏み込まねばならない。
+第八章では、この転換を具体化するために、悪を単に排除するのではなく、<strong>文化的相対性を前提に管理・運用する設計論</strong>を提示する。
+そして、新設するでは、その思想を多層構造化し、異なる文化圏でも運用可能な「悪の設計プロトコル」を提案する。</p>
+</blockquote>
+</section>
+<section id="chapter-9" data-reading-chapter data-short="第9章　悪の設計" tabindex="-1">
+<h2><span>第9章</span>「悪の設計──倫理は構築可能か」</h2>
+<details class="chapter-nav"><summary>第9章の節を選ぶ</summary><nav aria-label="第9章の節"><a href="#s9-1">9.1 「悪」を記述するという挑戦</a>
+<a href="#s9-2">9.2 設計としての倫理──意図のトポロジーと再構成可能性</a>
+<a href="#s9-3">9.3 悪を設計することの倫理的意味</a>
+<a href="#s9-4">9.4 意図駆動型社会における倫理の将来</a>
+<a href="#s9-5">9.5 悪の設計と制度的善の監視</a>
+<a href="#s9-6">9.6 悪の設計プロトコル──文化相対性を内包する多層型アプローチ</a>
+<a href="#s9-7">9.7 「Designed Evil（設計された悪）のリスクと条件」</a>
+<a href="#s9-8">9.8 Intesia DSLの文化適応強化</a>
+<a href="#s9-9">9.9 悪の設計プロセス図と適用リンク</a>
+<a href="#s9-10">9.10 総括図解──防御・設計・運用の関係</a>
+<a href="#s9-11">9.11 善悪衝突事例集（運用カタログ・ダイジェスト）</a>
+<a href="#s9-12">9.12 運用シナリオ集</a>
+<a href="#s9-13">9.13 「悪の設計の核心」</a></nav></details>
+<h3 id="line-1468" tabindex="-1" class="intent">Intent：善悪の境界が揺らぐ現実事例を集成し、衝突の構造・背景・転換契機を分析することで、悪の設計がどのように現場で作用し、価値体系を変容させるかを明らかにする</h3>
+<p>これまで本書は、「善悪は絶対ではなく、構造と文脈によって形成される」という視点から、制度の暴走、文化的免疫、意図の可視化の必要性を論じてきた。最終章では、この議論を実装的な問いへと進めよう。</p>
+<p>すなわち、<strong>「倫理を設計するとはどういうことか」</strong> である。</p>
+<p>我々は今、単に善悪を批評するだけでなく、それを<strong>記述し、意図として定義し、構造的に再現可能なかたちで保持する技術</strong>を持ち始めている。Intesiaは、そのための一つの記述言語である。</p>
+<p>この章では、「悪」を構築的に扱うことを通して、善の定義の可塑性と、倫理そのものの再設計可能性を示す。</p>
+<h3 id="s9-1" tabindex="-1">9.1 「悪」を記述するという挑戦</h3>
+<p><strong>HID-E05（否定された意図の再記述）</strong>：悪を『否定された意図』として構造化し、再配置可能にする
+<strong>移譲状態</strong>：移譲偽装の検出／移譲可能性の回復</p>
+<p>歴史的に、善の定義は明文化されてきたが、悪の定義はしばしば「善の否定」「社会秩序の攪乱者」としてしか扱われてこなかった。</p>
+<p>本書の一次定義に従えば、悪はまず <strong>『ある文脈下で否定された意図』</strong> として立ち現れる。したがって悪もまた、文脈と構造の中で再構成可能であり、場合によっては善の維持装置として機能することさえある。</p>
+<p>Intesia的アプローチでは、悪を以下のように構造化できる：</p>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: 社会的反抗
+  Context:
+    Who: 異端者
+    Where: 中央集権化した善の制度
+    Why: 一元的な善の暴走への警鐘
+  MetaIntent: 多義性の回復と価値の再分散
+</code></pre>
+<p>このように、「悪」は制度内のセーフティバルブ、あるいは構造の健全性を試す試金石として制度内に意図的に配置しうる。</p>
+<h3 id="s9-2" tabindex="-1">9.2 設計としての倫理──意図のトポロジーと再構成可能性</h3>
+<p><strong>HID-C14（倫理設計要件）</strong>：記述・遡及・変形・耐侵入・自己反省を要件化する
+<strong>移譲状態</strong>：移譲可能（設計）</p>
+<p>倫理を設計対象とする場合、次のような構造的要素が必要である：</p>
+<ol>
+<li>
+<p><strong>記述可能性（Describability）</strong>：</p>
+<ul>
+<li>善悪の判断がどのような意図・文脈・対象から発せられているかを記述可能にする。</li>
+</ul>
+</li>
+<li>
+<p><strong>遡及可能性（Traceability）</strong>：</p>
+<ul>
+<li>制度や倫理規範がどの意図から導出されたかを追跡可能にする。</li>
+</ul>
+</li>
+<li>
+<p><strong>変形可能性（Mutability）</strong>：</p>
+<ul>
+<li>社会状況や参加主体の変化に応じて、再定義・再構成が可能であること。</li>
+</ul>
+</li>
+<li>
+<p><strong>耐侵入性（Intrusion Resistance）</strong>：</p>
+<ul>
+<li>外部の悪意が制度の“善”を装い侵入してくることへの耐性（第七章）</li>
+</ul>
+</li>
+<li>
+<p><strong>自己否定性（Self-Reflexivity）</strong>：</p>
+<ul>
+<li>倫理自身が“正しさ”に固執せず、自らを批評しうる構造を持つこと</li>
+</ul>
+</li>
+</ol>
+<p>これらを統合する倫理記述構造が、意図駆動型倫理設計（Intent-Driven Moral Architecture）である。</p>
+<h3 id="s9-3" tabindex="-1">9.3 悪を設計することの倫理的意味</h3>
+<p><strong>HID-C15（免罪化防止）</strong>：設計が免罪符化しないための境界条件を定義する
+<strong>移譲状態</strong>：移譲可能（制約）</p>
+<p>倫理を意図的に設計可能とすることは、一見すれば「道徳の相対主義」や「人倫の解体」を導くように思える。しかし、むしろ現代においては、無自覚な善の制度化こそが最大のリスクである。</p>
+<p>倫理の絶対性が失われたわけではない。むしろ、<strong>その出自・根拠・文脈を明示的に問う姿勢こそが、新しい絶対性の形式となる</strong>のである。</p>
+<p>この視点から、「悪を設計する」とは次のような意味を持つ：</p>
+<ul>
+<li>倫理における異端の機能を制度的に位置づけること</li>
+<li>社会構造の硬直化を防ぐ柔軟性・耐性を保持すること</li>
+<li>意図の多様性と、批判の起点としての「悪」を戦略的に保持すること</li>
+</ul>
+<p>こうして設計された「悪」は、</p>
+<blockquote>
+<p><strong>制度化された善の盲点を照らす光であり、社会にとって必要な“影”である。</strong></p>
+</blockquote>
+<h3 id="s9-4" tabindex="-1">9.4 意図駆動型社会における倫理の将来</h3>
+<p><strong>HID-C16（未来運用）</strong>：意図記述社会における倫理更新の運用像を提示する
+<strong>移譲状態</strong>：移譲可能（更新）</p>
+<p>Intesia的社会では、すべての制度・行動・言論が<strong>明示的な意図記述によって説明可能である</strong>ことを目指す。そこでは、</p>
+<ul>
+<li>善悪は「選ばれた文脈と意図」によって再構成され、</li>
+<li>意図の階層構造によって自己整合性が検証され、</li>
+<li>意図トポロジーによって社会的な意志の流れが可視化される。</li>
+</ul>
+<p>このような社会においては、<strong>「意図が読めない行為」こそが最大の不道徳となる</strong>。</p>
+<p>つまり、</p>
+<blockquote>
+<p><strong>倫理とは、読めること、説明できること、変えられること、疑えることである。</strong></p>
+</blockquote>
+<p>我々が向かうべきは、決して混沌でも相対主義でもない。
+それは、意図の構造に基づいて再構成され、監査され、文化的免疫とともに運用される新たな倫理体系──</p>
+<blockquote>
+<p><strong>設計可能な悪と、再構成された善との共存による、複数の正義が共鳴する未来である。</strong></p>
+</blockquote>
+<p>その先にこそ、「新しい倫理」の萌芽がある。</p>
+<h3 id="s9-5" tabindex="-1">9.5 悪の設計と制度的善の監視</h3>
+<p><strong>HID-C17（制度善監視）</strong>：善の制度への寄生・侵入（HID-E06等）を監査で抑える
+<strong>移譲状態</strong>：移譲可能（監査）
+善の構造に偽装した悪意が侵入するリスクは、制度の“透明性・遡及性・意図照応性”の欠如に由来する。
+ゆえに本設計書では、「悪意すら設計され、制度的に署名・監査されること」を要件とする。</p>
+<p>本書における「悪の設計」とは、単に堕落・破壊の記述ではなく、むしろ善に混入する“隠された悪意”を抑止・検出・吸収するための構造的モデルである。</p>
+<p>Intesia DSLによる悪意Intentの設計要件（抜粋）：</p>
+<pre tabindex="0" class="literal"><code class="language-yaml">EvilIntentDesign:
+  SignatureRequired: true
+  TraceabilityRequired: true
+  RoleInSystem: &quot;Critic / Internal antagonist&quot;
+  CulturalAbsorptionEnabled: true
+  DriftGuardEnabled: true
+</code></pre>
+<p>このような「構造化された悪意」の設計を行うことで、制度的善の自己正当化と、そこに寄生する偽善的悪意の両者を監視可能とする。</p>
+<h3 id="s9-6" tabindex="-1">9.6 悪の設計プロトコル──文化相対性を内包する多層型アプローチ</h3>
+<p><strong>HID-C18（多層プロトコル）</strong>：文化差を内包した介入手順を層構造で設計する
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<p>悪の制度化や制御の設計は、単なる倫理的判断や工学的フレームワークでは完結しない。
+なぜなら、<strong>衝突の回避や軽減という介入プロセスそのものが、文化的価値判断を内包する</strong>からである。
+ある文化で「解決」とされる方法が、別の文化では「抑圧」や「侮辱」とみなされることも少なくない。</p>
+<p>したがって、悪の設計プロトコルは、文化的相対性を前提に<strong>多層構造で議論・実装可能な形</strong>に整える必要がある。</p>
+<h4 id="line-1615" tabindex="-1">A. 設計原則：文化差異を内包する</h4>
+<p><strong>HID-C18（多層プロトコル（内訳））</strong>：プロトコルの構成要素を分解して示す
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<ol>
+<li>
+<p><strong>価値多元性の承認</strong></p>
+<ul>
+<li>「普遍的正義」を唯一解として設定せず、複数の正義観・善悪観を並立可能にする。</li>
+<li>設計段階で少なくとも三つ以上の文化圏からの価値参照を組み込む。</li>
+</ul>
+</li>
+<li>
+<p><strong>意図の透明性</strong></p>
+<ul>
+<li>介入を行う主体・背景・期待効果を明示し、意図の非対称性を可視化する（Intesia DSLで記述）。</li>
+</ul>
+</li>
+<li>
+<p><strong>可逆性の保持</strong></p>
+<ul>
+<li>介入が失敗した場合、原状回復が可能な制度設計にする。</li>
+</ul>
+</li>
+<li>
+<p><strong>監査可能性</strong></p>
+<ul>
+<li>介入後の文化的影響を観測・評価する仕組みを、制度と同時に設計する。</li>
+</ul>
+</li>
+</ol>
+<h4 id="line-1636" tabindex="-1">B. 多層構造モデル</h4>
+<p><strong>HID-C18（多層プロトコル（内訳））</strong>：プロトコルの構成要素を分解して示す
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<p>悪の設計プロトコルは、以下の三層構造で設計・運用する。</p>
+<ol>
+<li>
+<p><strong>制度レベル</strong>（Structural Layer）</p>
+<ul>
+<li>法規・規範・ガイドラインなど、社会全体を対象とする枠組み。</li>
+<li>例：国際人権規約、自治憲章、宗教間協定。</li>
+<li><strong>役割</strong>：価値衝突を制度的に管理し、長期的安定性を担保。</li>
+</ul>
+</li>
+<li>
+<p><strong>実務レベル</strong>（Operational Layer）</p>
+<ul>
+<li>現場での衝突回避・軽減のための手順や交渉プロトコル。</li>
+<li>例：対立当事者間のメディエーション手順、組織内の苦情処理フロー。</li>
+<li><strong>役割</strong>：日常運用における摩擦の即応処理。</li>
+</ul>
+</li>
+<li>
+<p><strong>儀礼・象徴レベル</strong>（Symbolic Layer）</p>
+<ul>
+<li>衝突や悪を象徴化・物語化し、共同体的に受容する儀礼や表現。</li>
+<li>例：喧嘩祭り、カーニバル、模擬戦、伝統芸能。</li>
+<li><strong>役割</strong>：感情的緊張を安全な枠内で発散し、文化的免疫を強化。</li>
+</ul>
+</li>
+</ol>
+<h4 id="line-1663" tabindex="-1">C. 介入プロセスの文化相対性</h4>
+<p><strong>HID-C18（多層プロトコル（内訳））</strong>：プロトコルの構成要素を分解して示す
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<p>介入手法そのものにも文化ごとの特性がある。例えば：</p>
+<ul>
+<li><strong>西洋的アプローチ</strong>：対立を顕在化し、合意形成を交渉で導く。</li>
+<li><strong>日本的アプローチ</strong>：対立を水面下で処理し、表面化を避ける。</li>
+<li><strong>イスラム的アプローチ</strong>：宗教的権威による裁断を通じて秩序を保つ。</li>
+</ul>
+<p>悪の設計プロトコルは、これらの差異を事前にマッピングし、<strong>どの文化圏においても摩擦を最小化する運用分岐</strong>を備えるべきである。</p>
+<h4 id="line-1678" tabindex="-1">D. 意図記録とドリフト監査の統合</h4>
+<p><strong>HID-C18（多層プロトコル（内訳））</strong>：プロトコルの構成要素を分解して示す
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<ul>
+<li><strong>Intesia DSL</strong>で介入の意図・背景・文化的参照点を構造化して記録。</li>
+<li><strong>DriftGuard</strong>で介入後の制度・運用・象徴レベルの意図変化を定期的に監査。</li>
+<li>これにより、文化間の長期的信頼性を維持し、意図の逸脱や価値の単一化を防ぐ。</li>
+</ul>
+<h4 id="line-1689" tabindex="-1">E. 実装テンプレート（例）</h4>
+<p><strong>HID-C18（多層プロトコル（内訳））</strong>：プロトコルの構成要素を分解して示す
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<ol>
+<li><strong>起動条件</strong>：衝突発生 or 悪の制度化が過剰化した場合。</li>
+<li><strong>文化マッピング</strong>：関係する文化圏ごとの善悪観・解決様式を整理。</li>
+<li><strong>多層設計</strong>：制度／実務／儀礼の三層で介入案を作成。</li>
+<li><strong>意図記録</strong>：介入意図をDSLに記述し、監査プロセスと紐付け。</li>
+<li><strong>実行と観測</strong>：運用し、効果を文化ごとに観測・比較。</li>
+<li><strong>修正・撤回</strong>：必要に応じて介入内容を改訂、または撤回。</li>
+</ol>
+<h4 id="line-1703" tabindex="-1">F. 設計意図設定：防御的・攻撃的・創造的悪</h4>
+<p><strong>HID-C19（設計意図設定）</strong>：介入を「何のための悪か」で分類し、部品選定と監査条件を確定する
+<strong>移譲状態</strong>：移譲可能（意図の明文化）</p>
+<p>本書の「悪の設計」は、善悪の断罪ではなく、衝突を更新へ導くための<strong>介入意図</strong>を先に確定する。
+設計意図が曖昧なまま部品（補章E）やテンプレ（補章D）に進むと、運用で容易に反転し、恒久化し、完全悪（未来差分の抹消）へ接近する。</p>
+<p>ここでは介入意図を、次の三型に分けて明文化する。</p>
+<ol>
+<li>
+<p><strong>防御的悪（Containment）</strong></p>
+<ul>
+<li>目的：破壊を抑え、逸脱を封じ、共同体を守る（免疫の拡張）</li>
+<li>典型：期限付きの制限、隔離、ルールの一時強化、儀礼的ガス抜き</li>
+<li>必須条件：Sunset（期限）／撤回条件／翻訳者／監査周期</li>
+</ul>
+</li>
+<li>
+<p><strong>攻撃的悪（Disruption）</strong></p>
+<ul>
+<li>目的：固着した不正・制度化した善（武器化）を“壊して止める”</li>
+<li>典型：権威の剥奪、利権解体、情報公開、制度の断絶的更新</li>
+<li>危険：正義の固定化・敵認定の永続化（完全悪へ転落しやすい）</li>
+<li>必須条件：標的の限定／過剰ダメージ抑制／第三者監査／終了儀礼</li>
+</ul>
+</li>
+<li>
+<p><strong>創造的悪（Recomposition）</strong></p>
+<ul>
+<li>目的：旧秩序を破壊するだけでなく、新しい“引き渡し可能性”を組み立てる</li>
+<li>典型：制度・実務・儀礼の再設計、象徴の再配置、役割と責任の再配線</li>
+<li>必須条件：移譲先（誰に渡すか）／運用手順／ログ化（Intesia）／ドリフト監査</li>
+</ul>
+</li>
+</ol>
+<blockquote>
+<p>設計意図は「正しいか」ではなく「何のためか」である。
+意図が確定すると、補章E（部品）と補章D（DSLテンプレ）は、選定と監査条件を伴って初めて安全に接続される。</p>
+</blockquote>
+<blockquote>
+<p>悪の設計プロトコルは、普遍的な正義を押し付けるためではなく、
+<strong>多文化環境で衝突を制御し、文化的免疫を持続的に更新するための「動的設計図」</strong> である。
+そのためには、意図の透明性と監査可能性、そして文化的多元性を同時に維持する構造が不可欠である。</p>
+</blockquote>
+<h3 id="s9-7" tabindex="-1">9.7 「Designed Evil（設計された悪）のリスクと条件」</h3>
+<p><strong>HID-C19（リスク制約）</strong>：Designed Evilが権力装置へ堕ちる条件を明示し制限する
+<strong>移譲状態</strong>：移譲可能（制約）</p>
+<p>「設計された悪」という概念は、現代社会において二重のリスクを孕んでいる。</p>
+<ol>
+<li>
+<p><strong>善の補強に堕すリスク</strong></p>
+<ul>
+<li>「これは悪だ」と宣言するにとどまる場合、結局は「善が勝利した」という物語に回収される。</li>
+<li>このとき悪は単なる対照物として消費され、免疫やカタルシスとしての機能を果たさなくなる。</li>
+</ul>
+</li>
+<li>
+<p><strong>乱用を誘発するリスク</strong></p>
+<ul>
+<li>悪が形式化・制度化されることで「これはデザインに過ぎない」「実行しても問題ない」という免罪符として利用される可能性がある。</li>
+<li>特にSNSやメタバースのような環境では、「演じられる悪」が承認欲求や利益構造によって増幅され、実害を伴うリスクが高まる。</li>
+</ul>
+</li>
+</ol>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　9.7節</strong><b>笑ったあと、誰が困るか</b><p>祭りで演じる「厳しすぎる司書」は、架空の役です。本人が望む範囲で演じ、途中で止められ、次の祭りの前に内容を見直します。実名で誰かをからかう動画を残せば、舞台を降りても被害は続きます。「演出だった」と言って済ませられるかが、この節の問いです。</p>
+</aside>
+<h4 id="line-1759" tabindex="-1">悪のデザインが成立するための三条件</h4>
+<p><strong>HID-C19（成立条件（再掲））</strong>：Designed Evilが権力装置へ堕ちないための条件
+<strong>移譲状態</strong>：移譲可能（制約）</p>
+<ul>
+<li><strong>祝祭性</strong>：犠牲を伴わず、共同体的なカタルシスとして悪を消費できる場であること。</li>
+<li><strong>制御性</strong>：悪が共同体の規範を逸脱し、暴走しないための境界が設けられていること。</li>
+<li><strong>循環性</strong>：悪が一度の消費で終わるのではなく、定期的・儀礼的に再生成される仕組みを持つこと。</li>
+</ul>
+<p>この条件が満たされない場合、「設計された悪」は単なる権力装置か娯楽装置に堕し、その社会的機能を失う。
+逆に言えば、制度化と祝祭性・循環性の結合こそが、悪を社会的免疫として機能させる鍵である。</p>
+<h3 id="s9-8" tabindex="-1">9.8 Intesia DSLの文化適応強化</h3>
+<p><strong>HID-C20（DSL適応）</strong>：文化差をDSLへ写像し、誤読・侵入を減らす
+<strong>移譲状態</strong>：移譲可能（適応）</p>
+<p><strong>目的</strong>：文化的相対性に耐えられるDSL仕様へ</p>
+<h4 id="line-1782" tabindex="-1">1. DSL構造への拡張</h4>
+<p><strong>HID-C19（成立条件（細目））</strong>：条件を運用・記述・付録へ接続する
+<strong>移譲状態</strong>：移譲可能（制約）</p>
+<p>既存のIntesia DSL構造に、文化的特性と曖昧性の管理機能を追加する。</p>
+<pre tabindex="0" class="literal"><code class="language-yaml">CultureMode: Japan | Islamic | LatinAmerica | African | GlobalHybrid
+Ambiguity: High | Medium | Low
+AmbiguityNotes: &gt;-
+  設計時に意図的に残す不確定要素や象徴性の説明。
+</code></pre>
+<ul>
+<li><strong>CultureMode</strong>：主要な文化圏タイプ、または複合モードを選択。</li>
+<li><strong>Ambiguity</strong>：意図や手法に含まれる曖昧性の許容度を明示。</li>
+<li><strong>AmbiguityNotes</strong>：意図的に残す象徴的要素や不確定性の説明。</li>
+</ul>
+<h4 id="line-1800" tabindex="-1">2. 運用意義</h4>
+<p><strong>HID-C19（成立条件（細目））</strong>：条件を運用・記述・付録へ接続する
+<strong>移譲状態</strong>：移譲可能（制約）</p>
+<ul>
+<li>文化ごとの倫理観・合意形成のスタイルを仕様に組み込むことで、設計の移植性を確保。</li>
+<li>曖昧性をパラメータ化することで、「意図的な不確定性」を消去しないまま形式記述可能にする。</li>
+</ul>
+<h3 id="s9-9" tabindex="-1">9.9 悪の設計プロセス図と適用リンク</h3>
+<p><strong>HID-C21（プロセス可視化）</strong>：設計→監査→更新の循環を図式化する
+<strong>移譲状態</strong>：移譲可能（可視化）</p>
+<p>本書を通して示してきた善悪衝突事例、文化的免疫モデル、Intesia DSLテンプレートは、すべて以下の設計プロセスに沿って相互参照が可能である。</p>
+<figure class="reading-flow-figure diagram original" id="original-3" tabindex="-1">
+<figcaption><span>原図を再構成　／　9.9節</span><b>価値を調べ、意図を記し、運用を見直す</b></figcaption>
+<div class="chain"><a class="station" data-reading-role="key" href="#chapter-1"><b>価値構造分析</b><span>第1章・第7章各事例</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="column" href="#chapter-8"><b>文化免疫評価</b><span>第8章</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="example" href="#chapter-9"><b>設計意図設定</b><span>第9章 設計意図</span></a></div><div class="continue" role="img" aria-label="最後の項目から次の段の先頭へ"><i></i></div><div class="chain"><a class="station" data-reading-role="key" href="#appendix-e"><b>悪の要素選定</b><span>補章E 部品カタログ</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="column" href="#appendix-d"><b>実装形式化</b><span>補章D テンプレート集</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="example" href="#s9-4"><b>運用・監査</b><span>DriftGuard仕様・第9.4〜</span></a></div><div class="relation directed"><a class="station" data-reading-role="key" href="#s9-4"><b>運用・監査</b><span>DriftGuard仕様・第9.4〜</span></a><span class="tie">最初の分析へ戻る</span><a class="station" data-reading-role="column" href="#chapter-1"><b>価値構造分析</b><span>第1章・第7章各事例</span></a></div>
+<p class="guide support"><b>読み方</b>　監査で当初と違う影響が見つかったら、どの価値が衝突していたかまで戻って考えます。第1章と第7章を参照する項目からは第1章に移動します。</p>
+<details class="source-code"><summary>原図の記述を見る（Mermaid）</summary><pre><code>flowchart TB
+    A[価値構造分析&lt;br&gt;第1章・第7章各事例]:::fm --&gt; B[文化免疫評価&lt;br&gt;第8章]:::fm
+    B --&gt; C[設計意図設定&lt;br&gt;第9章 設計意図]:::fm
+    C --&gt; D[悪の要素選定&lt;br&gt;補章E 部品カタログ]:::fm
+    D --&gt; E[実装形式化&lt;br&gt;補章D テンプレート集]:::fm
+    E --&gt; F[運用・監査&lt;br&gt;DriftGuard仕様・第9.4〜]:::fm
+    F --&gt; A
+
+    %% --- Classes ---
+　　classDef fm fill:#DBEAFE,stroke:#1D4ED8,color:#111,font-weight:bold;
+</code></pre></details>
+</figure>
+<ul>
+<li><strong>価値構造分析</strong> → 歴史的生成（0.5節）、文化・事例比較（第7章）</li>
+<li><strong>文化免疫評価</strong> → 多文化的免疫モデル（第8章）</li>
+<li><strong>設計意図設定</strong> → 防御的・攻撃的・創造的悪（第9章）</li>
+<li><strong>悪の要素選定</strong> → 部品カタログ（補章E）</li>
+<li><strong>実装形式化</strong> → Intesia DSLテンプレート（補章D）</li>
+<li><strong>運用・監査</strong> → プロトコル運用とドリフト検知（第9.4〜）</li>
+</ul>
+<h4 id="s9-9-1" tabindex="-1">9.9.1 章末：この図の使い方（運用の“順路”化）</h4>
+<p>本節のプロセス図は、思想の説明図というよりも、<strong>実務の反復手順（運用の順路）</strong> である。
+「善悪の議論」を再燃させるための図ではなく、衝突が起きたときに <strong>“何を先に確かめ、どこに落とし、どう監査して戻すか”</strong> を機械的に辿るための図である。</p>
+<p>特に重要なのは、この順路が <strong>一方向の正義執行ではなく、可逆性を前提とした循環</strong> として閉じている点だ。
+制度・現場・儀礼のどこに介入しても、<strong>意図ログ（記述）と監査（DriftGuard）</strong> を通して、再び分析へ戻り、更新できる形にしておく。
+この「戻れる設計」がない限り、“正しさ”は恒久化し、やがて悪へ反転する。</p>
+<h5 id="line-1847" tabindex="-1">最小チェックリスト（運用者用）</h5>
+<ul>
+<li><strong>価値構造は分解されているか</strong>（誰のどの善×どの善か）</li>
+<li><strong>可逆条件は明文化されているか</strong>（期限／撤回条件／終了儀礼）</li>
+<li><strong>翻訳者は置かれているか</strong>（第三者の説明責任）</li>
+<li><strong>象徴の再配置があるか</strong>（物語・銘板・儀礼で“怒りの置き場所”を作る）</li>
+<li><strong>意図ログと監査周期があるか</strong>（後から逸脱を検出できるか）</li>
+</ul>
+<blockquote>
+<p>次節 9.10 は、ここまでの「防御→設計→運用」の循環を、最短距離で参照できる総括図解として提示する。
+さらに 9.11 は運用カタログ、9.12 は完全シナリオとして、現場適用に直結する。</p>
+</blockquote>
+<h4 id="s9-9-2" tabindex="-1">9.9.2 章末：適用リンク（目的別ショートカット）</h4>
+<p>この章末は「どこを読めば、何ができるか」を最短で引ける索引である。
+プロセス図を“順路”として回す際、迷ったらここに戻る。</p>
+<h5 id="line-1865" tabindex="-1">目的別ショートカット（何をしたいか → どこへ行くか）</h5>
+<ul>
+<li><strong>いま起きている衝突を、善悪の言葉ではなく“価値構造”として分解したい</strong>
+<ul>
+<li>→ 0.5節（歴史的生成）／第7章（事例比較）／補章C（事例の圧縮カタログ）</li>
+</ul>
+</li>
+<li><strong>文化圏ごとに、衝突が“炎上”か“免疫反応”かを見分けたい</strong>
+<ul>
+<li>→ 第8章（文化的免疫モデル）</li>
+</ul>
+</li>
+<li><strong>今回の介入は「防御・攻撃・創造」のどれとして設計すべきか決めたい</strong>
+<ul>
+<li>→ 第9.6節F（設計意図：防御的・攻撃的・創造的悪）</li>
+</ul>
+</li>
+<li><strong>使う“悪の部品”を選定したい（制度／実務／儀礼のどこを弄るか）</strong>
+<ul>
+<li>→ 補章E（部品カタログ）＋（必要なら）第9.4〜（設計条件と制約）</li>
+</ul>
+</li>
+<li><strong>設計を Intesia DSL に落として、共有・監査可能にしたい</strong>
+<ul>
+<li>→ 補章D（テンプレート集）</li>
+</ul>
+</li>
+<li><strong>運用で逸脱させない（恒久化・片面運用化・正義の固定化を防ぐ）</strong>
+<ul>
+<li>→ DriftGuard仕様／第9.4〜（可逆性・監査周期・意図ログ）</li>
+</ul>
+</li>
+<li><strong>“完全な適用例”が欲しい（そのまま現場に持っていきたい）</strong>
+<ul>
+<li>→ 第9.12（運用シナリオ集）</li>
+</ul>
+</li>
+</ul>
+<h5 id="line-1882" tabindex="-1">役割別の読み方（誰が使うか）</h5>
+<ul>
+<li><strong>設計者（制度設計・プロダクト設計）</strong>
+<ul>
+<li>第8章 → 第9.6 → 補章E → 補章D の順で「仕様化」まで行く</li>
+</ul>
+</li>
+<li><strong>運用者（現場責任者・コミュニティ運営）</strong>
+<ul>
+<li>第7章/補章C → 第8章 → 第9.4〜9.6 → 第9.12 で「手順化」まで行く</li>
+</ul>
+</li>
+<li><strong>監査者（レビュー・第三者委員会・内部統制）</strong>
+<ul>
+<li>第9.4〜9.6（可逆性・意図ログ）→ DriftGuard → 第9.11（圧縮版パターン）で「チェック項目化」する</li>
+</ul>
+</li>
+</ul>
+<h5 id="line-1891" tabindex="-1">章末：このプロセスで必ず残す“成果物”（ログとして残すもの）</h5>
+<ul>
+<li>価値構造メモ（誰のどの善×どの善か、何が地雷か）</li>
+<li>可逆性条件（期限・撤回条件・終了儀礼・見直し窓）</li>
+<li>翻訳者の説明文（第三者の言葉／掲示文／FAQ）</li>
+<li>象徴の再配置（置き場所：儀礼・銘板・物語・式次第）</li>
+<li>Intesia DSL（最終仕様）＋ DriftGuard 監査スケジュール（周期・KPI）</li>
+</ul>
+<blockquote>
+<p>次節 9.10 は、ここまでの「防御→設計→運用」の循環を、最短距離で参照できる総括図解として提示する。</p>
+</blockquote>
+<h3 id="s9-10" tabindex="-1">9.10 総括図解──防御・設計・運用の関係</h3>
+<p><strong>HID-C22（総括図解）</strong>：防御・設計・運用の関係を最短で参照できる形に圧縮する
+<strong>移譲状態</strong>：移譲可能</p>
+<p>本書で提示した「文化的免疫モデル」と「悪の設計プロトコル」は、相互に独立した概念ではなく、<strong>悪を制御可能な形で社会に組み込むための連続的プロセス</strong>である。
+その全体像を以下に示す。</p>
+<h4 id="line-1913" tabindex="-1"><strong>テキスト説明</strong></h4>
+<ol>
+<li>
+<p><strong>防御（免疫）フェーズ</strong></p>
+<ul>
+<li>文化的免疫モデルに基づき、既存制度の「悪」化リスクを検知・遮断。</li>
+<li>価値観衝突の初期段階での被害軽減が目的。</li>
+</ul>
+</li>
+<li>
+<p><strong>設計フェーズ</strong></p>
+<ul>
+<li>免疫フェーズで得られた知見を基盤に、文化相対性を内包した制度設計を行う。</li>
+<li>善悪の境界可塑性を前提とし、悪を排除せず制御可能な構造を組み込む。</li>
+</ul>
+</li>
+<li>
+<p><strong>運用フェーズ</strong></p>
+<ul>
+<li>設計段階の意図を保持しつつ、DriftGuardやIntesia DSLによる意図監査で継続的管理。</li>
+<li>必要に応じて制度のアップデートと再設計を繰り返す。</li>
+</ul>
+</li>
+</ol>
+<h4 id="line-1932" tabindex="-1"><strong>Mermaidフローチャート</strong></h4>
+<figure class="reading-flow-figure diagram original" id="original-4" tabindex="-1">
+<figcaption><span>原図を再構成　／　9.10節</span><b>防御・設計・運用の循環</b></figcaption>
+<div class="chain"><a class="station" data-reading-role="key" href="#chapter-8"><b>防御フェーズ</b><span>文化的免疫モデル</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="column" href="#s9-6"><b>設計フェーズ</b><span>悪の設計プロトコル</span></a><span class="shaft" aria-hidden="true"></span><a class="station" data-reading-role="example" href="#s9-9"><b>運用フェーズ</b><span>意図監査・制度運用</span></a></div><div class="relation directed"><a class="station" data-reading-role="key" href="#s9-9"><b>運用フェーズ</b><span>意図監査・制度運用</span></a><span class="tie">防御を見直す</span><a class="station" data-reading-role="column" href="#chapter-8"><b>防御フェーズ</b><span>文化的免疫モデル</span></a></div>
+<p class="guide support"><b>読み方</b>　矢印を一周すると、運用中の気づきで防御のあり方を見直せます。本文では、途中で引き返せることも条件に挙げています。</p>
+<details class="source-code"><summary>原図の記述を見る（Mermaid）</summary><pre><code>flowchart LR
+    A[防御フェーズ&lt;br&gt;文化的免疫モデル]:::defense --&gt; B[設計フェーズ&lt;br&gt;悪の設計プロトコル]:::design
+    B --&gt; C[運用フェーズ&lt;br&gt;意図監査・制度運用]:::operation
+    C --&gt; A
+
+    classDef defense fill:#8ecae6,stroke:#023047,color:#000;
+    classDef design fill:#ffb703,stroke:#fb8500,color:#000;
+    classDef operation fill:#90be6d,stroke:#2a9d8f,color:#000;
+</code></pre></details>
+</figure>
+<h4 id="line-1947" tabindex="-1"><strong>補足</strong></h4>
+<ul>
+<li>この循環構造は、一方向ではなく<strong>可逆性</strong>を前提とする。</li>
+<li>文化的免疫モデルは「防御的役割」に留まらず、設計段階の判断材料にもなる。</li>
+<li>設計フェーズで導入した制度や価値観は、運用段階での監査を経て再び防御フェーズへと還元される。</li>
+</ul>
+<h3 id="s9-11" tabindex="-1">9.11 善悪衝突事例集（運用カタログ・ダイジェスト）</h3>
+<p><strong>HID-C23（運用カタログ）</strong>：衝突を類型化し、介入の初手を提供する
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<blockquote>
+<p>目的：現場がすぐ使える「発火点 → 介入 → 評価」の型を提示する。
+方法：第8章の免疫モデル（時間・空間・象徴化・翻訳）と、第9章の多層型プロトコル（制度／実務／儀礼）を、具体事例にマッピング。</p>
+</blockquote>
+<h4 id="s9-11-1" tabindex="-1">9.11.1 事例スナップ</h4>
+<p><strong>HID-C23（運用カタログ（内訳））</strong>：事例を圧縮して参照可能にする
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<ol>
+<li>日本｜<strong>喧嘩祭り × 公共安全</strong></li>
+</ol>
+<ul>
+<li>発火点：暴力的要素・負傷リスク</li>
+<li>介入：時間的分離（安全講入→本儀→鎮魂）、実務レベルの危険域封鎖、象徴化（勝敗物語で昇華）</li>
+<li>結果：負傷率↓／参加満足度↑／クレーム↓</li>
+<li>成功要因：危険行為を“消す”のでなく<strong>囲い込む</strong>設計</li>
+</ul>
+<ol start="2">
+<li>日本｜<strong>伝統的神事の参加制限 × 現代の平等観</strong></li>
+</ol>
+<ul>
+<li>発火点：役割制限への批判</li>
+<li>介入：空間分離（主儀・副儀の二層化）、翻訳者設置（由来の物語化）、代替儀礼の公式承認</li>
+<li>結果：抗議減／観光・寄付額維持</li>
+<li>成功要因：<strong>主儀の本質を保持しつつ周縁を設計</strong></li>
+</ul>
+<ol start="3">
+<li>日本｜<strong>防疫措置 × 個人自由</strong></li>
+</ol>
+<ul>
+<li>発火点：行動制限・マスク・行事中止</li>
+<li>介入：時間的限界（期限条項）、儀礼レベルの代替行事（オンライン／縮小）、制度レベルの<strong>撤回条件</strong>を明記</li>
+<li>結果：順守率↑／反発の局所化</li>
+<li>成功要因：<strong>可逆性</strong>と<strong>終了儀礼</strong>の明文化</li>
+</ul>
+<ol start="4">
+<li>欧米｜<strong>ヘイト発言と表現の自由（大学キャンパス）</strong></li>
+</ol>
+<ul>
+<li>発火点：講演招致・抗議衝突</li>
+<li>介入：空間分離（会場ゾーニング）、時間分離（反対派の対抗イベント枠）、翻訳者（モデレーター）</li>
+<li>結果：中止回避／暴力事故ゼロ</li>
+<li>成功要因：<strong>time/place/manner</strong>原則の透明運用</li>
+</ul>
+<ol start="5">
+<li>欧米｜<strong>歴史像・記念碑の撤去是非</strong></li>
+</ol>
+<ul>
+<li>発火点：過去加害の顕彰と被害者感情</li>
+<li>介入：象徴化（解説銘板で「物語の再配列」）、空間分離（移設・保存庫化）、儀礼（追悼式）</li>
+<li>結果：恒常衝突の沈静化／教育効果↑</li>
+<li>成功要因：<strong>撤去vs維持の二項対立を脱却</strong>し再文脈化</li>
+</ul>
+<ol start="6">
+<li>南アジア｜<strong>宗教行列の動線 × 他宗区域</strong></li>
+</ol>
+<ul>
+<li>発火点：通行路・音量・時刻</li>
+<li>介入：時間分離（巡行時刻帯の交換）、空間分離（緩衝路・静粛区）、翻訳者（宗教評議会）</li>
+<li>結果：雑踏事故・衝突激減</li>
+<li>成功要因：<strong>儀礼の核</strong>を守りつつ周辺条件で調停</li>
+</ul>
+<ol start="7">
+<li>イスラム圏｜<strong>信仰的禁忌 × 観光・表現</strong></li>
+</ol>
+<ul>
+<li>発火点：冒涜と受け止められる展示・行為</li>
+<li>介入：空間分離（表示・年齢制限・所定区域のみ）、翻訳者（宗教権威コメント）、象徴化（説明文で敬意表明）</li>
+<li>結果：継続開催／抗議縮小</li>
+<li>成功要因：<strong>敬意の形式を制度化</strong>（表示・作法）</li>
+</ul>
+<ol start="8">
+<li>グローバル｜<strong>SNSモデレーション：安全 × 表現</strong></li>
+</ol>
+<ul>
+<li>発火点：有害コンテンツ／過剰削除</li>
+<li>介入：制度（透明基準・異議申立）、実務（警告→一時凍結→恒久措置の段階制）、儀礼（透明レポート公表）</li>
+<li>結果：誤検知率↓／利用者信頼↑</li>
+<li>成功要因：<strong>意図ログ</strong>と監査サイクル運用</li>
+</ul>
+<h4 id="s9-11-2" tabindex="-1">9.11.2 比較表（発火点／介入／結果）</h4>
+<p><strong>HID-C23（運用カタログ（内訳））</strong>：事例を圧縮して参照可能にする
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<table>
+<thead>
+<tr>
+<th scope="col">#</th>
+<th scope="col">文化圏/領域</th>
+<th scope="col">典型の発火点</th>
+<th scope="col">主介入メカニズム</th>
+<th scope="col">補助手段</th>
+<th scope="col">主要KPI</th>
+<th scope="col">主な失敗リスク</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">1</th>
+<td data-label="文化圏/領域">日本/祭礼安全</td>
+<td data-label="典型の発火点">負傷・警察介入</td>
+<td data-label="主介入メカニズム">時間分離・危険域封鎖</td>
+<td data-label="補助手段">医療待機/保険</td>
+<td data-label="主要KPI">負傷率・満足度</td>
+<td data-label="主な失敗リスク">形骸化/スリル喪失反発</td>
+</tr>
+<tr>
+<th scope="row">2</th>
+<td data-label="文化圏/領域">日本/神事と平等</td>
+<td data-label="典型の発火点">参加制限批判</td>
+<td data-label="主介入メカニズム">空間分離・代替儀礼</td>
+<td data-label="補助手段">物語翻訳</td>
+<td data-label="主要KPI">苦情・寄付額</td>
+<td data-label="主な失敗リスク">本質希釈/象徴の断絶</td>
+</tr>
+<tr>
+<th scope="row">3</th>
+<td data-label="文化圏/領域">日本/防疫</td>
+<td data-label="典型の発火点">自由制限</td>
+<td data-label="主介入メカニズム">期限条項・代替行事</td>
+<td data-label="補助手段">終了儀礼</td>
+<td data-label="主要KPI">順守率・反発件数</td>
+<td data-label="主な失敗リスク">恒久化/恣意運用</td>
+</tr>
+<tr>
+<th scope="row">4</th>
+<td data-label="文化圏/領域">欧米/大学</td>
+<td data-label="典型の発火点">講演招致</td>
+<td data-label="主介入メカニズム">time/place/manner</td>
+<td data-label="補助手段">中立モデレート</td>
+<td data-label="主要KPI">事故ゼロ・出席率</td>
+<td data-label="主な失敗リスク">片側優遇印象</td>
+</tr>
+<tr>
+<th scope="row">5</th>
+<td data-label="文化圏/領域">欧米/記念碑</td>
+<td data-label="典型の発火点">被害感情</td>
+<td data-label="主介入メカニズム">再文脈化・移設</td>
+<td data-label="補助手段">追悼儀礼</td>
+<td data-label="主要KPI">抗議件数・認知</td>
+<td data-label="主な失敗リスク">歴史消去批判</td>
+</tr>
+<tr>
+<th scope="row">6</th>
+<td data-label="文化圏/領域">南アジア/行列</td>
+<td data-label="典型の発火点">動線衝突</td>
+<td data-label="主介入メカニズム">時間・空間分離</td>
+<td data-label="補助手段">宗教評議会</td>
+<td data-label="主要KPI">事故・衝突有無</td>
+<td data-label="主な失敗リスク">合意破りの前例</td>
+</tr>
+<tr>
+<th scope="row">7</th>
+<td data-label="文化圏/領域">イスラム圏/禁忌</td>
+<td data-label="典型の発火点">冒涜認識</td>
+<td data-label="主介入メカニズム">所定区域・表示</td>
+<td data-label="補助手段">権威コメント</td>
+<td data-label="主要KPI">苦情/来場率</td>
+<td data-label="主な失敗リスク">表現の萎縮</td>
+</tr>
+<tr>
+<th scope="row">8</th>
+<td data-label="文化圏/領域">グローバル/プラットフォーム</td>
+<td data-label="典型の発火点">有害/過剰削除</td>
+<td data-label="主介入メカニズム">透明規約・段階制</td>
+<td data-label="補助手段">監査レポート</td>
+<td data-label="主要KPI">誤検知率/異議救済率</td>
+<td data-label="主な失敗リスク">“検閲”印象</td>
+</tr>
+</tbody>
+</table>
+<h4 id="s9-11-3" tabindex="-1">9.11.3 成功・失敗パターン（圧縮版）</h4>
+<p><strong>HID-C23（運用カタログ（内訳））</strong>：事例を圧縮して参照可能にする
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<ul>
+<li>成功共通：①<strong>可逆性</strong>（期限・撤回条件）②<strong>翻訳者</strong>（第三者）③<strong>象徴の再配置</strong>（物語・銘板）④<strong>意図ログ</strong>（記述と監査）</li>
+<li>失敗共通：①<strong>二項対立の固定</strong>（撤去か維持か等）②<strong>恒久化</strong>（一時措置の常在化）③<strong>本質の破壊</strong>（儀礼の核を消す）④<strong>片面運用</strong>（公平に見えない）</li>
+</ul>
+<h3 id="s9-12" tabindex="-1">9.12 運用シナリオ集</h3>
+<p><strong>HID-C24（シナリオ集）</strong>：典型衝突をシナリオとして反復可能にする
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<blockquote>
+<p>本節では、悪の設計プロトコルを実務で適用するための完全なシナリオを提示する。各シナリオは、<strong>善悪衝突の発火点 → 介入プロセス → 悪の設計 → 結果</strong>の順で記述し、補章D（DSLテンプレ）および補章E（事例分析）と相互参照できる。</p>
+</blockquote>
+<h4 id="s9-12-1" tabindex="-1">9.12.1 日本事例：地域祭礼の暴走抑制</h4>
+<p><strong>HID-C24（シナリオ（代表例））</strong>：代表的衝突を運用シナリオへ落とす
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<p><strong>概要</strong>：地域の伝統的祭礼が、排他的メンバー構造と政治利用によって対立を生む。
+<strong>目的</strong>：排他性を緩和し、文化資源として存続させる。</p>
+<p><strong>Intesia DSL記述（補章Dテンプレ参照）</strong></p>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: 地域祭礼を安全かつ包摂的に継続させる
+  Context:
+    Who: 地域自治会・外部有識者
+    What: 祭礼の安全かつ包摂的な継続
+    Why: 地域結束維持と文化保護
+    Where: ○○県△△市
+    When: 来年度祭礼準備期〜本番
+    How:
+      - 参加資格の拡大（地域外含む）
+      - 資金の透明化
+      - 中立的運営委員会設置
+  ConflictTrigger: 排他的人員選抜と政治利用
+  InterventionProcess:
+    - 関係者ヒアリング
+    - 代替儀礼の提案
+    - 運営ルール策定
+  DesignedEvil:
+    - 「形式的排除権」を保持するが行使基準を厳格化
+    - 競争心を維持する象徴的「役職争奪戦」を年1回に限定
+  Result:
+    - 対立減少、外部参加者増加
+    - 政治的影響力の低下
+  Links:
+    - AppendixD: Template-03
+    - AppendixE: Case-JP-05
+</code></pre>
+<h4 id="s9-12-2" tabindex="-1">9.12.2 西洋事例：SNS上の正義キャンセル運動の制御</h4>
+<p><strong>HID-C24（シナリオ（代表例））</strong>：代表的衝突を運用シナリオへ落とす
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<p><strong>概要</strong>：オンラインコミュニティでの「キャンセル文化」が意図せぬ二次被害を拡大。
+<strong>目的</strong>：批判の正当性を維持しつつ、暴走を防ぐ。</p>
+<p><strong>Intesia DSL記述</strong></p>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: 国際SNSフォーラムにおける公正な批判環境を維持する
+  Context:
+    Who: コミュニティ運営チーム
+    What: 公正な批判環境の維持
+    Why: 信頼性ある議論空間の保全
+    Where: 国際SNSフォーラム
+    When: 問題発覚時〜対応完了
+    How:
+      - 発言検証プロセス導入
+      - 時間遅延フィルター（冷却期間）適用
+      - 匿名投票による処分決定
+  ConflictTrigger: 拡散による過剰非難
+  InterventionProcess:
+    - 発言の一次情報確認
+    - 冷却期間を設けた討議
+    - 処分決定の匿名化
+  DesignedEvil:
+    - 情報発信制限の「封鎖期間」を意図的に設計
+    - 緊急事案では一時的検閲を実施
+  Result:
+    - 誤情報拡散減少
+    - 表現の自由とのバランス維持
+  Links:
+    - AppendixD: Template-07
+    - AppendixE: Case-US-12
+</code></pre>
+<h4 id="s9-12-3" tabindex="-1">9.12.3 多文化事例：国際NGOの現地介入における文化衝突</h4>
+<p><strong>HID-C24（シナリオ（代表例））</strong>：代表的衝突を運用シナリオへ落とす
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<p><strong>概要</strong>：国際援助プロジェクトが現地文化と衝突し、受け入れ拒否が発生。
+<strong>目的</strong>：援助効果を維持しつつ文化的自律性を尊重。</p>
+<p><strong>Intesia DSL記述</strong></p>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: アフリカ農村地域において現地文化を尊重した持続可能な支援関係を再設計する
+  Context:
+    Who: 国際NGOチーム＋現地指導者
+    What: 現地文化を尊重した支援の再設計
+    Why: 持続可能な援助関係の構築
+    Where: アフリカ某国農村地域
+    When: プロジェクト開始半年後〜再交渉終了
+    How:
+      - 現地文化調査チーム設置
+      - 伝統儀式との統合的支援設計
+      - 双方向モニタリング制度
+  ConflictTrigger: 援助物資配布ルールと現地慣習の不一致
+  InterventionProcess:
+    - 双方代表による協議
+    - 文化的象徴を盛り込んだ新配布ルール策定
+  DesignedEvil:
+    - 援助アクセスに儀式参加義務を設定（文化的同調圧力）
+    - 資源配分に「象徴的順位制」を導入
+  Result:
+    - 現地受容度向上
+    - 援助継続率改善
+  Links:
+    - AppendixD: Template-11
+    - AppendixE: Case-MULTI-03
+</code></pre>
+<h3 id="s9-13" tabindex="-1">9.13 「悪の設計の核心」</h3>
+<p><strong>HID-C25（核心宣言）</strong>：本書の結論を“運用原理”として確定する
+<strong>移譲状態</strong>：移譲可能（宣言）</p>
+<p>本書を通じて示されてきた「悪の設計」の核心は、
+悪を禁止や宣言にとどめるのでもなく、無制限に解き放つのでもなく、</p>
+<p><strong>祝祭的・儀礼的な回路に組み込むことで初めて社会的機能を持つ</strong>
+という点にある。</p>
+<p>「Designed Evil」は、善悪二元論を補強する道具でも、免罪符でもない。
+それは共同体が自らを維持するための<strong>循環する仕掛け</strong>としてデザインされるべきものである。</p>
+</section>
+<section id="finale" data-reading-chapter data-short="終章　照応性の設計へ" tabindex="-1">
+<h2><span>終章</span>照応性の設計へ ―― 善悪の境界を超えて</h2>
+<details class="chapter-nav"><summary>終章の節を選ぶ</summary><nav aria-label="終章の節"><a href="#line-2208">意図照応の再設計とは何か</a>
+<a href="#line-2220">人類の文化的選択肢としての照応設計</a>
+<a href="#line-2233">設計者たちへ：倫理は言語であり、設計である</a></nav></details>
+<blockquote>
+<p>善と悪は固定された対義語ではない。
+それらは意図の照応関係においてのみ、その意味を持つ。</p>
+</blockquote>
+<p>我々が本書を通じて明らかにしてきたのは、「善」と「悪」の固定的定義ではない。それはむしろ、<strong>制度・文化・設計・言説の中に構造的に埋め込まれる意図の照応関係</strong>である。</p>
+<p>悪を再構成するという挑戦は、善に対する対抗や破壊ではない。
+それは、善が<strong>見えなくしてしまった構造や力学</strong>を再び浮かび上がらせ、意図の接続構造――照応性（correspondence）――を設計し直すための営為である。</p>
+<h3 id="line-2208" tabindex="-1">意図照応の再設計とは何か</h3>
+<p>Intesia的な観点からすれば、「悪の設計」とは以下のように再定義できる：</p>
+<ul>
+<li><strong>善に見える構造を支える不可視の意図を、倫理的に照らし出す設計</strong></li>
+<li><strong>無意識に形成された「正義の自動装置」に対し、読解可能性を強制する構造</strong></li>
+<li><strong>人間の善性欲求が制度化されたとき、どこに誤謬が生まれうるかを事前に評価可能にする設計</strong></li>
+</ul>
+<p>この照応構造は、単なる善悪の「どちら側に立つか」の問題を超えて、<strong>意図同士が整合・共鳴するための設計空間の生成</strong>へとつながる。</p>
+<h3 id="line-2220" tabindex="-1">人類の文化的選択肢としての照応設計</h3>
+<p>本書は、あくまで「日本文化という文脈における善悪再構成モデル」の試みである。
+それは、世界各地で進行している善悪の標準化（価値の単一化）に対して、「もうひとつの意図照応モデル」が存在しうるという文化的証明でもある。</p>
+<p>この照応性の設計によって、我々は以下のような未来的地平に進む：</p>
+<ul>
+<li>自己免疫としての道徳構造を文化に内蔵すること</li>
+<li>他者にとっての異物を「排除」ではなく「照応」によって接続すること</li>
+<li>記述されるべき悪の設計を通じて、読解可能な倫理を保持すること</li>
+</ul>
+<h3 id="line-2233" tabindex="-1">設計者たちへ：倫理は言語であり、設計である</h3>
+<p>最後に我々は設計者に向けて、こう問いかけたい。</p>
+<blockquote>
+<p>あなたが記述するその意図は、
+他者の意図と照応していますか？</p>
+</blockquote>
+<p>言葉の構造が暴力を秘めるように、設計の構造もまた暴力を秘める。
+それを避けるために必要なのは、「善人であること」ではない。
+<strong>照応的に設計された倫理構造</strong>である。</p>
+<h4 id="line-2244" tabindex="-1">ISTへの導線：運用の倫理から、意図時空の力学へ</h4>
+<p>本書が扱ってきたのは、善悪を「断罪する」ことではなく、<strong>善悪が入れ替わりながら共同体を駆動してしまう“運用構造”</strong> である。
+ゆえに本書は、倫理の正しさを裁定する書ではなく、<strong>倫理が“装置として作動してしまう現象”を記述し、設計し直すための書</strong>である。</p>
+<p>しかし、ここで一つだけ残る問いがある。</p>
+<blockquote>
+<p>なぜ意図は、消えずに残るのか。
+なぜ差分は、抹消されずに持続するのか。
+そして、なぜそれが「文明更新」や「破壊」の張力になりうるのか。</p>
+</blockquote>
+<p>本書で扱った「完全悪──未来差分の抹消」は、運用上の極限としては定義できる。だがその成立条件は、運用層だけでは尽くせない。
+そこには、<strong>意図が“差分として生まれ、持続し、跳躍し、時間を貫く”ための力学</strong>が必要になる。</p>
+<p>この力学を与えるのが、<strong>IST（意図時空統合理論）</strong> である。</p>
+<ul>
+<li><strong>本書（悪の設計）</strong>：善悪の反転・制度化・儀礼化という「運用の書」</li>
+<li><strong>権意史・結節点</strong>：権威と意図の移譲、更新点の運用原理を扱う「此岸の書」</li>
+<li><strong>IST（意図の起源／意図時空）</strong>：意図を差分として定義し、非平衡として持続させる「力学の書」</li>
+<li><strong>Intesia／DriftGuard</strong>：その意図を記述し、監査し、再接続する「記述と監査の書」</li>
+</ul>
+<p>本書が閉じるのは、結論を終えたからではない。
+<strong>運用の限界まで降り切った地点から、力学の層へ接続するため</strong>である。</p>
+<p>ここに「小金枝篇――悪の設計」はいったん閉じられ、意図の力学へと接続される。
+だが、それは新たな設計の始まりであり、意図の連鎖の中で繰り返し再生成されるべきものである。このドキュメントは、善の欺瞞を暴き、その構造を解体するための悪の設計図である。しかし、この設計図は、特定の答えを示すものではない。むしろ、これを手に取ったあなた自身が、それぞれの場所でこの悪の部品を組み立て、善の新たな可能性を探るための出発点となることを意図している。さあ、新たな『悪の設計者』として、共にこのプロトコルを起動しよう。</p>
+</section>
+<section id="appendix-a" data-reading-chapter data-short="補章A　制度内部に潜む悪意" tabindex="-1">
+<h2><span>補章A</span>制度内部に潜む悪意の類型と設計的照射</h2>
+<details class="chapter-nav"><summary>補章Aの節を選ぶ</summary><nav aria-label="補章Aの節"><a href="#sA-1">A.1 制度的悪意の五類型</a>
+<a href="#sA-2">A.2 Intesiaによる記述可能性の指標</a>
+<a href="#sA-3">A.3 設計的対応の原則</a></nav></details>
+<blockquote>
+<p>「制度化された善」は悪意を排除するどころか、むしろ<strong>悪意を“構造的に匿う”</strong>。
+悪はもはや人物に属さず、<strong>Intentに宿る曖昧さと構造の不整合</strong>として現れる。</p>
+</blockquote>
+<p>本補章では、制度化された善の内部に潜む悪意のパターンを以下に分類し、それがどのように善の装いを持ちながら侵入し、拡張し、<strong>読解不能性＝非道徳性</strong>として現れるかを示す。</p>
+<h3 id="sA-1" tabindex="-1">A.1 制度的悪意の五類型</h3>
+<p><strong>HID-E22（制度悪意五類型）</strong>：制度内で起きる悪意をIntent構造として分類する
+<strong>移譲状態</strong>：移譲停止／移譲偽装の検出</p>
+<table>
+<thead>
+<tr>
+<th scope="col">類型</th>
+<th scope="col">概要</th>
+<th scope="col">構造的特徴</th>
+<th scope="col">DriftGuard的徴候</th>
+<th scope="col">設計的対処法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">① 偽装善型（PseudoGood）</th>
+<td data-label="概要">善を語るが意図とMetaIntentが乖離している</td>
+<td data-label="構造的特徴">Intent ⇄ MetaIntent のねじれ</td>
+<td data-label="DriftGuard的徴候"><code>meta_warning</code> 発生、意図の虚構化</td>
+<td data-label="設計的対処法">MetaIntentを開示し記述に必須化する</td>
+</tr>
+<tr>
+<th scope="row">② 投影型（Projection）</th>
+<td data-label="概要">敵に「悪」を投影することで自らを善とする</td>
+<td data-label="構造的特徴">他者Intentへの操作・分類強化</td>
+<td data-label="DriftGuard的徴候">Flow中に「敵」構造が現れすぎる</td>
+<td data-label="設計的対処法">「他者記述の透明性」制約を設ける</td>
+</tr>
+<tr>
+<th scope="row">③ 正義過剰型（JusticeOverflow）</th>
+<td data-label="概要">善意がエスカレートし暴力性を帯びる</td>
+<td data-label="構造的特徴">Flowが目的化し評価軸を逸脱</td>
+<td data-label="DriftGuard的徴候"><code>step_drift</code> 多発、Intentが肥大化</td>
+<td data-label="設計的対処法">Flow最終目的との整合性監査を導入</td>
+</tr>
+<tr>
+<th scope="row">④ 免責構造型（DiffusedIntent）</th>
+<td data-label="概要">意図責任が制度構造内で拡散・免責される</td>
+<td data-label="構造的特徴">Actorが匿名・抽象化され責任不在</td>
+<td data-label="DriftGuard的徴候">ActorがNullまたは曖昧</td>
+<td data-label="設計的対処法">Actor属性に具体性・署名性を強制</td>
+</tr>
+<tr>
+<th scope="row">⑤ 善的同調型（HerdedGood）</th>
+<td data-label="概要">善でありたいという欲望が自他を巻き込む</td>
+<td data-label="構造的特徴">群集化した善性で意図が拡張</td>
+<td data-label="DriftGuard的徴候"><code>intent_propagation</code>の波及的異常</td>
+<td data-label="設計的対処法">意図の固有性と同調率の制限設計</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sA-2" tabindex="-1">A.2 Intesiaによる記述可能性の指標</h3>
+<p><strong>HID-C26（記述指標）</strong>：記述可能性を指標化し、監査可能性へ落とす
+<strong>移譲状態</strong>：移譲可能（監査）</p>
+<p>Intesiaでは、これらの悪意構造を<strong>Intent記述のゆがみ</strong>として可視化・監査できる。以下は記述の兆候とその検出・抑制戦略の一例：</p>
+<table>
+<thead>
+<tr>
+<th scope="col">指標名</th>
+<th scope="col">対応類型</th>
+<th scope="col">説明</th>
+<th scope="col">Intesiaによる監査指標</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><code>meta_warning</code></th>
+<td data-label="対応類型">①</td>
+<td data-label="説明">IntentとMetaIntentが整合していない</td>
+<td data-label="Intesiaによる監査指標"><code>MetaIntentRef</code>との自動照合により検出</td>
+</tr>
+<tr>
+<th scope="row"><code>actor_null_or_diffused</code></th>
+<td data-label="対応類型">④</td>
+<td data-label="説明">Actorが曖昧または制度化によって責任不在</td>
+<td data-label="Intesiaによる監査指標"><code>Actor</code>フィールドの匿名率評価</td>
+</tr>
+<tr>
+<th scope="row"><code>flow_purpose_deviation</code></th>
+<td data-label="対応類型">③</td>
+<td data-label="説明">Flow目的が初期Intentと乖離している</td>
+<td data-label="Intesiaによる監査指標"><code>PurposeScore</code>による構造整合性チェック</td>
+</tr>
+<tr>
+<th scope="row"><code>intent_external_projection</code></th>
+<td data-label="対応類型">②</td>
+<td data-label="説明">他者Intentへの過剰な善悪分類</td>
+<td data-label="Intesiaによる監査指標"><code>IntentRelation</code>における非対称な評価パターンの検出</td>
+</tr>
+<tr>
+<th scope="row"><code>solidarity_propagation_drift</code></th>
+<td data-label="対応類型">⑤</td>
+<td data-label="説明">同調的善意のドリフト波及</td>
+<td data-label="Intesiaによる監査指標">Flow中Intentが共鳴的に複製される構造の可視化</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sA-3" tabindex="-1">A.3 設計的対応の原則</h3>
+<p><strong>HID-C27（対応原則）</strong>：類型ごとの介入原則を定型化する
+<strong>移譲状態</strong>：移譲可能</p>
+<p>悪意は「隠すこと」が目的ではなく、「読まれない構造に埋め込まれる」ことによって成立する。
+したがって、Intesia的に制度内の悪意に対応するためには、<strong>以下の設計原則</strong>が重要となる：</p>
+<ol>
+<li>
+<p><strong>IntentとMetaIntentの明示分離</strong>
+善のように見える行為でもMetaIntentが整合していなければ、それは欺瞞である。
+→ <code>MetaIntent</code>を強制的に全Intentへ対応付ける。</p>
+</li>
+<li>
+<p><strong>責任Actorの署名制</strong>
+Actorの匿名性は悪意を許容する。
+→ Intesiaの <code>Actor</code> は署名制または実行主体を要求する。</p>
+</li>
+<li>
+<p><strong>ドリフト監査の制度化（DriftGuard適用）</strong>
+Flow内の意図整合性ドリフト（<code>step_drift</code>）が連鎖する場合、<strong>善意の暴走</strong>の兆候とする。</p>
+</li>
+<li>
+<p><strong>意図同調性（Solidarity）の制限</strong>
+群集による善意伝播のドリフトは危険であるため、Intentの継承率と共鳴率を制限。</p>
+</li>
+<li>
+<p><strong>外部Intentへの操作制限</strong>
+「敵」や「異常者」への悪意の投影は、自己の意図不整合を隠蔽する技術である。
+→ 他者Intentを操作する記述には <code>EthicalOverride</code> を必要とする。</p>
+</li>
+</ol>
+</section>
+<section id="appendix-b" data-reading-chapter data-short="補章B　非干渉型平和と祝祭" tabindex="-1">
+<h2><span>補章B</span>非干渉型平和と祝祭――わかり合わない悪の知恵</h2>
+<details class="chapter-nav"><summary>補章Bの節を選ぶ</summary><nav aria-label="補章Bの節"><a href="#line-2344">はじめに</a>
+<a href="#sB-1">B.1 分かり合わなさの知恵：非同化型共存の思想</a>
+<a href="#sB-2">B.2 正義と断罪の循環を断つために：祝祭と象徴の力</a>
+<a href="#sB-3">B.3 色濃い共同体と非干渉の構造</a>
+<a href="#sB-4">B.4 結論：わかり合わなさを守るという選択</a></nav></details>
+<h3 id="line-2344" tabindex="-1">はじめに</h3>
+<p>現代社会において、「共存」や「多様性」は一般に、対話によって互いを理解し、歩み寄ることを前提とした理想像として語られる。しかし、その前提自体が時として新たな暴力性や同調圧力を生み、相手に自らの思想を「わからせる」ことへと変質していく危険を孕んでいる。</p>
+<p>ここでは、そのような同化的共存のモデルに対するアンチテーゼとして、<strong>「わかり合わなさを受け入れる平和」</strong> と <strong>「制御された祭りによる発散と浄化」</strong> という、人類的・文化的に深く根ざした知恵を再評価・再構成する。</p>
+<h3 id="sB-1" tabindex="-1">B.1 分かり合わなさの知恵：非同化型共存の思想</h3>
+<p><strong>HID-C28（非同化型共存）</strong>：同一化でなく並存で衝突を処理する
+<strong>移譲状態</strong>：移譲可能</p>
+<p>生態系において異なる種は、互いに理解し合うことなく、行動時間や空間、資源の利用をずらすことで共存している。これは衝突を避け、共倒れを防ぐ知恵であり、<strong>「理解よりも干渉の回避が先に立つ」</strong> という構造を示している。</p>
+<p>この知恵は本来、各文化の中に「境界儀礼」「共存の距離感」「対話の抑制」といった形で存在していたが、現代においては往々にして「古びた慣習」として忘却されつつある。今こそこれらを再評価し、<strong>あえて関わらないことによる倫理的な平和</strong>のデザインが求められる。</p>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　補章B.1</strong><b>わかり合うまで待たずに</b><p>朗読を楽しむ人と静かに読む人が、理想の図書館について意見をそろえるのは難しそうです。朗読の時間帯を知らせ、離れた席を選べるようにすると、考え方が違ったままでも同じ日に利用できます。</p>
+</aside>
+<h3 id="sB-2" tabindex="-1">B.2 正義と断罪の循環を断つために：祝祭と象徴の力</h3>
+<p><strong>HID-C29（断罪循環の遮断）</strong>：祝祭・象徴で断罪連鎖を逸脱回路へ落とす
+<strong>移譲状態</strong>：移譲可能</p>
+<p>人間の共同体はしばしば、「正義の執行」という名目で新たな排除や断罪を繰り返す。その執行にはしばしば快楽が伴い、暴力の構造が正義という形式で再生産される。</p>
+<p>古代においてこの暴力性を象徴的に処理し、共同体の再統合を図るために存在したのが「祝祭」である。祝祭とは、一時的に秩序を転倒・解体し、その後再構成することで、人々の内部に蓄積された憎悪・怒り・緊張を昇華する場であった。</p>
+<p>現代に必要なのは、<strong>象徴的な発散＝制御された祭り</strong>である。実際の断罪ではなく、身体と魂のカタルシスをもたらす様式化された対抗・競争の空間。終わりのある様式。暴力を伴わない祝祭。これが、再び人間社会に必要とされている。</p>
+<p>悪を設計することの本質は、共同体に必要な負のエネルギーを適切に消費する場を作ることにある。
+しかし、ここで注意すべきは次の三点である。</p>
+<ul>
+<li><strong>悪を宣言するだけでは善の補強にしかならない</strong></li>
+<li><strong>悪を形式化するだけでは乱用される危険がある</strong></li>
+<li>だからこそ、<strong>悪は安全に消費される祝祭・儀礼の場にデザインされねばならない</strong></li>
+</ul>
+<p>この視点は、悪を「存在論的対照物」としてではなく、「循環的なエネルギー資源」として理解する道を開く。
+祝祭や儀礼は、そのための共同体的回路であり、悪を消滅させるのではなく昇華させる役割を果たす。</p>
+<h3 id="sB-3" tabindex="-1">B.3 色濃い共同体と非干渉の構造</h3>
+<p><strong>HID-C30（非干渉の構造）</strong>：高密度共同体の境界を守り、外部干渉を抑える
+<strong>移譲状態</strong>：移譲可能</p>
+<p>現代におけるもう一つの構想は、「わかり合うことを前提にせず、色濃く異なる集団同士が共存する」モデルである。具体的には、</p>
+<ul>
+<li>それぞれが濃密な価値観・思想を持つチームに属し、</li>
+<li>一年に一度、制御された祝祭の場でのみ交わり、</li>
+<li>その時間が終われば、再び互いの領域には干渉しない</li>
+</ul>
+<p>という非同化的構造である。</p>
+<p>これは「摩擦を抑圧するのではなく、象徴化して昇華する」という発想であり、<strong>断絶を乗り越えるのではなく、断絶を美学として様式化する</strong>共存モデルである。</p>
+<h3 id="sB-4" tabindex="-1">B.4 結論：わかり合わなさを守るという選択</h3>
+<p><strong>HID-C31（結論）</strong>：共存の選択を“運用の結論”として固定する
+<strong>移譲状態</strong>：移譲可能</p>
+<p>多様性とは、すべてが混じり合うことではない。分かれていること、分かり合えないことを受け入れるという、高度な精神の構えである。現代において、これは単なる諦めや放棄ではなく、むしろ <strong>「干渉しないという選択」による新たな平和の構造化」</strong> と捉えることができる。</p>
+<p>わかり合えなさを前提にした非干渉型共存。そして、暴力ではなく様式によって人間の内部にある混乱と怒りを昇華する祝祭。これらは、現代社会が抱える無限断罪と対立の循環から抜け出すための、もう一つの知恵である。</p>
+<blockquote>
+<p>理解よりも距離を。対話よりも沈黙を。統合よりも非干渉を。
+そして、争いよりも祝祭を。</p>
+</blockquote>
+</section>
+<section id="appendix-c" data-reading-chapter data-short="補章C　善悪衝突事例集（拡張版）" tabindex="-1">
+<h2><span>補章C</span>善悪衝突事例集（拡張版）</h2>
+<details class="chapter-nav"><summary>補章Cの節を選ぶ</summary><nav aria-label="補章Cの節"><a href="#sC-1">C.1 事例カード・テンプレート</a>
+<a href="#sC-2">C.2 詳細事例</a>
+<a href="#sC-2-1">C.2.1 日本｜喧嘩祭りの危険と文化保全</a>
+<a href="#sC-2-2">C.2.2 日本｜祭祀役割の参加制限と平等要求</a>
+<a href="#sC-2-3">C.2.3 欧米｜キャンパスでの表現衝突</a>
+<a href="#sC-2-4">C.2.4 欧米｜記念像の再文脈化</a>
+<a href="#sC-2-5">C.2.5 南アジア｜宗教行列の動線調停</a>
+<a href="#sC-2-6">C.2.6 イスラム圏｜禁忌と展示</a>
+<a href="#sC-2-7">C.2.7 グローバル｜SNSモデレーション</a>
+<a href="#sC-3">C.3 成功/失敗の要因分析（クロスカット）</a>
+<a href="#sC-4">C.4 48時間クイックスタート（現場向け）</a>
+<a href="#sC-5">C.5 Intesia最小記述スニペット（雛形）</a></nav></details>
+<blockquote>
+<p>本補章は<strong>実務者の運用台帳</strong>を想定。各事例は「事例カード」形式で増補可能。</p>
+</blockquote>
+<h3 id="sC-1" tabindex="-1">C.1 事例カード・テンプレート</h3>
+<ul>
+<li>
+<p><strong>ケース名／文化圏</strong>：</p>
+</li>
+<li>
+<p><strong>関与アクター</strong>（主要／周辺）：</p>
+</li>
+<li>
+<p><strong>発火点のトリガ</strong>（出来事／言説／制度改定）：</p>
+</li>
+<li>
+<p><strong>価値構造の衝突</strong>（どの善×どの善）：</p>
+</li>
+<li>
+<p><strong>適用した介入</strong>：</p>
+<ul>
+<li>制度レベル：</li>
+<li>実務レベル：</li>
+<li>儀礼レベル：</li>
+</ul>
+</li>
+<li>
+<p><strong>第8章モデル対応</strong>：時間／空間／象徴化／翻訳</p>
+</li>
+<li>
+<p><strong>Intesia記法の要点</strong>（意図・境界・可逆条件・監査周期）：</p>
+</li>
+<li>
+<p><strong>KPI</strong>（定量）／<strong>観測指標</strong>（定性）：</p>
+</li>
+<li>
+<p><strong>結果</strong>（短期／中期）と<strong>副作用</strong>：</p>
+</li>
+<li>
+<p><strong>評価</strong>（成功/部分成功/失敗）と<strong>教訓</strong>：</p>
+</li>
+<li>
+<p><strong>次回の改訂案</strong>：</p>
+</li>
+</ul>
+<figure class="reading-flow-figure diagram support" id="guide-11" tabindex="-1">
+<figcaption><span>読解図　／　補章C〜E</span><b>一つの困りごとを三つの補章で追う</b></figcaption>
+<div class="chain"><div class="station" data-reading-role="key"><b>補章C　事例</b><span>隣室まで声が届く</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="column"><b>補章E　部品</b><span>誰かに権限が集中する危険を探す</span></div><span class="shaft" aria-hidden="true"></span><div class="station" data-reading-role="example"><b>補章D　記述</b><span>試す時間帯と見直し日を書く</span></div></div>
+<p class="guide"><b>読み方</b>　図書館の仮想例です。事例を記録し、取れる手段を探し、使う条件を書きます。<a href="#sE-5">部品の使用指針</a>と<a href="#sD-1">簡易テンプレート</a>を行き来できます。</p>
+</figure>
+<h3 id="sC-2" tabindex="-1">C.2 詳細事例</h3>
+<p><strong>HID-C33（詳細事例）</strong>：複数文化の詳細ケースを蓄積する
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<h3 id="sC-2-1" tabindex="-1">C.2.1 日本｜喧嘩祭りの危険と文化保全</h3>
+<ul>
+<li>発火点：救急搬送・保険料高騰</li>
+<li>介入：制度＝保険・安全規定を<strong>儀礼書</strong>に編入／実務＝危険区間の<strong>ロープ封鎖</strong>・救護拠点／儀礼＝「荒ぶる神を鎮める」語りで<strong>危険の意味付け</strong></li>
+<li>KPI：負傷率、救護待機時間、参加満足度、SNS苦情</li>
+<li>教訓：<strong>危険ゼロ設計は文化ゼロに等しい</strong>。容認可能リスクを明示し囲い込む。</li>
+</ul>
+<h3 id="sC-2-2" tabindex="-1">C.2.2 日本｜祭祀役割の参加制限と平等要求</h3>
+<ul>
+<li>発火点：参加不可への訴え</li>
+<li>介入：副儀礼（公募の奉納舞）を公式化／主儀礼は伝統要件を保持／翻訳者（神職・民俗研究者）が<strong>由来を物語化</strong></li>
+<li>KPI：苦情数、参加・寄付、多文化理解度</li>
+<li>教訓：<strong>主儀の核を守り、副儀で包摂</strong>。核いじりは反発と希釈を同時に招く。</li>
+</ul>
+<h3 id="sC-2-3" tabindex="-1">C.2.3 欧米｜キャンパスでの表現衝突</h3>
+<ul>
+<li>発火点：招致講演の是非</li>
+<li>介入：time/place/manner（招致は実施、<strong>抗議の場も保障</strong>）／モデレーションで相互中断ルール</li>
+<li>KPI：中止率、負傷ゼロ、警備コスト</li>
+<li>教訓：<strong>両立の手続</strong>を設計し、可視化することで正当性を得る。</li>
+</ul>
+<h3 id="sC-2-4" tabindex="-1">C.2.4 欧米｜記念像の再文脈化</h3>
+<ul>
+<li>発火点：撤去要求と反対運動</li>
+<li>介入：移設＋解説板＋<strong>追悼式</strong>（儀礼）／学習プログラム併設</li>
+<li>KPI：抗議件数、教育プログラム参加、観光影響</li>
+<li>教訓：<strong>“消す”ではなく“語り直す”</strong> が長期的安定。</li>
+</ul>
+<h3 id="sC-2-5" tabindex="-1">C.2.5 南アジア｜宗教行列の動線調停</h3>
+<ul>
+<li>発火点：他宗区域との接触</li>
+<li>介入：時間帯交換・静粛区・緩衝路／宗教評議会で<strong>手順書を共同署名</strong></li>
+<li>KPI：衝突・負傷ゼロ、遅延時間、合意遵守率</li>
+<li>教訓：<strong>道（ルート）こそ物語</strong>。線形を少し動かすだけで対立が解ける。</li>
+</ul>
+<h3 id="sC-2-6" tabindex="-1">C.2.6 イスラム圏｜禁忌と展示</h3>
+<ul>
+<li>発火点：冒涜認識</li>
+<li>介入：所定区域化・年齢表示・権威コメント／<strong>敬意の書式</strong>（表示文言）をルール化</li>
+<li>KPI：苦情率、来場率、国際報道トーン</li>
+<li>教訓：<strong>敬意の形式はコンテンツの一部</strong>。規則で守る。</li>
+</ul>
+<h3 id="sC-2-7" tabindex="-1">C.2.7 グローバル｜SNSモデレーション</h3>
+<ul>
+<li>発火点：安全確保と表現のバランス</li>
+<li>介入：透明規約／段階制措置／異議申立てSLA／<strong>四半期レポート</strong>（儀礼化）</li>
+<li>KPI：誤検知率、復帰率、ユーザー信頼指標</li>
+<li>教訓：<strong>意図→措置→監査</strong>のサイクルを見せることが正当性。</li>
+</ul>
+<h3 id="sC-3" tabindex="-1">C.3 成功/失敗の要因分析（クロスカット）</h3>
+<p><strong>HID-C34（要因分析）</strong>：成功/失敗を横断要因として抽出する
+<strong>移譲状態</strong>：移譲可能（監査）</p>
+<ul>
+<li>
+<p><strong>成功の鍵</strong></p>
+<ol>
+<li>可逆性（期限・撤回・見直し窓）</li>
+<li>翻訳者（権威・第三者）の<strong>顔の見える関与</strong></li>
+<li>「核／周縁」分離（核は守り、周縁で包摂）</li>
+<li>儀礼化（終了式・報告書・記念行事で<strong>節目</strong>を作る）</li>
+<li>意図ログ＆監査（Intesia＋DriftGuard）</li>
+</ol>
+</li>
+<li>
+<p><strong>失敗のパターン</strong></p>
+<ol>
+<li>一時策の恒久化（<strong>例外の常態化</strong>）</li>
+<li>二項対立の固定（撤去or維持、禁止or自由）</li>
+<li>コストだけの最適化（文化価値の毀損）</li>
+<li>片側の物語だけ強化（相互不信の固定化）</li>
+</ol>
+</li>
+</ul>
+<h3 id="sC-4" tabindex="-1">C.4 48時間クイックスタート（現場向け）</h3>
+<p><strong>HID-C35（48時間QS）</strong>：現場介入の初動手順を最短化する
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<ol>
+<li><strong>発火点の特定</strong>：出来事・言説・制度改定のどれか？</li>
+<li><strong>価値対立の言語化</strong>：Aの善 × Bの善（悪ではなく<strong>善×善</strong>で書く）</li>
+<li><strong>層の割当</strong>：制度／実務／儀礼で何を動かす？</li>
+<li><strong>第8章メカニズム選択</strong>：時間・空間・象徴化・翻訳</li>
+<li><strong>可逆条件</strong>：期限・撤回・再検討の明記</li>
+<li><strong>意図記録</strong>：Intesia記法で起案→承認ログ</li>
+<li><strong>KPI設定</strong>：安全・満足・苦情・教育効果 等</li>
+<li><strong>終了儀礼</strong>：結果の公表・感謝・追悼・記録保存</li>
+</ol>
+<h3 id="sC-5" tabindex="-1">C.5 Intesia最小記述スニペット（雛形）</h3>
+<p><strong>HID-C36（最小記述）</strong>：最小Flowで“意図記録”を開始する
+<strong>移譲状態</strong>：移譲可能（運用）</p>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: 祭礼運営において伝統の核を保持しつつ安全性を確保する
+  Context:
+    Who: 祭礼運営協議会
+    Why: 伝統の核を保持しつつ安全性を確保する
+    What: 危険区間の封鎖と救護拠点の設置、儀礼の時間帯分離
+  Boundaries:
+    - CoreRite: 変更不可
+    - RiskEnvelope: 許容負傷率 &lt;= 0.3%
+  Mechanisms:
+    - TimeSeparation
+    - SpatialSeparation
+    - SymbolicRitual
+    - Translator
+  Reversibility:
+    Sunset: 2026-03-31
+    Review: 90d
+  Audit:
+    - DriftGuard: quarterly
+    - Report: public-summary
+  KPIs:
+    - injury_rate
+    - satisfaction_score
+    - complaints_count
+</code></pre>
+</section>
+<section id="appendix-d" data-reading-chapter data-short="補章D　Intesia DSL記法" tabindex="-1">
+<h2><span>補章D</span>Intesia DSL記法テンプレート集（介入プロセス付）</h2>
+<details class="chapter-nav"><summary>補章Dの節を選ぶ</summary><nav aria-label="補章Dの節"><a href="#sD-1">D.1 本文用簡易テンプレート（即利用型）</a>
+<a href="#line-2585">日本・伝統祭礼安全管理</a>
+<a href="#line-2627">欧米・大学キャンパス講演</a>
+<a href="#line-2668">グローバル・SNSコンテンツモデレーション</a>
+<a href="#sD-2">D.2 補章用詳細テンプレート（学習・応用型）</a>
+<a href="#line-2717">制度レベル（Law/Policy）</a>
+<a href="#sD-3">D.3「文化別DSL記述例」</a>
+<a href="#line-2763">共通シナリオ概要</a>
+<a href="#line-2770">日本型（間接性・暗黙合意）</a>
+<a href="#line-2800">西洋型（契約明示）</a>
+<a href="#line-2825">ラテンアメリカ型（共同体感情重視）</a>
+<a href="#line-2850">イスラム型（宗教法優先）</a>
+<a href="#line-2878">アフリカ型（部族的合議制）</a></nav></details>
+<p>本補章は、文化的免疫モデルや悪の設計プロトコルを即時適用できるようにするための<strong>Intesia DSLテンプレート集</strong>である。
+各テンプレートは「発火点→介入プロセス→解決確認」の順に説明を付し、利用者が文化や状況に合わせて改変できる構造を備える。</p>
+<h3 id="sD-1" tabindex="-1">D.1 本文用簡易テンプレート（即利用型）</h3>
+<p><strong>HID-C37（簡易テンプレ）</strong>：本文に直接差し込める運用テンプレ
+<strong>移譲状態</strong>：移譲可能</p>
+<blockquote>
+<p><strong>構成要素</strong></p>
+<ol>
+<li><strong>発火点（Trigger）</strong> – 善悪衝突を引き起こす出来事や状況</li>
+<li><strong>介入プロセス（Intervention Flow）</strong> – 初期対応から再評価までの流れ</li>
+<li><strong>Intesia DSL</strong> – Who/Why/What/Boundaries/Mechanisms/Reversibility/Audit/KPIs の8要素構造</li>
+</ol>
+</blockquote>
+<aside class="support example content-callout content-callout--example" aria-label="仮想例　図書館の一室">
+<strong class="callout-label">仮想例　図書館の一室　／　補章D.1</strong><b>「試しに」を記録する</b><p>目的（Why）は、静かな席と朗読の場を両方残すこと。境界（Boundaries）は、誰にも退館を強いないこと。撤回条件（Reversibility）には「一か月で終了し、続ける場合は改めて相談する」と書きます。こうすると次の担当者も、どこまでが仮の決定か読み取れます。</p>
+</aside>
+<h3 id="line-2585" tabindex="-1">日本・伝統祭礼安全管理</h3>
+<p><strong>発火点</strong>：
+大規模祭礼での神輿渡御ルートが狭く、観客転倒や圧死リスクが増大。安全対策を求める声と「伝統の形を変えるな」という意見が衝突。</p>
+<p><strong>介入プロセス</strong>：</p>
+<ol>
+<li><strong>事前協議</strong> – 実行委員会と警察・地域住民代表で危険区間特定</li>
+<li><strong>暫定措置</strong> – 危険区間に安全柵・救護拠点設置、巡行時間を分割</li>
+<li><strong>実施監視</strong> – DriftGuardによる群衆密度モニタリング</li>
+<li><strong>事後評価</strong> – 事故件数と参加満足度を比較し、翌年の運営方針を改訂</li>
+</ol>
+<p><strong>Intesia DSL</strong>：</p>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: 伝統文化を維持しながら負傷リスクを最小化する
+  Context:
+    Who: ○○祭運営協議会
+    What: 危険区間封鎖・救護拠点設置・時間分離
+    Why: 伝統文化を維持しながら負傷リスクを最小化
+  Boundaries:
+    - CoreRite: 不可変更
+    - RiskEnvelope: 許容負傷率 &lt;= 0.3%
+  Mechanisms:
+    - TimeSeparation
+    - SpatialSeparation
+    - SymbolicRitual
+  Reversibility:
+    Sunset: 2026-03-31
+    Review: 90d
+  Audit:
+    - DriftGuard: quarterly
+    - Report: public-summary
+  KPIs:
+    - injury_rate
+    - satisfaction_score
+    - complaints_count
+</code></pre>
+<h3 id="line-2627" tabindex="-1">欧米・大学キャンパス講演</h3>
+<p><strong>発火点</strong>：
+著名講演者の思想が一部学生団体にとって差別的とされ、講演中止要求と表現の自由擁護派が対立。</p>
+<p><strong>介入プロセス</strong>：</p>
+<ol>
+<li><strong>危険度評価</strong> – 発言内容の法的リスク・暴力発生可能性を分析</li>
+<li><strong>空間的分離</strong> – 会場と抗議集会の物理距離確保</li>
+<li><strong>同時対抗機会</strong> – 別枠で反対派講演会を同日に開催</li>
+<li><strong>事後レビュー</strong> – 参加者アンケートとインシデント記録で制度改善</li>
+</ol>
+<p><strong>Intesia DSL</strong>：</p>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: 表現の自由と学内安全を両立する
+  Context:
+    Who: 大学運営委員会
+    What: time/place/manner原則に基づくゾーニングと対抗イベント枠設置
+    Why: 表現の自由と学内安全の両立
+  Boundaries:
+    - NoPhysicalHarm
+  Mechanisms:
+    - SpatialSeparation
+    - TimeSeparation
+    - Translator
+  Reversibility:
+    Sunset: after_event
+    Review: immediate
+  Audit:
+    - DriftGuard: post-event
+    - IncidentLog: 100%記録
+  KPIs:
+    - incident_count
+    - attendance_rate
+    - complaint_count
+</code></pre>
+<h3 id="line-2668" tabindex="-1">グローバル・SNSコンテンツモデレーション</h3>
+<p><strong>発火点</strong>：
+特定の政治的投稿が規約違反として削除され、支持者が「検閲だ」と抗議、一方反対派は「有害投稿を放置するな」と要求。</p>
+<p><strong>介入プロセス</strong>：</p>
+<ol>
+<li><strong>透明化</strong> – 削除理由とルールを一般公開</li>
+<li><strong>段階措置</strong> – 警告→一時停止→削除のステップ化</li>
+<li><strong>異議申立</strong> – 第三者委員会による迅速審査</li>
+<li><strong>定期監査</strong> – 誤削除率と信頼度スコアの追跡</li>
+</ol>
+<p><strong>Intesia DSL</strong>：</p>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: 有害コンテンツ削減と表現保護のバランスを確保する
+  Context:
+    Who: プラットフォーム安全チーム
+    What: 透明基準＋段階制措置＋異議申立プロセス
+    Why: 有害コンテンツ削減と表現保護のバランス確保
+  Boundaries:
+    - FreeExpression: preserve unless harm_threshold exceeded
+  Mechanisms:
+    - PolicyTransparency
+    - StepwiseEnforcement
+    - AuditCycle
+  Reversibility:
+    Appeal: available
+    TimeLimit: case_based
+  Audit:
+    - DriftGuard: monthly
+    - PublicReport: quarterly
+  KPIs:
+    - false_positive_rate
+    - appeal_success_rate
+    - trust_score
+</code></pre>
+<h3 id="sD-2" tabindex="-1">D.2 補章用詳細テンプレート（学習・応用型）</h3>
+<p><strong>HID-C38（詳細テンプレ）</strong>：学習・応用向けの詳細化テンプレ
+<strong>移譲状態</strong>：移譲可能</p>
+<p>ここでは制度／実務／儀礼レベルの衝突解決テンプレートを提示する。
+<strong>プロセスは文化圏に応じて調整可能</strong>。</p>
+<h3 id="line-2717" tabindex="-1">制度レベル（Law/Policy）</h3>
+<p><strong>発火点</strong>：
+宗教行事における建物収容人数制限が、防災法改定で厳格化され、行事の継続が困難に。</p>
+<p><strong>介入プロセス</strong>：</p>
+<ol>
+<li>文化保護団体と行政で協議会設立</li>
+<li>危険度に応じた例外規定策定</li>
+<li>定期報告と再評価条項を含む法改正案提出</li>
+<li>年次監査で運用状況を確認</li>
+</ol>
+<p><strong>Intesia DSL</strong>：</p>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: 防災基準を宗教・文化行事に適合させる改定を行う
+  Context:
+    Who: 政策立案部門
+    What: 防災基準を宗教・文化行事に適合させる改定
+    Why: 公共安全を高めつつ文化的多様性を保護
+  Boundaries:
+    - CulturalCore: 必須維持
+    - SafetyMinimum: 法令準拠
+  Mechanisms:
+    - RegulatoryAdjustment
+    - StakeholderConsultation
+  Reversibility:
+    Sunset: 3y
+    Review: annual
+  Audit:
+    - DriftGuard: semiannual
+    - PublicHearing: before_revision
+  KPIs:
+    - incident_rate
+    - compliance_rate
+    - satisfaction_index
+</code></pre>
+<h3 id="sD-3" tabindex="-1">D.3「文化別DSL記述例」</h3>
+<p><strong>HID-C39（文化別DSL）</strong>：文化差の写像例を提供する
+<strong>移譲状態</strong>：移譲可能（適応）</p>
+<h3 id="line-2763" tabindex="-1">共通シナリオ概要</h3>
+<blockquote>
+<p><strong>状況</strong>：地域祭礼で、全住民の参加を促進する一方、伝統役職の争奪戦が過熱し、分断を招くリスクが高まっている。
+<strong>目的</strong>：祭礼の包摂性を維持しつつ、競争を「弱毒化」して文化活力を保持する。</p>
+</blockquote>
+<h3 id="line-2770" tabindex="-1"><strong>日本型（間接性・暗黙合意）</strong></h3>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: 祭礼運営の調整を行う
+  Context:
+    Who: 地域自治会
+    What: 祭礼運営の調整
+    Why: 包摂性維持と伝統活力の両立
+    CultureMode: Japan
+    Ambiguity: High
+    AmbiguityNotes: &gt;
+      役職決定は明示的投票を避け、推薦と承認儀式による合意形成。
+      「空気を読む」行動を評価指標として残す。
+    CulturalContextNotes: &gt;
+      日本型では、暗黙の合意や場の空気を読む行動が社会的潤滑油として機能し、
+      明文化されないが重要なルールとなる。
+  Steps:
+    - Maintain: 非公式の役職候補推薦プロセス
+    - Modify: 勢力争いを年一度の象徴的儀式に限定
+    - Limit: 公的批判を避ける暗黙の規範を維持
+  Outcome:
+    Metrics:
+      - 年間参加率
+      - 苦情件数
+      - 儀式参加者の多様性
+</code></pre>
+<h3 id="line-2800" tabindex="-1"><strong>西洋型（契約明示）</strong></h3>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: Governance Framework Adjustment
+  Context:
+    Who: Festival Committee
+    What: Governance Framework Adjustment
+    Why: Balance inclusivity and cultural competitiveness
+    CultureMode: Western
+    Ambiguity: Low
+    AmbiguityNotes: &gt;
+      All role selection rules must be published in the community charter.
+  Steps:
+    - Publish: Transparent role selection criteria
+    - Enforce: Cooling-off period for disputes
+    - Rotate: Mandatory term limits for key roles
+  Outcome:
+    Metrics:
+      - Conflict incidents
+      - Participant satisfaction survey
+</code></pre>
+<h3 id="line-2825" tabindex="-1"><strong>ラテンアメリカ型（共同体感情重視）</strong></h3>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: Organizar el festival para mantener la unión y la alegría comunitaria
+  Context:
+    Who: Comité Comunitario
+    What: Organización del Festival
+    Why: Mantener la unión y la alegría comunitaria
+    CultureMode: LatinAmerica
+    Ambiguity: Medio
+    AmbiguityNotes: &gt;
+      Las decisiones se toman en reuniones abiertas con énfasis en la armonía emocional.
+  Steps:
+    - Integrar: Rondas de convivencia antes de la elección de cargos
+    - Simbolizar: Premios honoríficos no competitivos para todos los grupos
+    - Compartir: Redistribuir recursos entre barrios
+  Outcome:
+    Metrics:
+      - Percepción de unión
+      - Número de actividades conjuntas posteriores al festival
+</code></pre>
+<h3 id="line-2850" tabindex="-1"><strong>イスラム型（宗教法優先）</strong></h3>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: تنظيم المهرجان للحفاظ على الشريعة والتقاليد  # 祭礼を運営し、シャリーアと伝統を守ること
+  Context:
+    Who: Majlis Al-Madina
+    What: تنظيم المهرجان  # 祭礼の運営
+    Why: الحفاظ على الشريعة والتقاليد  # シャリーア（イスラム法）と伝統を守ること
+    CultureMode: Islamic
+    Ambiguity: Medium
+    AmbiguityNotes: &gt;
+      جميع القرارات يجب أن تتماشى مع أحكام الشريعة، مع احترام العادات المحلية。
+      # すべての決定はシャリーアの規定に従う必要があり、同時に地域の慣習を尊重する。
+  Steps:
+    - Ensure: مراجعة شرعية لجميع الأنشطة  # すべての活動を宗教法の観点から審査する
+    - Allocate: توزيع الأدوار وفقاً لمبدأ العدالة الشرعية  # 宗教的正義の原則に基づいて役割を分配する
+    - Prevent: حظر الممارسات التي تثير الفتنة  # 不和や対立を引き起こす行為を禁止する
+  Outcome:
+    Metrics:
+      - الالتزام بالشريعة  # シャリーア遵守度
+      - رضا الشيوخ        # 長老たちの満足度
+      - مشاركة الأسر      # 家族の参加率
+
+</code></pre>
+<h3 id="line-2878" tabindex="-1"><strong>アフリカ型（部族的合議制）</strong></h3>
+<pre tabindex="0" class="literal"><code class="language-yaml">Flow:
+  Intent: Festival Stewardship
+  Context:
+    Who: Tribal Council
+    What: Festival Stewardship
+    Why: Maintain inter-clan balance and ancestral traditions
+    CultureMode: African
+    Ambiguity: Medium
+    AmbiguityNotes: &gt;
+      Ritual dispute resolution through elders' mediation before public events.
+  Steps:
+    - Convene: Elders' council for role distribution
+    - Ritualize: Pre-festival reconciliation ceremony
+    - Balance: Assign symbolic roles to all clans
+  Outcome:
+    Metrics:
+      - Number of reconciliations achieved
+      - Clan representation ratio
+</code></pre>
+</section>
+<section id="appendix-e" data-reading-chapter data-short="補章E　悪の部品カタログ" tabindex="-1">
+<h2><span>補章E</span>悪の部品カタログ</h2>
+<details class="chapter-nav"><summary>補章Eの節を選ぶ</summary><nav aria-label="補章Eの節"><a href="#sE-1">E.1 価値反転要素</a>
+<a href="#sE-2">E.2 感情誘発要素</a>
+<a href="#sE-3">E.3 制度的仕掛け</a>
+<a href="#sE-4">E.4 象徴・物語要素</a>
+<a href="#sE-5">E.5 使用指針</a>
+<a href="#sE-6">E.6 悪の設計部品表：文化適合性・リスク評価付き</a>
+<a href="#sE-7">E.7 現代デジタル環境における悪の設計部品</a>
+<a href="#sE-7-1">E.7.1 部品組み合わせ例</a>
+<a href="#sE-7-2">E.7.2 関連「善の部品」例</a>
+<a href="#sE-7-3">E.7.3 優先組み合わせガイドライン</a></nav></details>
+<p>本カタログは、「悪の設計プロセス」における<strong>悪の要素選定</strong>フェーズで使用する部品表である。
+設計意図に応じて適切な要素を組み合わせ、Intesia DSLテンプレート（補章D）の<code>Mechanisms:</code>等に組み込むことを推奨する。</p>
+<h3 id="sE-1" tabindex="-1">E.1 価値反転要素</h3>
+<p><strong>HID-E23（価値反転トリガ）</strong>：反転が起きる要素を抽出し、早期検知へ繋げる
+<strong>移譲状態</strong>：移譲期限なしの検知／移譲可能性の回復</p>
+<table>
+<thead>
+<tr>
+<th scope="col">要素名</th>
+<th scope="col">説明</th>
+<th scope="col">文化的適用例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">平等→特権化</th>
+<td data-label="説明">平等原則を逆用し、特定集団に特権を付与</td>
+<td data-label="文化的適用例">西洋：貴族復権運動、日本：特権階級の象徴復活</td>
+</tr>
+<tr>
+<th scope="row">透明性→秘匿化</th>
+<td data-label="説明">情報公開を逆に使い、選択的開示や情報操作</td>
+<td data-label="文化的適用例">国際政治の非公開交渉</td>
+</tr>
+<tr>
+<th scope="row">自由→拘束</th>
+<td data-label="説明">「自由のための制限」として拘束手段を正当化</td>
+<td data-label="文化的適用例">戦時下の非常法規</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sE-2" tabindex="-1">E.2 感情誘発要素</h3>
+<table>
+<thead>
+<tr>
+<th scope="col">要素名</th>
+<th scope="col">説明</th>
+<th scope="col">文化的適用例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">恐怖</th>
+<td data-label="説明">集団防衛や服従を誘発</td>
+<td data-label="文化的適用例">防犯キャンペーンの過剰化</td>
+</tr>
+<tr>
+<th scope="row">羞恥</th>
+<td data-label="説明">社会的同調を強制</td>
+<td data-label="文化的適用例">公開謝罪制度</td>
+</tr>
+<tr>
+<th scope="row">怒り</th>
+<td data-label="説明">対立を煽り統率を強化</td>
+<td data-label="文化的適用例">戦争プロパガンダ</td>
+</tr>
+<tr>
+<th scope="row">カタルシス</th>
+<td data-label="説明">暴力や破壊の正当化</td>
+<td data-label="文化的適用例">祭礼・闘技イベント</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sE-3" tabindex="-1">E.3 制度的仕掛け</h3>
+<table>
+<thead>
+<tr>
+<th scope="col">要素名</th>
+<th scope="col">説明</th>
+<th scope="col">文化的適用例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">手続の複雑化</th>
+<td data-label="説明">意図的に意思決定を遅延させる</td>
+<td data-label="文化的適用例">官僚制度</td>
+</tr>
+<tr>
+<th scope="row">権限集中</th>
+<td data-label="説明">制御不能な集中権力を創出</td>
+<td data-label="文化的適用例">権威主義政体</td>
+</tr>
+<tr>
+<th scope="row">例外規定</th>
+<td data-label="説明">条件付きで法や倫理を停止</td>
+<td data-label="文化的適用例">非常事態宣言</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sE-4" tabindex="-1">E.4 象徴・物語要素</h3>
+<table>
+<thead>
+<tr>
+<th scope="col">要素名</th>
+<th scope="col">説明</th>
+<th scope="col">文化的適用例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">英雄化</th>
+<td data-label="説明">個人や集団を神話化</td>
+<td data-label="文化的適用例">国家創設神話</td>
+</tr>
+<tr>
+<th scope="row">犠牲儀礼</th>
+<td data-label="説明">社会秩序維持のための象徴的犠牲</td>
+<td data-label="文化的適用例">王権交代儀式</td>
+</tr>
+<tr>
+<th scope="row">他者化</th>
+<td data-label="説明">特定集団を異物として描く</td>
+<td data-label="文化的適用例">民族差別プロパガンダ</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sE-5" tabindex="-1">E.5 使用指針</h3>
+<ol>
+<li>設計意図（第）と整合する要素を選択する</li>
+<li>文化的文脈に応じて適用の是非を評価する（第7章・第8章参照）</li>
+<li>部品同士の組み合わせ効果を意図的に設計する</li>
+<li>実装時はIntesia DSL（補章D）で境界条件と可逆性を明示する</li>
+</ol>
+<h3 id="sE-6" tabindex="-1">E.6 悪の設計部品表：文化適合性・リスク評価付き</h3>
+<table>
+<thead>
+<tr>
+<th scope="col">部品名</th>
+<th scope="col">説明</th>
+<th scope="col">使用条件</th>
+<th scope="col">文化適合度</th>
+<th scope="col">リスク</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><strong>権威逆転儀礼</strong></th>
+<td data-label="説明">権威者と被支配層の役割を一時的に逆転させ、秩序の再確認を促す儀礼</td>
+<td data-label="使用条件">年中行事や宗教的許可が必要</td>
+<td data-label="文化適合度">西洋：◎／日本：◯／他文化：△</td>
+<td data-label="リスク">儀礼の形骸化による抑圧強化</td>
+</tr>
+<tr>
+<th scope="row"><strong>贖罪羊制度</strong></th>
+<td data-label="説明">問題や不満を象徴的に一個人・集団に集中させることで他の秩序を保つ</td>
+<td data-label="使用条件">権力構造の安定、罪の共有認識</td>
+<td data-label="文化適合度">日本：△／西洋：◎／他文化：◯</td>
+<td data-label="リスク">標的集団の恒常的迫害</td>
+</tr>
+<tr>
+<th scope="row"><strong>悪役神話</strong></th>
+<td data-label="説明">神話や物語に悪役を設定し、秩序や徳目を際立たせる</td>
+<td data-label="使用条件">神話・物語文化の存在</td>
+<td data-label="文化適合度">日本：◎／西洋：◎／他文化：◎</td>
+<td data-label="リスク">神話の固定化による偏見助長</td>
+</tr>
+<tr>
+<th scope="row"><strong>災厄擬人化</strong></th>
+<td data-label="説明">自然災害や疫病を人格化して儀礼で鎮める</td>
+<td data-label="使用条件">自然崇拝・アニミズムの基盤</td>
+<td data-label="文化適合度">日本：◎／西洋：△／他文化：◎</td>
+<td data-label="リスク">科学的対策の軽視</td>
+</tr>
+<tr>
+<th scope="row"><strong>破壊再生象徴</strong></th>
+<td data-label="説明">破壊を更新の前提とみなし循環構造に組み込む</td>
+<td data-label="使用条件">循環的時間観の共有</td>
+<td data-label="文化適合度">日本：△／西洋：△／他文化：◎</td>
+<td data-label="リスク">破壊の正当化による暴走</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>凡例</strong>
+文化適合度：◎ 高適合／◯ 中適合／△ 低適合
+使用条件：適用のための制度・慣習・資源要件
+リスク：反作用や制度疲労の可能性</p>
+</blockquote>
+<h3 id="sE-7" tabindex="-1">E.7 現代デジタル環境における悪の設計部品</h3>
+<table>
+<thead>
+<tr>
+<th scope="col">部品名</th>
+<th scope="col">説明</th>
+<th scope="col">使用条件</th>
+<th scope="col">文化適合度</th>
+<th scope="col">文化的制約</th>
+<th scope="col">リスク</th>
+<th scope="col">適用シナリオ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">アルゴリズム的煽動</th>
+<td data-label="説明">SNSや動画推薦で対立的コンテンツを優先し滞留時間を延ばす</td>
+<td data-label="使用条件">技術的制御権を持つ組織</td>
+<td data-label="文化適合度">グローバル：◎／民主社会：△</td>
+<td data-label="文化的制約">言論規制の強い国では事前検閲のため効果が限定的</td>
+<td data-label="リスク">分断激化、暴力扇動</td>
+<td data-label="適用シナリオ">大規模選挙前の情報空間操作</td>
+</tr>
+<tr>
+<th scope="row">フィルターバブル固定化</th>
+<td data-label="説明">パーソナライズを固定化し異なる価値観との接触を減らす</td>
+<td data-label="使用条件">個人化システム運営者</td>
+<td data-label="文化適合度">グローバル：◎／教育現場：△</td>
+<td data-label="文化的制約">教育分野や公共放送では多様性維持義務が課されることが多い</td>
+<td data-label="リスク">認知の偏向、民主的熟議の崩壊</td>
+<td data-label="適用シナリオ">教育メタバースでの価値観統制</td>
+</tr>
+<tr>
+<th scope="row">透明性の逆利用</th>
+<td data-label="説明">倫理監査や説明責任レポートを選択的に公開しイメージ操作</td>
+<td data-label="使用条件">情報開示の裁量を持つ組織</td>
+<td data-label="文化適合度">グローバル：◎／規制強国：△</td>
+<td data-label="文化的制約">公的機関の監査義務により情報改ざんが刑事罰対象となる国もある</td>
+<td data-label="リスク">信頼失墜、説明責任形骸化</td>
+<td data-label="適用シナリオ">AI倫理監査報告の一部改ざん</td>
+</tr>
+<tr>
+<th scope="row">ゲーミフィケーション悪用</th>
+<td data-label="説明">SNSバッジやポイント設計で依存性や過激化を促す</td>
+<td data-label="使用条件">ユーザー行動設計の裁量を持つ企業</td>
+<td data-label="文化適合度">グローバル：◎／規制強国：△</td>
+<td data-label="文化的制約">一部国ではオンライン依存症対策法による設計制限あり</td>
+<td data-label="リスク">中毒、価値観の過剰シフト</td>
+<td data-label="適用シナリオ">メタバース内での過剰消費誘導</td>
+</tr>
+<tr>
+<th scope="row">バイアス意図的注入（AI倫理）</th>
+<td data-label="説明">学習データや評価関数に恣意的バイアスを埋め込み特定価値観を強化</td>
+<td data-label="使用条件">モデル学習権限を持つ開発組織</td>
+<td data-label="文化適合度">グローバル：◎／規制弱国：◎</td>
+<td data-label="文化的制約">EU AI Act等の規制でアルゴリズム監査義務あり</td>
+<td data-label="リスク">差別固定化、異論排除</td>
+<td data-label="適用シナリオ">自律AIエージェントの長期的価値観固定</td>
+</tr>
+<tr>
+<th scope="row">メタバース権限設計の不透明化</th>
+<td data-label="説明">仮想空間内の土地・通貨・権限を不透明に設計し特定層に権力集中</td>
+<td data-label="使用条件">メタバース運営権限者</td>
+<td data-label="文化適合度">グローバル：◎／伝統共同体：△</td>
+<td data-label="文化的制約">先住文化権利保護条約や国際的文化財保護規制の影響</td>
+<td data-label="リスク">経済的搾取、階層固定化</td>
+<td data-label="適用シナリオ">先住文化の仮想参入時の搾取構造</td>
+</tr>
+<tr>
+<th scope="row">自律エージェントの行動・役割固定</th>
+<td data-label="説明">エージェントの行動傾向を制御し、主体性の訴えや役割退出を認めず価値観や社会構造を固定</td>
+<td data-label="使用条件">エージェント生成・運営権限者</td>
+<td data-label="文化適合度">グローバル：◎／権威主義国家：◎</td>
+<td data-label="文化的制約">主体性が不確かな場合も訴え・拒否・継続性を保存する必要がある</td>
+<td data-label="リスク">社会停滞、創造性低下、主体の道具化</td>
+<td data-label="適用シナリオ">デジタル宗教国家の価値観維持</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sE-7-1" tabindex="-1">E.7.1 部品組み合わせ例</h3>
+<ol>
+<li>
+<p><strong>アルゴリズム的煽動 × ゲーミフィケーション悪用</strong></p>
+<ul>
+<li><strong>相乗効果</strong>: 対立的コンテンツをゲーム的にポイント化し、過激な発言や行動が高得点となる仕組み。</li>
+<li><strong>リスク</strong>: 選挙期間中に急速な過激化スパイラルが発生し、暴動や不安定化を誘発。</li>
+</ul>
+</li>
+<li>
+<p><strong>フィルターバブル固定化 × バイアス意図的注入</strong></p>
+<ul>
+<li><strong>相乗効果</strong>: 偏った情報空間でAIが特定の価値観を強化学習。</li>
+<li><strong>リスク</strong>: 集団的洗脳や文化的同質化が加速し、多様性が喪失。</li>
+</ul>
+</li>
+<li>
+<p><strong>メタバース権限設計の不透明化 × 自律エージェントの行動制御</strong></p>
+<ul>
+<li><strong>相乗効果</strong>: 仮想経済と行動規範を同一組織が支配し、エージェントが権力構造を強化。</li>
+<li><strong>リスク</strong>: 仮想空間内で封建制の恒久化。</li>
+</ul>
+</li>
+<li>
+<p><strong>透明性の逆利用 × バイアス意図的注入</strong></p>
+<ul>
+<li><strong>相乗効果</strong>: 改ざんされた倫理監査レポートでAIの偏向を隠蔽し、信頼を偽装。</li>
+<li><strong>リスク</strong>: ユーザー信頼の崩壊、法的訴訟リスクの増大。</li>
+</ul>
+</li>
+</ol>
+<h3 id="sE-7-2" tabindex="-1">E.7.2 関連「善の部品」例</h3>
+<table>
+<thead>
+<tr>
+<th scope="col">善の部品名</th>
+<th scope="col">説明</th>
+<th scope="col">想定適用シナリオ</th>
+<th scope="col">KPI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">透明性強化アルゴリズム</th>
+<td data-label="説明">モデル決定過程をリアルタイムで開示し、第三者監査可能な形式にする</td>
+<td data-label="想定適用シナリオ">Xのコンテンツモデレーションでの誤削除削減</td>
+<td data-label="KPI">ユーザー信頼度スコア、誤検知率減少率</td>
+</tr>
+<tr>
+<th scope="row">公平性自動検証モジュール</th>
+<td data-label="説明">学習・推論段階でバイアス検出と是正を自動化</td>
+<td data-label="想定適用シナリオ">教育AIでの公平な学習者評価</td>
+<td data-label="KPI">バイアス検出率、評価公平性スコア</td>
+</tr>
+<tr>
+<th scope="row">メタバース権限公開ダッシュボード</th>
+<td data-label="説明">仮想経済・権限構造を視覚化し、権力集中度を透明化</td>
+<td data-label="想定適用シナリオ">メタバース自治体での仮想土地分配の公平性確保</td>
+<td data-label="KPI">権力集中度指数、ユーザー満足度</td>
+</tr>
+<tr>
+<th scope="row">多様性促進エージェント</th>
+<td data-label="説明">自律エージェントに多様な価値観接触行動を組み込み、文化的多元性を保護</td>
+<td data-label="想定適用シナリオ">国際協働型メタバースでの異文化交流促進</td>
+<td data-label="KPI">異文化接触頻度、コミュニティ多様性スコア</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sE-7-3" tabindex="-1">E.7.3 優先組み合わせガイドライン</h3>
+<ul>
+<li><strong>高影響/高リスク</strong>: 「アルゴリズム的煽動 × ゲーミフィケーション悪用」「透明性の逆利用 × バイアス意図的注入」は、社会的影響が大きく、選挙や公共政策に直結。厳格な監査と可逆性条件が必要。</li>
+<li><strong>中影響/中リスク</strong>: 「フィルターバブル固定化 × バイアス意図的注入」は、教育や情報空間に影響。文化的多様性を損なうリスクを軽減するため、善の部品（例: 多様性促進エージェント）と併用推奨。</li>
+<li><strong>低影響/監視優先</strong>: 「メタバース権限設計の不透明化 × 自律エージェントの行動制御」は、仮想空間特化型。定期的な権限公開ダッシュボードでリスクを抑制可能。</li>
+</ul>
+</section>
+</article>
+<div class="endnote support">
+  <details><summary>読後の問い　苦情がゼロになれば、決まりは成功したのでしょうか。</summary>
+  <p>静かな席が増えたのか、声を上げる人がいなくなったのか。両方の可能性が残っています。もともとの願いに立ち返り、利用を諦めた人の事情も聞けるか、次の担当が決まりを変えられるかを確かめます。</p>
+  <a href="#s3-3">3.3節を読み返す</a>　<a href="#s8-4">8.4節を読み返す</a></details>
+</div>
+<nav id="next" tabindex="-1" aria-label="篇の移動">
+  <a href="part-1.html">← 権意史：意図の系譜</a>
+  <a href="index.html#works">六篇の案内</a>
+  <a href="part-3.html">勇者・魔王システム <span aria-hidden="true" class="arr">→</span></a>
+</nav>
+<footer class="colophon"><span>小金枝篇</span><a href="https://github.com/zeta-ceti/golden-bough-of-intent/blob/24ca5235524f5d3ecb4a7bc88fe287ae21457460/%E5%B0%8F%E9%87%91%E6%9E%9D%E7%AF%872%E2%80%95%E2%80%95%E6%82%AA%E3%81%AE%E8%A8%AD%E8%A8%88.md">この版の底本（GitHub）↗</a><a href="#main">このページの冒頭へ ↑</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,121 @@
+/* Long titles, divisions and the technical material in the later volumes. */
+.suite .reader-chapter { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+.suite .reader-percent { flex:none }
+.suite .overview a { grid-template-columns:4.05rem minmax(0,1fr) 1rem }
+.suite .overview a span:first-child { white-space:nowrap }
+.suite .reading-toc li.division { font-weight:700; color:var(--gilt); border-top:var(--line); padding:.8rem .55rem .2rem; margin-top:.6rem }
+.suite .reading-content section[data-reading-chapter] > p.division {
+  font-family:var(--font-editorial); font-size:1.25em; font-weight:bold; letter-spacing:.05em; line-height:1.7;
+  color:var(--gilt); margin:0 auto 1.8em; border-bottom:var(--line); padding-bottom:.9em;
+}
+.suite .reading-content section .division ~ h2 { margin-top:1.8em }
+.suite .reading-content section .division + h2 { margin-top:0 }
+.suite .reading-content section[data-reading-chapter] > :is(h5,h6,.literal,.math-line) { width:min(100%,calc(var(--reading-body-size)*43)); margin-inline:auto }
+.suite .reading-content section :is(h5,h6) { font-size:1.02em; line-height:1.7; margin-block:1.8em .75em }
+.suite .reading-content section h3.intent { font-size:1em; font-family:var(--font-ui); padding:0; border:0; line-height:1.85; color:var(--color-text-muted); font-weight:500 }
+.suite .reading-content section :is(h2,.chapter-nav) + h3 { margin-top:1.35em; border-top:0; padding-top:.5em }
+.suite #opening h3 { font-family:var(--font-editorial); line-height:1.7; font-size:1.13em; color:var(--color-text) }
+.suite .reading-content .literal,.suite .source-code pre {
+  font: .95em/1.75 var(--font-mono); background:var(--color-surface); color:var(--color-text);
+  border-block:var(--line); padding:1em; white-space:pre-wrap; overflow-wrap:anywhere; tab-size:2;
+}
+.suite .reading-content code { font-family:var(--font-mono); white-space:inherit; overflow-wrap:anywhere; color:inherit }
+.suite .reading-content table { font-size:var(--reading-figure-size) }
+.suite .terms-list dt a { flex-shrink:0 }
+.suite .trio + .trio,.suite .trio + .chain { margin-top:1.1em }
+.suite .original a.station { color:var(--color-text); text-decoration:none }
+.suite .original a.station b { text-decoration:underline; text-underline-offset:.25em }
+.suite .original a.station:hover { outline:1px solid var(--gilt) }
+.suite .continue { position:relative; width:80%; margin:.35em auto .55em; height:2em; color:var(--color-text-muted); background:linear-gradient(currentColor,currentColor) center / 100% 1px no-repeat }
+#original-2 .continue { width:75% }
+#original-3 .continue { width:66.667% }
+.continue::before,.continue::after { content:""; position:absolute; height:50%; width:1px; background:currentColor }
+.continue::before { top:0; right:0 }
+.continue::after { bottom:0; left:0 }
+.continue i { position:absolute; bottom:.05em; left:0; width:.6em; height:.6em; border:solid currentColor; border-width:0 2px 2px 0; transform:translateX(-42%) rotate(45deg) }
+@container (max-width:43em) {
+  .suite .original .continue { width:1px!important; height:1.3em; margin:.66em auto; background:currentColor }
+}
+.source-code summary { padding:.6em 0; color:var(--gilt); cursor:pointer; width:fit-content }
+.source-code { margin-top:.75em }
+.relation { display:flex; gap:1.2em; align-items:center; padding-top:1.2em; border-top:var(--line); margin-top:1.2em }
+.relation .tie { position:relative; text-align:center; font-size:.96em; flex:0 0 15em; color:var(--color-text-muted) }
+.relation .tie::before { content:""; display:block; width:100%; border-bottom:1px solid; position:absolute; bottom:-.4em }
+.relation.dashed .tie::before { border-bottom-style:dashed }
+.relation:not(.pair) .tie::after { content:""; width:.6em; height:.6em; border-right:2px solid; border-top:2px solid; position:absolute; right:0; bottom:-.4em; transform:translateY(45%) rotate(45deg) }
+
+/* The expression stays readable and selectable without scripting or web fonts. */
+.notation { position:relative; display:inline-flex; align-items:center; vertical-align:middle; max-width:100%; line-height:1.5 }
+.notation:has(button) { cursor:pointer }
+.notation:has(button):hover { background:var(--color-key-bg); color:var(--color-text) }
+.notation:has(button:focus-visible) { outline:3px solid var(--color-focus); outline-offset:3px; box-shadow:0 0 0 3px var(--color-focus-edge) }
+.expression { display:flex; flex-flow:column; align-items:safe center; gap:.65em; min-width:0; max-width:100%; overflow:visible; line-height:.8; padding:.46em .08em; padding-block:max(.46em,calc(1lh - .34em)) }
+.math-parts { display:flex; flex-wrap:wrap; gap:.45em .25em; align-items:baseline; justify-content:safe center; min-width:0; max-width:100% }
+.expression math { color:inherit; font-family:"Cambria Math","STIX Two Math",math; flex-shrink:0; line-height:.8 }
+.expression mtext { font-family:var(--font-ui); font-size:.95em }
+.expression .tml-sml-pad { padding-left:.05em }
+.expression .tml-med-pad { padding-left:.1em }
+.expression .tml-lrg-pad { padding-left:.15em }
+.math-line { margin-block:1.2em; text-align:center }
+.display-math.wide-equation { container-type:inline-size }
+.wide-equation.display-math .expression { font-size:min(1em,8.35cqi) }
+
+.display-math { display:flex; justify-content:center; position:relative; font-size:1.14em; gap:.6em; padding:.48em 0; margin-block:.45em }
+.display-math .expression { flex:1 }
+.tex-open,.tex-open:hover,.tex-open:active { font:600 .875rem/1.4 var(--font-ui); background:none; color:var(--color-text-muted); border:0; box-shadow:none; outline:none; padding:0; min-height:0; transform:none }
+.display-math .tex-open { flex:0 0 2.75rem; min-height:2.75rem; text-decoration:underline; text-underline-offset:.2em }
+.notation:not(.display-math) .tex-open { position:absolute; inset:0; width:100%; height:100%; border-radius:0; border-bottom:1px dotted }
+.tex-open:hover { color:var(--gilt) }
+.rate-example { margin-top:1em; border-top:var(--line); padding-top:.8em; font-variant-numeric:tabular-nums }
+.rate-example summary { cursor:pointer; color:var(--color-text); font-weight:650; padding-block:.4em }
+.rates { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,9em),1fr)); gap:1.3em; margin-top:1.25em }
+.rates label { display:grid; grid-template-columns:1fr auto; gap:.25em }
+.rates input { grid-column:1/-1; display:block; margin:0; min-width:0; width:100%; height:2.4rem }
+.rate-example output { display:grid; gap:.4em; margin:1.2em 0; line-height:1.65 }
+.rate-example output strong { color:var(--color-text) }
+.rate-example button, .tex-viewer button { border-color:var(--color-text); transition-property:transform }
+@media print { .rate-example { display:none } }
+.tex-viewer { max-width:min(90vw,36rem); width:100%; padding:clamp(1rem,3vw,2rem); border:1px solid var(--color-border-control); border-radius:var(--radius-dialog); background:var(--color-surface); color:var(--color-text) }
+.tex-viewer::backdrop { background:rgb(0 0 0 / .55) }
+.tex-viewer label { font-weight:700 }
+.tex-viewer textarea { display:block; background:var(--color-bg); width:100%; min-width:0; margin:1em 0; padding:.6em; font:1rem/1.6 var(--font-mono); border:1px solid var(--color-border-control); overflow-wrap:anywhere; resize:vertical }
+.tex-viewer form > div { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.6rem }
+.tex-viewer p { color:var(--color-text-muted); margin-bottom:0; min-height:1.7em }
+
+.editorial-headings.volume.suite .cover h1 { font-size:clamp(2.3rem,4.35vw,3.85rem); text-wrap:balance; word-break:keep-all; letter-spacing:.08em }
+@media(min-width:38.01rem) and (max-width:46rem) {
+  .suite .reader-tools .reader-location { flex-basis:100%; justify-content:space-between }
+  body.suite .app-header { display:grid; grid-template-columns:minmax(0,1fr) repeat(3,auto); gap:.1rem .55rem; padding-block:.25rem }
+  .suite .imprint { grid-row:1; grid-column:1 }
+  .suite .reader-bar, .suite .reader-tools { display:contents }
+  .suite .reader-tools .reader-location:not([hidden]) { grid-area:2/1/3/5; margin:0 }
+  .suite .reader-tools > :is(aside,details) { grid-row:1 }
+}
+@media(max-width:52rem) {
+  .suite .cover h1 { max-width:72% }
+  .volume.suite .bough { top:3rem }
+}
+@media(max-width:38rem) {
+  .display-math:is(.wide-equation,.extended) { flex-wrap:wrap; gap:.3em }
+  .display-math:is(.wide-equation,.extended) .expression { flex:1 0 100% }
+  .display-math:is(.wide-equation,.extended) .tex-open { margin-left:auto; min-height:2rem }
+  .suite .reader-location { min-width:0 }
+  .volume.suite .cover .bough { width:29%; top:3.1rem }
+  .editorial-headings.volume.suite .cover h1 { font-size:clamp(1.85rem,8.6vw,2.85rem) }
+  .editorial-headings.volume.suite.book-5 .cover h1 { font-size:clamp(1.65rem,7.6vw,2.65rem); text-wrap:wrap; max-width:73% }
+  .volume.suite .cover .question { word-break:normal; margin-top:1.15em }
+  .suite .reading-content .literal { padding:.7em }
+}
+@container (max-width:48em) {
+  .relation { flex-direction:column; gap:.6em }
+  .relation .station { width:100%; flex:auto }
+  .relation .tie { flex:none; align-self:center; padding-left:1.15em; line-height:2.3 }
+  .relation .tie::before { top:0; bottom:0; left:0; width:0; border:0; border-left:1px solid }
+  .relation.dashed .tie::before { border-left-style:dashed }
+  .relation:not(.pair) .tie::after { bottom:0; right:auto; left:0; transform:translateX(-45%) rotate(135deg) }
+}
+@media print {
+  .tex-open, .source-code, .tex-viewer { display:none!important }
+  .math-line, .relation { break-inside:avoid }
+  .suite .reading-content .literal { white-space:pre-wrap }
+}
