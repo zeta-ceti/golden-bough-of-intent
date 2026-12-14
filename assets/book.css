@@ -65,7 +65,7 @@ a:hover .arr { transform:translateX(.18rem) }
 .work-name { font:700 clamp(1.08rem,1.51vw,1.32rem)/1.6 var(--font-editorial); letter-spacing:.035em }
 .prompt { color:var(--color-text-muted); line-height:1.85 }
 .format { min-width:8rem; display:flex; align-items:center; justify-content:end; gap:.6rem; font-size:.9rem; font-weight:650 }
-.works li:first-child .format { color:var(--gilt) }
+.works .format { color:var(--gilt) }
 .afterword { margin:4rem auto; max-width:var(--measure) }
 .afterword p { line-height:2; font-size:1.0625rem }
 .colophon, #next { display:flex; flex-wrap:wrap; gap:.75rem; justify-content:space-between; align-items:center; padding:2rem 0; border-top:var(--line) }
